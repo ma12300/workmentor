@@ -2,6 +2,15 @@
  {
   "date": "2026-11-30",
   "kind": "market",
+  "edition": "아침판",
+  "title": "11월 30일 (월) 투자 브리핑 · 아침판",
+  "file": "briefings/2026-11-30-market-아침판.pdf",
+  "top": "글로벌 기업 현금흐름 ‘이것’을 파느냐 쓰느냐에 엇갈려 … 2027 환율의 뇌관 - 매일경제",
+  "count": 5
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "market",
   "edition": "자정판",
   "title": "11월 30일 (월) 투자 브리핑 · 자정판",
   "file": "briefings/2026-11-30-market-자정판.pdf",
