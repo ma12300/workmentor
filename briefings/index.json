@@ -2,6 +2,15 @@
  {
   "date": "2026-12-04",
   "kind": "market",
+  "edition": "아침판",
+  "title": "12월 4일 (금) 투자 브리핑 · 아침판",
+  "file": "briefings/2026-12-04-market-아침판.pdf",
+  "top": "[해외시황] 뉴욕증시, 엔비디아發 기술주 약세에 '혼조'…나스닥 0.45%↓ - 프라임경제",
+  "count": 15
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "market",
   "edition": "자정판",
   "title": "12월 4일 (금) 투자 브리핑 · 자정판",
   "file": "briefings/2026-12-04-market-자정판.pdf",
