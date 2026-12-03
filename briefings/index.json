@@ -2,6 +2,15 @@
  {
   "date": "2026-12-03",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 3일 (목) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-03-market-저녁판.pdf",
+  "top": "[뉴욕 증시] 다우 7거래일째 오름세...S&P500·나스닥·필리 지수 4거래일 만 하락 - 한양경제",
+  "count": 28
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "market",
   "edition": "자정판",
   "title": "12월 3일 (목) 투자 브리핑 · 자정판",
   "file": "briefings/2026-12-03-market-자정판.pdf",
