@@ -2,6 +2,15 @@
  {
   "date": "2026-12-06",
   "kind": "market",
+  "edition": "아침판",
+  "title": "12월 6일 (일) 투자 브리핑 · 아침판",
+  "file": "briefings/2026-12-06-market-아침판.pdf",
+  "top": "코스피 오르자 대기자금 이동…미국 대표지수 ETF에도 유입 : 금융 - 재경일보",
+  "count": 3
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "market",
   "edition": "자정판",
   "title": "12월 6일 (일) 투자 브리핑 · 자정판",
   "file": "briefings/2026-12-06-market-자정판.pdf",
