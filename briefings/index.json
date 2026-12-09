@@ -2,6 +2,15 @@
  {
   "date": "2026-12-09",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 9일 (수) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-09-market-저녁판.pdf",
+  "top": "뉴욕증시, 연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 - 우리경제신문",
+  "count": 28
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 9일 (수) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-09-market-아침판.pdf",
