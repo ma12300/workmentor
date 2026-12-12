@@ -2,6 +2,15 @@
  {
   "date": "2026-12-12",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 12일 (토) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-12-market-저녁판.pdf",
+  "top": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 - https://www.theconnectmoney.com/",
+  "count": 18
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 12일 (토) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-12-market-아침판.pdf",
