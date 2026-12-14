@@ -2,6 +2,15 @@
  {
   "date": "2026-12-14",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 14일 (월) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-14-market-저녁판.pdf",
+  "top": "미국 비트코인 현물 ETF 자금 순유입 전환 - 경향게임스",
+  "count": 16
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 14일 (월) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-14-market-아침판.pdf",
