@@ -2,6 +2,15 @@
  {
   "date": "2026-12-16",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 16일 (수) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-16-market-저녁판.pdf",
+  "top": "EU, '테슬라 자율주행' 27개국 전역 허용...머스크 \"감사\" - YTN 사이언스",
+  "count": 8
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 16일 (수) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-16-market-아침판.pdf",
