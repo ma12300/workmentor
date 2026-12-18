@@ -1,10 +1,87 @@
 {
- "updatedAt": "2026-12-18T02:47:20.498Z",
+ "updatedAt": "2026-12-18T08:53:26.972Z",
  "groups": {
   "tax": [
    {
+    "title": "KDAC, 내년부터 국세청 압류 디지털자산 보관·관리 맡는다",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85amVEVXoxYk1QUHZ2Ql9ZbWg5dmFPTjdIYnk3T3pFVzRWZHVpbFdTVUNmcEw0cTE2Qm13QjhsdUJLVExNY3hFZ1Vnb0QxM1J1?oc=5",
+    "date": "Fri, 18 Dec 2026 08:10:42 GMT",
+    "summary": "",
+    "source": "블루밍비트"
+   },
+   {
+    "title": "한국디지털자산수탁, 국세청 압류 가상자산 수탁 계약 체결",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RZy1CMDVBNmNjaDFxZVRuQnYxdnZtZXFPa3JRRWVNLW5UOWR6c3A1NTA3aG5CMkc2MVpNYUdfejhmb2VsMnFvTHJ2UEN0ckZna3hoTDAtM3JTdHhNX0ltYjM4RWZMcmh6SWppQg?oc=5",
+    "date": "Fri, 18 Dec 2026 08:08:04 GMT",
+    "summary": "",
+    "source": "데이터넷"
+   },
+   {
+    "title": "인스웨이브, PC 이어 모바일까지…국세청 ‘홈택스 앱’ 개편 솔루션 공급",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkSlVRYVhFb0tESUNKalhiYVpSOGtwRGc4aUVWQThCcGl5U3J4eGszbWxsT1BtZkctUFJGSXp6UWxiQnBYZmphWmY2MU5kMHU3ZHJ5TkNvNktrcUkzYVM0RFFXM1BtUnNa?oc=5",
+    "date": "Fri, 18 Dec 2026 07:44:31 GMT",
+    "summary": "",
+    "source": "아이티데일리"
+   },
+   {
+    "title": "국세청, '60년사' 발간…대한민국 조세행정 역사 집대성",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWTEVtY29KZmNRbnRUU1pxNXpuTzBOM19BX2xRZnoxbEFWbFBtTHlCZ0hmV29oZWVPMnphM1dKUm54MGE2Z0VmOGZiYmV4UGNqb0FyeXBkbW1hSEJTTjExSHd5NVc?oc=5",
+    "date": "Fri, 18 Dec 2026 06:16:39 GMT",
+    "summary": "",
+    "source": "한국세정신문"
+   },
+   {
+    "title": "안덕수 국세청장 \"불필요한 일 줄이고, 갑질 근절\" 주문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aWnR2NFF1YnozRTJEeHF3OFR1QTlqY1VCX0YzMjZZRXo0dGl4NDNhLUFjNnFfYURDZDJDYmZrVGZEQjRiMDNqVGNEX0FCM0hWcmhmQWZjRzZ3cHJybURPMFJnTFdpQVk?oc=5",
+    "date": "Fri, 18 Dec 2026 06:09:33 GMT",
+    "summary": "",
+    "source": "한국세정신문"
+   },
+   {
+    "title": "인스웨이브, 13억원 규모 국세청 홈택스 앱 고도화 수주…내년 3월까지 개편",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ucVRadjBPOEtFU19NdmppODNsRXNVenBkbXE4S3BRNEF6dHY1SHNnTEc2OUliNGNUQjlONzI1TmNKaEgxZjRiU3dMX1pBdFVwSmNfR2RFdzl5bFloYm9HN1pNMEl6d3ZZY0xNZw?oc=5",
+    "date": "Fri, 18 Dec 2026 06:03:01 GMT",
+    "summary": "",
+    "source": "플레이포럼"
+   },
+   {
+    "title": "세무사회-국세청, 세무플랫폼 관리 강화·수습세무사 교육 평가 개편 논의",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVlJqT2otcTktMGJCcC0zMVRkdVFHVDVITmllTGNBa2c2LUlZdllScm9XckYzODZhQ2gwN25QSGJEb1BiaDRyQ3N4eVlwT1QxaVh0VV9aVXNrejVycGxoQkVwYjdyUlJNOVE?oc=5",
+    "date": "Fri, 18 Dec 2026 05:42:21 GMT",
+    "summary": "",
+    "source": "Daily NTN"
+   },
+   {
+    "title": "국세청, 역대 최대 15년간 3,938억 체납 전액 징수 성공",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LYjZhQ1k0UE5xWGhFak8yZ1Iyc29qVkgwRmJva0M4QVctY1hRWXU1RGNtdXFvRTVRUFZzeHRDeHljcHltUTlFc3hPSHdBd1RQdVZSaGZiRS05LUlKai1HeVVrV09lUzd6S0h5aw?oc=5",
+    "date": "Fri, 18 Dec 2026 04:38:44 GMT",
+    "summary": "",
+    "source": "한국사회복지저널"
+   },
+   {
+    "title": "[예규·판례] 부산지법, 국세청 주류도매면허취소·부가세 가산세 부과 '취소 판결''",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oYnJncEYwNTJjMnRjWTJ0SzJBVGszdVFVajNhMUR2UF93UERUUE1QMTJzbFk0TnpKdTdfRkRmdFpLX2g2b3VIMWdEdnlnNEZWQ242U01UNjNTbWdnVkxjMFlwSQ?oc=5",
+    "date": "Fri, 18 Dec 2026 04:10:38 GMT",
+    "summary": "",
+    "source": "조세금융신문"
+   },
+   {
+    "title": "근로장려금 상반기분 110만 가구에 5,382억 원, 확인법과 내년 바뀌는 기준",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4SzBXb3U1bWFhZk01aFlXVDN6VW1FbVZqbnNxZ181QkQtOUNseUJjaGI2Vm9hTVRibTZaelR6TFpfVW5aRkRuU21ZYThZQThqZlNOV0FUUzh2bUhBemZQUVJWWFF0Q2ZKUG1IdEF0RQ?oc=5",
+    "date": "Fri, 18 Dec 2026 04:10:00 GMT",
+    "summary": "",
+    "source": "피플투데이"
+   },
+   {
+    "title": "국세청, 인사기획과장 흑역사 아닌~변천사가 아닐 지(?)...앞으로도 수시로 바뀔 것 전망",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YaWdSMmN2MXJ2ck1FNWlpMzE4RkJvQWhGenF0d0s0Q3NhZ0RoOWU5SmZtMTZmWDNMLWJtakU0RWU?oc=5",
+    "date": "Fri, 18 Dec 2026 03:45:00 GMT",
+    "summary": "",
+    "source": "온투데이"
+   },
+   {
     "title": "세무사회·국세청, 세무플랫폼 관리 강화 및 수습세무사 실무교육 개편 논의",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42NC11UTdESDZWeERiUjlrOGlXcFVVZEd5dENvVmRvLWxXM2pHRWxvcUtnTXo4VnhLRnVTa2pSemU5bUQ1MTlzV293dlRiMkEtWnVwVk9DekN0MmRab0FiVk02SzRRX0lKMWVQUm8yRndDWFhn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YUUs3aUJWY1JXWGMxcDktc1N6VXZkUm5JeS1YcmZWSi1LU0dQUzhYVm1Pbm1EZ2oxeXI4MVJ0M0NTRHBHZEN1XzdrNlJtUkNQVEMtQzBiUUx1Q2lYMkFmZkNlaEpiNHh3SVpDWU1CQQ?oc=5",
     "date": "Fri, 18 Dec 2026 02:15:18 GMT",
     "summary": "",
     "source": "조세일보"
@@ -42,7 +119,7 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1cE9MVm40UW1yYWZneG9xV2pRLXZHbnZGeGdDTEQ5bDc2RlBUQXltWFZxLUNELTNXRVZmdHBRc2RPTWMxLXowbVZ6Wk5BZjNuLUtfTVktU0N0TGRoYnZWMnFRbGtjdzVjSEE?oc=5",
     "date": "Fri, 18 Dec 2026 01:03:23 GMT",
     "summary": "",
-    "source": "www.intn.co.kr"
+    "source": "Daily NTN"
    },
    {
     "title": "세무법인 센트릭이현, 이성진 전 국세청 차장 영입",
@@ -73,7 +150,7 @@
     "source": "Daily NTN"
    },
    {
-    "title": "국세청 직원들 또 음주운전?…감사관실, 전 관서에 음주운전 근절 ‘특별 경고’",
+    "title": "국세청 직원들 또 음주운전?…감사관실, 전 관서에 음주운전 근절 ‘특별 당부’",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTc0FIWFZnazJpQTJFRFNick1MMXdzX05WQmNCRWpuVWJpM0NlVVVuQVdrNUx1aGp1THBhQlAzcjBpVnh6MHBiM2RHY3RHbGZKWlIzUVlSaTZJSlduVmpfdlg2clhZblJ2SWtPVw?oc=5",
     "date": "Fri, 18 Dec 2026 00:06:04 GMT",
     "summary": "",
@@ -84,7 +161,7 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oaTdENTZwSXNld3pPLU1BRnZDRXB6SzhXdEIyS2l1RXRWTWlmQ1dKR09EWTgwN2Q5RVN1ZHBLSlBZOGNSSGJPSlBZVS1FX2x0TFpJSUNkNkRJNkhGcmRJWl9zaVRmMWZXR3l4N210NEg?oc=5",
     "date": "Thu, 17 Dec 2026 23:38:42 GMT",
     "summary": "",
-    "source": "www.thedailyeconomy.kr"
+    "source": "https://www.thedailyeconomy.kr/"
    },
    {
     "title": "인스웨이브, 국세청 홈택스 앱 개편 솔루션 공급",
@@ -99,791 +176,714 @@
     "date": "Thu, 17 Dec 2026 23:02:55 GMT",
     "summary": "",
     "source": "세정일보"
-   },
-   {
-    "title": "이미 있는 위원회를 또 신설?…국세청 ‘정책홍보위원회’ 혼선",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZExlVXp1YTFBLVBPSjQ2Yk5fQ20zNnZzRk1pTnlDQjZnSGpzSHFDNzlNUEdmWmRwZjIxQXdYQzlFTjdqVThYQmMyQlJHczh4YTBZSnk3NWxoMF9pLUlRUHN0S2FZTXdfRjJfUg?oc=5",
-    "date": "Thu, 17 Dec 2026 22:56:27 GMT",
-    "summary": "",
-    "source": "세정일보"
-   },
-   {
-    "title": "[세리포트] 1호 조사로 본 국세청 칼끝…‘주식시장’ 첫 등판에 ‘부동산’ 세무조사 부활",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kemNHTDB2S0kyejdYR3pRajZEbkJZUm5pUFFsSUx1ODZlMnBEek1QdjJ3Uk4wdzBNSlRFWElYbUlYQjFDVEpqOGxtN3UzSGdVclhtOXZJMWFUVVRCZzQ1REt6bGdzbmk2dTNZcQ?oc=5",
-    "date": "Thu, 17 Dec 2026 22:55:49 GMT",
-    "summary": "",
-    "source": "세정일보"
-   },
-   {
-    "title": "[클라세] ‘시간차 계약 해제’에 빈틈 드러난 국세청 감정평가 사업",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPNzJEUFFYRDBydXRKZWNjQjR4cTdqTXZ3NmFodXJ3aXZwblFCSHliMlo1TUtxQ3lGSWFmM25qaXJqQTU2YmlveXl4bFBoUWZjRmc5dEFkbUhQbDlOZ0ZvRkZkYzR1VUJOTHY4SA?oc=5",
-    "date": "Thu, 17 Dec 2026 22:25:36 GMT",
-    "summary": "",
-    "source": "세정일보"
-   },
-   {
-    "title": "국세청, 상반기 근로장려금 2주 당겨 조기 지급…110만 가구 5400억원",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBITkRua0VCT2JsQS1ZN0hvWUhSOENxQUFPa2lKRDkzeUg1R2tfV2ptRG1uNklENnRxM0UtU3FYUWVMb3Mya0xRSVIyY0lZckJXajVFTjhUakV5dw?oc=5",
-    "date": "Thu, 17 Dec 2026 15:49:00 GMT",
-    "summary": "",
-    "source": "브릿지경제"
-   },
-   {
-    "title": "세무사회·국세청, 세무플랫폼 관리 강화·수습세무사 평가 개편 논의",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzcHlYeE14TFJEbmdBUjUtcXdJTlpiVTZldEJqVXN3dGw3Z0czUFl6bldFdURrbFI0dEhZeFVQLTdtTnFBcV9PWE9qeDRrMlNiMjU2aHlVbnppTTZzVzdHMkFCcmhLbkNvMzdXSQ?oc=5",
-    "date": "Thu, 17 Dec 2026 13:42:28 GMT",
-    "summary": "",
-    "source": "세정일보"
-   },
-   {
-    "title": "＂청렴결백한 분＂ 극찬에 국세청 감사 인사까지…유재석, 세금 얼마 내길래",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sanZJNlNESDlkNGZKUzNfbldLeF9HYWhYVXVMX3Awc2ljakNLenJET20zZnFvM19tSk1DWDRRY1d0eElQLXhQVDFBYnpBLWpBM2FLbjFMclNGamR0NWU3dUMxcnpuY25fVlBTMnFmYTlIdlVqZnpR?oc=5",
-    "date": "Thu, 17 Dec 2026 12:35:00 GMT",
-    "summary": "",
-    "source": "한국경제TV"
-   },
-   {
-    "title": "세무사회, 세무플랫폼 행정지도 핵심 점검사항 국세청에 건의",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DUGJSTzFIX0xGeGZRU1dJS3F0VFg3OGdtR0hSZkIwZUVyakNOTlhja2hxWVcyRlM3QVcyWmhkTnRscXQzTFhxNUV5bVBlTnY2dzJGUE9nZFdyTEtuY0RJakdmNHZ1UTg?oc=5",
-    "date": "Thu, 17 Dec 2026 11:20:10 GMT",
-    "summary": "",
-    "source": "한국세정신문"
-   },
-   {
-    "title": "국세청, 2026년 상반기 근로장려금 110만 가구에 5382억 지급",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTXhlNTdCek9LemU2YlJkSTZIOEEwdUxBU2ppMVJiTy1JbkpLWHEzOWlWTWdQaWliMllqSzhkdkZLTVRrcHVoZllVUmFkRnFKZGl3bUlXdmp4aFVuTlViVTFDVnhGa09V?oc=5",
-    "date": "Thu, 17 Dec 2026 09:00:48 GMT",
-    "summary": "",
-    "source": "경남도민신문"
-   },
-   {
-    "title": "“농협 상호금융은 ‘성역’이다. 국세청은 멈춰라”",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzbm44RXFhLU1CbnpRd25OdjVXcEhiMXBLQUZ2Tk1GeGlhRUhJWmZzUmlhNGpRakhmNFlFdkRVT04wSE5mQWk1SU82VzVuTG83Y042azNORFYtdUVTenhJOWhfTXVCdDkwcDJCUDd3?oc=5",
-    "date": "Thu, 17 Dec 2026 08:42:46 GMT",
-    "summary": "",
-    "source": "농업인신문"
-   },
-   {
-    "title": "국세청, 전국 110만 가구에 근로장려금 5천382억 지급",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WNVI4d3RBbG9MQnRPYTJZaGtfTDRDODE5aWNfa1dnUkdBZFU2Q1ZBNWRGdnZlQURGNmZ2blUwWnNFemNHenJjWGpGemRJLUt3ejZjeVNnRHdSdTV1a1duSjNqTjdFcDZYaWw2bEJPcw?oc=5",
-    "date": "Thu, 17 Dec 2026 07:53:00 GMT",
-    "summary": "",
-    "source": "중부일보"
-   },
-   {
-    "title": "세수 700억서 365조원으로…국세청, 개청 60주년 맞이 ‘국세청 60년사’ 발간",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RbXNIZTZKT1pkTHkzT0F4eDdLb0dNNXlCM2hPZmlzeGJCbmtGcVFKcVJzTFJPVkpMQjM5NTREQWEzYVlqN3ZKOUluNVBmSlVvTjI3Wm1BVTN4MWh6aUR4YnhyZ2RaZGxObWwwZw?oc=5",
-    "date": "Thu, 17 Dec 2026 07:39:18 GMT",
-    "summary": "",
-    "source": "세정일보"
    }
   ],
   "labor": [
    {
-    "title": "테슬라코리아·한미반도체, 장애인 의무고용률 절반 못 채워",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXp1dngzREJZbG5WOHMybFltQlZQR3ZNYTY2STczUzJ6ZWU4SU1UeWk5cEpQTm1pNW9hb29OVlI3eGZfbEpzLVVSQVhwS05sTzRPRHFOZl9OZjdYV0dVcnlpWW5uby1yWnBhLVU5UUFmQW11OThKY0c3VWt0bktobDIybVFCNkxRcHfSAZ4BQVVfeXFMTy1YUDlSQ3BHOFpoVy1hZzh6NG5Cam8xTzc2N0xBM1YxVTF3aHZEQ1EtSENFaDdiMTdFRnV6Z1QtdDV0eF90QWQzUEVOZUdVNWlWR0I0VjctbVl6VnA4cTU2V3JLZlFNeXZhZ0ZQZmxrRVgwSnNYMzlZU2dzcUV1Q1NZdkRoWmN3RWVETkVITW9mWmdWVGxTQ2lNR3AzQ3c?oc=5",
-    "date": "Fri, 18 Dec 2026 02:43:00 GMT",
+    "title": "교보생명, 퇴직연금사업자 평가서 고용노동부 장관상 수상",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CS01sUTZBTG1aM0FsdjhFNFJYXzZNX3ZYLXpzUXBsLU1KTkpBZjAxV0RyMDBtSXZxal9PdF9ZQmtxd0ZOVXRicjFnTEhlVnZrY3ZBRzF6UkhoVUwyNTBkZGVMUGJhc2lQSUc0?oc=5",
+    "date": "Fri, 18 Dec 2026 08:35:00 GMT",
     "summary": "",
-    "source": "Chosunbiz"
+    "source": "파이낸셜신문"
    },
    {
-    "title": "교보생명, ‘퇴직연금 우수사업자’로 고용노동부 장관상",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORkFEcWY2c2N5aVBvXzlWMkJNYmdRV2w5T3RSeUFfaWplLUVMQWVna2NRMDZOanZlWkg0aHdPc3JtNUFualdXbmRkTTdzaEhrOG9KSXlIZ09HLVIyUmJTWHNjbWw3dURkaW5nRm9zMFcxQk95bThiOU5nUEU5blQzdlFUMnc?oc=5",
-    "date": "Fri, 18 Dec 2026 02:42:16 GMT",
+    "title": "남원시·순창군·장수군, '장애인 고용의무 불이행' 공표",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VbjJIS1NQZnpFVklrSWJDdmJHdTQ3cjJVRVIyeFM0cjVKSjVGa0FTVFRPTTdxb1NtenhHVVlnM0E4dlJSSWRqTVg1X09XZUEtcVJ5VXZPYm5RNWNRNnF5Vk84RzFVbjAzckVjcFNCZ1RMcWs?oc=5",
+    "date": "Fri, 18 Dec 2026 08:24:20 GMT",
     "summary": "",
-    "source": "글로벌이코노믹"
+    "source": "LG헬로비전"
    },
    {
-    "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위… 고용노동부장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wR3QtQlNsYzE5THpCbS1FRWFhNHdpcUt3bnIxNlVWSEZHYVRELVRKc19YbjJJSkxaRjJtS0hXME91dS1scmRpbUxnNDE0c192UEhCSzRJb2cxTGd5cXFLQ0VFdG1mUEpXbjJyWEt3?oc=5",
-    "date": "Fri, 18 Dec 2026 02:34:23 GMT",
+    "title": "양주시, 산재예방 지방정부 우수기관 선정…전국 10개 기관에 포함",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwT0JLLTNlT2FPbGNrS0xlTlZWeTBYRmtTa1E3Y3A4NkF1ZEVmRUEwYURaUlBXelYxOTViVm52V296a1RvaTA4X3RJS3dsSHJRdGVWbmZlQ09va2VwZjJ4NmJtNzNhT1h6alVPNVZR?oc=5",
+    "date": "Fri, 18 Dec 2026 08:09:16 GMT",
     "summary": "",
-    "source": "S저널"
+    "source": "국제뉴스"
    },
    {
-    "title": "“도복 입은 개발자의 꿈, 모두가 즐기는 태권도” 단국대 천유나 학생, 고용노동부 장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BMzZwMDZkSHNHWXJPaHN1T3VwNnByY29hcVJ0cWNYSWIxZTFnVld4QXZsWjhOcTMtY1NwNHQ5T2dzV1FLSGZFUFkwUUc5MEJob0Z1ZzR3ZTF5NzkyNjdpOXhPNV9xUzJsbGNxR1hWaw?oc=5",
-    "date": "Fri, 18 Dec 2026 02:05:52 GMT",
+    "title": "교보생명, 퇴직연금 평가 보험업계 1위…고용노동부 장관상 수상",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qNmdfckRHM3o5MGN1WTdPZEQtSGxBU0NCSkczSjZlTDdfQzB0NC1RNkhMZDVsTGt1MkdzclhKU2UtT01YLWpVVGVTdy1ucWhReFhCU2x5RHl1Wk5tMXotYlJEaWZkVkswQTZ0Y1lmbkdBQQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:42:06 GMT",
     "summary": "",
-    "source": "단국대학교"
+    "source": "인더스트리뉴스"
    },
    {
-    "title": "청년이 원하는 일경험 민·관이 함께 늘려간다",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aOEJocXFvX2FFbHNudXN5eDNsdVJLT3h5aExGenpuSlMzSXZxekFEaHhWTDNCQU9VWlZiUHVSSkNpV2g0aW5MYjU3dFVyN0Y5SmhUOTFnaE1vZkY4ZWFzamdn?oc=5",
-    "date": "Fri, 18 Dec 2026 02:02:10 GMT",
+    "title": "평택 위험물 창고 선반 붕괴로 작업자 2명 사망…경찰·노동부 수사 착수",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVMUN2UmQ0YW8zcmhVeGpRQjRROUZyMExScGZXcFBwSWZlVXNOQjQxUFN5UE5pMV9xcDRrRVFtelhhWnVhX3hBME5HZEd3YUF5YlFsVXMtQUFTMS10Y0hMUHpB?oc=5",
+    "date": "Fri, 18 Dec 2026 07:36:09 GMT",
+    "summary": "",
+    "source": "경기신문"
+   },
+   {
+    "title": "양주시, 고용노동부 산재예방 지방정부 우수기관 선정",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBETm85SWZrRmwzTFhuMzdNb196SkNQVVVUdnFkWVVWRFlwWlpEbWIxX01MN05zTXFwaHdpS1VBcm1mYlE0cEYtM0RIRTBES0U0aHJxTlYwNHhuMHIzc1NTZ0htbw?oc=5",
+    "date": "Fri, 18 Dec 2026 07:30:24 GMT",
+    "summary": "",
+    "source": "중부시사신문"
+   },
+   {
+    "title": "장애인 고용의무 불이행 사업체 267개소 명단 공표 : 네이버 블로그",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lbzg0WWJBbGlJU0Q5MVVaYzFfTUlwT1g0M1VOdHFMS0NVTDR6dWFIOFpVLWlYLTJyQTFr?oc=5",
+    "date": "Fri, 18 Dec 2026 07:22:29 GMT",
+    "summary": "",
+    "source": "Howl.Link"
+   },
+   {
+    "title": "지게차 충돌에 무너진 선반, 노동자 2명 사망…평택 물류창고 특별감독",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZXZOTkdWYUU3bnB1WjFRc1JRc0Z0Y3ZTVTJSWDRkeVlEb2hBbFRZQWpWaHkzNm95OUZTd1F4UW5UUlFfQ3E5VGNWbVR5ekRVNVZqSDQweWJENFE?oc=5",
+    "date": "Fri, 18 Dec 2026 07:16:53 GMT",
+    "summary": "",
+    "source": "경기일보"
+   },
+   {
+    "title": "양주시, 고용노동부 산재예방 우수기관 선정",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CTkZmX3JKNTlVMk10R0UtS1cxWFk0cE5OUHJPUjNKQktkdmRaTGRTenlrUlpxQlUyYTNWaXhpTGJlSkwwSjJHbjRTQQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:14:09 GMT",
+    "summary": "",
+    "source": "아이뉴스24"
+   },
+   {
+    "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습？대응 철저 지시",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZOTg4Ri0xZ0RBWERIeTRsN0ZabEFaVDlPZjlLTVBGc094UVROYkJNQ0EyWUM3aFhKM3JaMnFUSzM5ek41empycUhZRExLU1lQVUdPOThwaXFUWXU2RWZpYWl3?oc=5",
+    "date": "Fri, 18 Dec 2026 07:07:56 GMT",
     "summary": "",
     "source": "서울Pn"
    },
    {
-    "title": "ㄷ",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80OW8xczItSHZEazZNSHB2bG5fRlhzRWw5NVJxeDFObDJ5bFZIckY4UU1PTUVWcnM2ZW1IbWJpUHlyNE5GRktxWS0xQk1wWXBXSWZPMWhQWHZlNmhaWkplOUNXR2lXQ1gzUkFpbQ?oc=5",
-    "date": "Fri, 18 Dec 2026 02:01:31 GMT",
+    "title": "양주시, 고용노동부 산재예방 우수기관 선정",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02dFlidnZLOUpwRDdjMjZsbU1BTzJiZU5nTWhENjYySFExVTMxX0VHV0hUZXhaWWMzQ3hrOE1PbTY3Q0pQLXpXeVZiZmZTRElMUjRTU05JTGRwVGlVaXIzSWtyM3JCbXM3QXBmWNIBcEFVX3lxTE1LNFAwRDQ4aHRvV2tmckRna2tuRXpwRnBadHB2anlLN2tUSUJ3d2FRaDdrX1F1QUs2d29wMG9VdUNrY0I0bEljWm5adTFnNE4xcFZSdElEWkZJN3NBbkFGay00SUhfQjBuZDRjaXRuQ3k?oc=5",
+    "date": "Fri, 18 Dec 2026 07:06:58 GMT",
     "summary": "",
-    "source": "데일리경제"
+    "source": "내외뉴스통신"
    },
    {
-    "title": "고용허가제 우수사례 22건 시상…캄보디아 노동자 최우수상",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nSFJETVJZOHUyakF6Q1dDcXNNcnNFbmx3UUxiN3hsRVpuUFo4czgwVlhwcnhTM0NjSE9halRwT1p6eXRRTXlXTnlRZllFdEQ0WkMwZjRtSjYtYk3SAWBBVV95cUxOVkFjamdvLTdHRWJUSEYtbU5lX2dPSUlWMHh2dVhDOGsxbnZRU0xzYzNBVG9naHVfb0NzNUQtcG1xWnk0UC0tSnVlTV9nTEptaUYySFNuUmY2c2dYUk9iWms?oc=5",
-    "date": "Fri, 18 Dec 2026 02:00:08 GMT",
+    "title": "울산 이주노동자 겨울옷·작업복 나눔 행사 - 옷 한 벌에 담은 온기, 동료이자 이웃에게 : 네이버 블로그",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA0aEh3b1JrQ0tpclFaSUctd1czWXR1RkxYbFdpTTBTYWZ6d2tXU09LeU50dDRjZURYU0JJ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:04:29 GMT",
+    "summary": "",
+    "source": "Howl.Link"
+   },
+   {
+    "title": "권기섭 전 노동부 차관, 산업안전상생재단 제2대 이사장 선임",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxLXp6akk0UExjWlJKMXBMdjlWYmlJSVVpMHg4TWNuN2hSbG94N0lVWTdaQngteEl2dVJSMVBMOTAxWXJCM3RPU3B1OTBQWDY2aF9XYnNZVnNNa0htOTFXWkJid09DMmFvX0JlaUhRVnQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:04:03 GMT",
+    "summary": "",
+    "source": "안전신문"
+   },
+   {
+    "title": "산업안전상생재단 이사장에 권기섭 전 고용노동부 차관",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CSGFwbmNyTGhJVElWWlBFaVVUQ20tX25IZE12cnVlR01OSzc4NnlfOC1yYUlEZXRNQTBrSmNMMllzb0VrZXRoRjZ1TS0zQ2RwZmRrejhNam03dw?oc=5",
+    "date": "Fri, 18 Dec 2026 07:00:02 GMT",
+    "summary": "",
+    "source": "한국경제"
+   },
+   {
+    "title": "양주시, 고용노동부 주관 산재예방 우수기관 선정…현장 안전관리 성과 인정",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ODgtN191YWIxYlhZQkFUYWtHcTJqU3NkVWotcXExZFphallrSUVvNm1GenNaanFvcXVKVWJ1R3R6UGc1YVNyMWg1WHlRTE9EREJReVhR?oc=5",
+    "date": "Fri, 18 Dec 2026 06:57:34 GMT",
+    "summary": "",
+    "source": "뉴스21 통신"
+   },
+   {
+    "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01eVVPbzdBMHNVenZPUEZ4ZlJyYlg4VktnazdUdWYxX2xuaDI4Y3Vma1hSMWNuR0hXZ1FPTk1nMjJqaDBLdHVpZWNMN3Y5NjZ6S1E?oc=5",
+    "date": "Fri, 18 Dec 2026 06:57:30 GMT",
+    "summary": "",
+    "source": "매일경제 마켓"
+   },
+   {
+    "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xTlJkUWM3MDlJUF8zdlNoQ3pDRk55dmRUMnp5ZkhMTlJuS0xVSzdQUmxIbVZEMUMwczlLd1JwMmo5VWVuUTNwMXY4dkhaVHRQLU1XQWhyVVRmbDBMaDJjVdIBYEFVX3lxTE5xTlJkUWM3MDlJUF8zdlNoQ3pDRk55dmRUMnp5ZkhMTlJuS0xVSzdQUmxIbVZEMUMwczlLd1JwMmo5VWVuUTNwMXY4dkhaVHRQLU1XQWhyVVRmbDBMaDJjVQ?oc=5",
+    "date": "Fri, 18 Dec 2026 06:57:30 GMT",
     "summary": "",
     "source": "연합뉴스"
    },
    {
-    "title": "장애인 고용의무 불이행 사업장 267곳 공개…10년 이상 명단 오른 기업 30곳",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFNkRDR1eHhiQThrcGdKZUM1YnJ4aHFIMDV0Zzd6bzhPRGMzaXV5Wk5nSjQzYi0tT1dMR1Z4YUhKcmVVM3c4bVdIN2xfT0dENmNEc3oycllfdFgzMnNuNHV6WTNyLUd0U1FZQTRZMEhIRG1nYXh6QlNOaWtER0x3WEl2T0tXTXNPSEtVLXZlX3BUbFFIbDliN2J2RGFoZ0hWWlBhTmdtcmYtQVE00gFfQVVfeXFMTnhWUW4xc0c5VDExbWxDT1VUUUJ6b3BQWUtnb2d4b3RjMkY2V19HN2dENmxhWm9wVEVISlI2SFNSdlJ4bVk0UjVFLXpJQkxod1FzTEoyVGZnYlZVTGkwckk?oc=5",
-    "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+    "title": "증거수사부터 취업상담까지…AI 노동행정",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52TGgwODZWQkp3cEh6aG9yenB5eXpBY1BGOTBOMWNjM1JvRVhwNV9MUXdsY2h2Ry1Ca3ZPUWpZMmtkejEzSFNiVERPQlpuVjdGV3BvdUhOT09NN3pQV2hkNXJQTFNZSnZENHZpdndn?oc=5",
+    "date": "Fri, 18 Dec 2026 06:47:00 GMT",
     "summary": "",
-    "source": "경향신문"
+    "source": "아시아투데이"
    },
    {
-    "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위…고용노동부장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KcGFuQnFsbERLMnloZUs4VnN4bUFEb2RlUGZsNFNPOUZsb2dQbHlRcE5ORE1EbXZVampiUnM1ZldsU0RORnBYWU0yUEQyTG5KMzljcERvUFV6emFUQTN0YkQ4WThQSGotaXRqYnFB?oc=5",
-    "date": "Fri, 18 Dec 2026 01:52:29 GMT",
-    "summary": "",
-    "source": "알파경제"
-   },
-   {
-    "title": "[노동뉴스] 직무·성과 중심 임금체계 확산, 고용노동부 우수기업 6곳 선정",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd3Awd0tLdTBxM0w3LWx3T2Ryekh0cTJmUENsWkRlM2ZwOGZYUm0wTi02YTlLSEJKaHpqYnZ4ZERJMDRfcVdRMmJDeG5IX2ZQOU5ncjlqbUZqa0hsOTZuNW1wRG1KRV9fMGpQdDU1N28zZw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:30:36 GMT",
-    "summary": "",
-    "source": "아웃소싱타임스"
-   },
-   {
-    "title": "청년 첫 경력 형성에 2533억원 투입…최대 6개월 인턴 과정 도입",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BWFFIcm5SSHVuUDNJZ3ZDcXEzWUU5ZV8wX2V4UUFmT3QzMkhLcnlsWmtXT1JOUXlmMDl5ejVqWTVwenBEbWFfX2tERzJJQ19XM054Rk9fLTZDZVFQZUlQZU1fVmZMM29kM3BF?oc=5",
-    "date": "Fri, 18 Dec 2026 01:30:00 GMT",
-    "summary": "",
-    "source": "서울뉴스통신"
-   },
-   {
-    "title": "첫 경력 쌓기 어려운 청년들… 정부, 장기 일경험·맞춤형 취업 지원 확대",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySlRFdWQweXRQSUFHbXdsNDJiX2xQT29sWkdFZk9pTkJUNDQ3ZDl0QXhQVmljelNPcE9JYk8zdkM3eG80U1k0bU4wWnc4dWs5dVZFVFhYZzktSmxsclFSbzJYZllzUEpPblRj?oc=5",
-    "date": "Fri, 18 Dec 2026 01:24:51 GMT",
-    "summary": "",
-    "source": "충청시사신문"
-   },
-   {
-    "title": "청년 취업난 돌파구 찾는다… 내년부터 최대 6개월 기업 인턴 신설",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1faC1DSEFhYTlXd29yaXNXYUV4T3ZJQUVYUkFHNURrS1lmSFBkQWdpbDJIb1p3aVl4Nm9JZXFZMFAxaWJrdGFfcVRvbHZreEdES0JQVENnNkdEWDNtdktmQWJfWjVrMWFWUFpF?oc=5",
-    "date": "Fri, 18 Dec 2026 01:23:14 GMT",
-    "summary": "",
-    "source": "현대경제"
-   },
-   {
-    "title": "교보생명, 퇴직연금 선두 굳혀…50년 운용력·DC형 수익률 ‘쌍끌이’",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RN2hTOS1SekthZG9KOVBrU01SMlp6V1dxR3hWbWVnbGpxcXJ5bDFLelBiMU1WVHBSeDZpMWVvcDFQbkt1bkRSNlY1cmpjN002REdfZGxTOHNQT01VY2YyTDNkSzhCYUxBZWtZY2UyTENjQ3lNei1mTm02WWo?oc=5",
-    "date": "Fri, 18 Dec 2026 01:22:50 GMT",
-    "summary": "",
-    "source": "글로벌에픽"
-   },
-   {
-    "title": "부산진여성인력개발센터, 고용서비스 우수기관 ‘우수상’",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tR1pPd2w1YzhpQXh3bjEtbHEtd0tsa0ZmVTkwaDVXSDBuaXdIT3JydUVBRFpzX1pYZ0pCdXZRVGlEN3FURkJ0cUt0Q0Z1eDdsRkt6X2p2QTFWZzVJVUliQUI3Z3Y3SVJUOUJWTmFvOTB2UjRXRW5v?oc=5",
-    "date": "Fri, 18 Dec 2026 01:08:14 GMT",
-    "summary": "",
-    "source": "부산일보"
-   },
-   {
-    "title": "장애인 고용의무 불이행 사업체 267곳···10년 새 최저",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVmlQYlA2R2hsSzMtV210S1NLOERWdTItd1d4WFNNMjZyUWxWbXBTVmpub1BjNTNNWGppMXptUU1QYXpWQlBoTUlha0M1Y3lhNm45ekpFQ2RPUUlYV1ZLOFZia19ZcF9FWmhjdA?oc=5",
-    "date": "Fri, 18 Dec 2026 01:03:02 GMT",
-    "summary": "",
-    "source": "스마트비즈"
-   },
-   {
-    "title": "장애인 안 뽑아도 명단공표 피해가는 기업…\"솜방망이 처분\"",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xZ2NLb3RiNmV6bEFhMVROZklNWm95ZWRpVzZ0RFhkS1Q4ZDBxZUswaUN5Q1VTU3A2WlBpdTFSN3FZQzZNckJtbFpZN2trV1EybmRWZnJpSjA5S0dNYi1LcEVuV0NPZ19B?oc=5",
-    "date": "Fri, 18 Dec 2026 01:03:00 GMT",
-    "summary": "",
-    "source": "동행일보"
-   },
-   {
-    "title": "내년 청년 일경험 4.2만명 지원…6개월 장기 인턴 신설",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQTzhDSnE4cWUyQmwxVjM5MXgzZVhfNUNaejBsLTYxN3hmZHdZUjJHaUZuZlJMdC1vMUtsWHNpSzRIVXNsWWhhMThtWHI1cEtGUnB4ZkctTnJrczNhVWhsRtIBeEFVX3lxTE15WndBRllLd2t3a2U1Y0pjWnh0d3BuOFJvS0lGeUQ1b0pIX045YjBmcWprZEUxcDd2M0RpX0pDT090bmN5RUZoeHd2VFlya2ZtLWl3cHotMFpUNnpnMjdUal9vMkp6Y0lrNTVqWWZvcS1WR0dzMnlMdw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:00:00 GMT",
+    "title": "[전남광주소식]광산고용복지+센터, 수완지구 확장 이전 등",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93NTd2OWdud3Ewb2pqVkQzQ21PRFNlY0E4d1I5Z0l1ZDVkSHlXQWxNUVAybTRyNjFDODVUT01GeXVnWjhHNmM3VGpYSzBHVllNRXJCV1RkNUpZd3h2NDRJSdIBeEFVX3lxTE5yUE95VkRTTlI1LTR2bllqal8tc1hEUVE5ZkFwX3BOQjlvdEU3QjZMOTVfZVlQOW44WUpxeDFfM2VucUxaN3RManBPWjlFdUxJNnNkVWRfTjJpTWtSYUkzYU1XVGtoTWc2c2FlWXJ2bTlPRFJxOW5IUw?oc=5",
+    "date": "Fri, 18 Dec 2026 06:42:57 GMT",
     "summary": "",
     "source": "뉴시스"
    },
    {
-    "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위…고용노동부장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xbU1TX25XWUQzOWVvODh0ZThKcU10dTVyS0gyY0hYU3oyRnl6enU4aG1jTldhSjJGZ0NEUXpzYzFKTEw0RW4wR2VmaEJGbVc0YUZKdVpfd0txODlXNGVfQVpFZnlYbHlqS3l4Ng?oc=5",
-    "date": "Fri, 18 Dec 2026 00:52:25 GMT",
+    "title": "노동부, 2명 숨진 평택 물류창고 특별감독 실시",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vbzlrMlJ0bERYVGxkTDFHRjBXZFJCSWt0amxZWXVPWUpkUzRMN29TRldhaFhmMnBvZGVDejVsbnNTYmJnUHlSbi05TGkxaExiTl9qWkZJTFREb09rZWhUanFhRFZ2MzBIOHU2MGZEbmo?oc=5",
+    "date": "Fri, 18 Dec 2026 06:24:38 GMT",
     "summary": "",
-    "source": "ER 이코노믹리뷰"
+    "source": "안전신문"
    },
    {
-    "title": "교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUjdsbWg3RTF6dXRxTlFYSTFfTW52S2xuRXViSFJWWWR5UGs5WGpjdTdLVy1oUnJLZERzVkZlOUJ1SnBZRlRVOWtSdGZRc1VzZDdBUW1aV1BjNmR1bG5wZVZlREc3SzNsb3BF?oc=5",
-    "date": "Fri, 18 Dec 2026 00:46:12 GMT",
+    "title": "서울청년센터 마포, 노동부 근로기준법 진정 '위반 없음' 행정종결",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQcVNZbmxUQnlDN0xyb2w4NkNiMUpOR1JaQWFNbWNBWEJfcDFxUE9WX1gzY3YxRFYxSUphaVZHeXJlVmp2RWdJZ2lfSU1fVk9DbkwyMlU2STc2WXdU?oc=5",
+    "date": "Fri, 18 Dec 2026 06:24:00 GMT",
     "summary": "",
-    "source": "보험신보"
+    "source": "뉴스핌"
    },
    {
-    "title": "고용부, 업종별 임금체계 개선 우수기업 6곳 선정",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0aGxPNHIzSy0xYzRyUTFha3RQT2NDWTRrMkoyZldRX1k1Q25UVlppSUhfNVZEel9QS3BMaGRFZF9lMndVWHNHcEJtbw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:17:25 GMT",
+    "title": "평택 물류창고 철제 선반 붕괴로 2명 사망...고용노동부 특별감독 실시",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hWDFXM2Y0V2tyVlpGU1RsR19GRm9VRkoxSHNxb1gyaEZWOXZoR2RHQlRmdDVGMjNEOUJmaEZhVG1xNGp1SXQ3ZGx3RTZSMC0tbFZmWk1BakVpd0trbXJ4MVNXVG9GNnc?oc=5",
+    "date": "Fri, 18 Dec 2026 06:12:53 GMT",
     "summary": "",
-    "source": "재경일보"
+    "source": "M이코노미뉴스"
    },
    {
-    "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위…고용노동부장관상 수상",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZNk9pMHZwZ2t3aGV6b3NLNl9rZ1dYM0JGWkt5Qmw5dVpTLWxkVGZ5WGNlX1ZaQmhUMkFNYTlnODJMdGtGNERkb25fSWd6NlZYaTBHcWkwdU9XMU1RTllkaw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:17:22 GMT",
+    "title": "고용노동부, 청년이 원하는 일경험 민·관이 함께 늘려간다",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qY2VsS2FDY0lMbmxJcXpaa09MbGhfcEVnVkVma2ViX3J1R3E1S0o5SmtuSmZRa3RLaU83VDBIREctbTNOWDgtSE5JWHpiMy1qT3h6NGJ1TkQzc3c?oc=5",
+    "date": "Fri, 18 Dec 2026 06:11:03 GMT",
     "summary": "",
-    "source": "뉴스1"
+    "source": "누리일보"
    },
    {
-    "title": "장애인 고용 저조 사업장 267곳…10년 이상 명단 오른 기업 30곳",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LUE0xdVk4RmNUNDJsT2VudjdLLTJWT2xvTkdLcTBtMEVGUzZxRHZ3Z3ZoYl90cW5DUkJxUXBhaFZtYkJ1c0lEYVJiVGhucjFIcFdYTFdoQ2RxNEnSAWBBVV95cUxQX1p6czl4ZGg4aVVJaGxEWHZ2eDJwYUg4WGNjTzZrNXRTSE96Qm1yRnFXLXc4NS1zT016TWVlVV83eUpTaVRwbzVMY0ZOYUFoWmhZWWxzMDlXTVZnc2VwMkk?oc=5",
-    "date": "Fri, 18 Dec 2026 00:00:06 GMT",
+    "title": "평택 창고 선반 붕괴로 노동자 2명 사망, 노동부 특별감독",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWd3NkZ1lqaXd1ZE5fR1BiTWRETmZfNlFOQS1ubmkzaC1QbkxxcGYzQVRKZnNXT1ZFanRXR0tiVUZDVnBvQWluNFo5b0RLaVNDNjJMLXZoSzRVel9qUEUyNW1MWXdRcXlwT2c3Z0tqU2g?oc=5",
+    "date": "Fri, 18 Dec 2026 06:08:26 GMT",
+    "summary": "",
+    "source": "매일노동뉴스"
+   },
+   {
+    "title": "노동부, 2명 숨진 평택 물류창고 선반붕괴사고 사업장 특별감독",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xa0UwR0w1MnB6SzlEcG1Ecno2UjJ2T2dCWnh3ck1UdTNHUlVuYVZ4TUk5dmdKWlV5UnN6NWZFanZNZTJNSW0tc0V5cGpwdmlBNzFkdGFZSWMzbkHSAWBBVV95cUxPc0lUeWhUamxlQTlpTS1xZV9zN3hSSDBVVk42Nm9yTjJTVlFmR2JwZVJWQWEtQTlJTmNKRThRYkdRQXZxNzNYUkNZS09EdzNOOGxGcHhsTFZURDlFQTFjcEk?oc=5",
+    "date": "Fri, 18 Dec 2026 06:04:38 GMT",
     "summary": "",
     "source": "연합뉴스"
-   },
-   {
-    "title": "장애인 고용 '0명' 기업 어디…10년 넘게 명단 오른 곳도 30곳",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQTJsbHpGTy1ZVTZ5aTRuMWxqRHF0eDRlMUVtekdCMFBoTlM2d2ZrdlkzbzAxMEh1bDZSaHdQY0JCYlNJS0VYZjVTaTE1SG9RSmdZdlpGbVRnNnYwVE5lSHVENHBacTJ6TWlWeGpuRVg1YjROYnMwVE9EWU5WRUdpNw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:00:03 GMT",
-    "summary": "",
-    "source": "이데일리"
-   },
-   {
-    "title": "테슬라·코스트코 등 장애인 고용의무 불이행…노동부, 기관·기업 267곳 명단 공개",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UkhFeW5oTjc4ZUNVZzVZOTJsdFVTQi04eTNrM2VKWm1FNUdXN0FuYmZqYl8wZXQzWXg5bUNjR3F4MmIyeEY5bVpKUnhCMFM4MktFeDl0MWpEQdIBWEFVX3lxTE1laVFrSkRTUTNqZmpGb0w3aGZBTU1tS0ZiTW5WWnlrV0JsUEVCMW1icm4xZHNlN1RjY0FoT2RzS3dxSnYyU2JkYmMwVFB6RVBqdnc4WDNIbUw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "summary": "",
-    "source": "아주경제"
    }
   ],
   "law": [
    {
-    "title": "GC녹십자웰빙, 공정위 CP 등급평가 첫 참여서 'AA등급' 획득",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWC05eHdQeEFVQU1SWEhKQkQ0QnJURFl0azQ2NV9hUERmb3hTV1pEakJ5SVdvSTlHaklKRTZILUpEVjBZaC1DSTVua3VZUzdzY1p2VHZtaUFwWXJ6LTgwSXpxaWV5M3FENTEzMQ?oc=5",
-    "date": "Fri, 18 Dec 2026 02:36:19 GMT",
+    "title": "GC녹십자웰빙, 공정위 CP 등급평가 첫 도전서 ‘AA등급’ 획득",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wY0NrOW1HVXZSOHgtcmVpbHN4QVB0ejVwMV9aTmtkSWhKODA1WF8xYVJCeFdaVDg1aWM5MmlLdnhfLWh4NmtzM1lBZlR1SmxBX2UtdEpEU1VsRk5Yd1o2VjRPd3BPMnM?oc=5",
+    "date": "Fri, 18 Dec 2026 08:48:48 GMT",
     "summary": "",
-    "source": "팜뉴스"
+    "source": "메드월드뉴스"
    },
    {
-    "title": "[제약 인사이트] GC녹십자웰빙, 공정위 CP 등급평가 첫 도전서 ‘AA등급’ 획득...外",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UMmh6azB0bktYVGFWMExNMUdfbEUwb1dhSTFrd3FLS21ZUGc1b0tSc0RQZ1NFQk1nNkREdHA3Zk5DNUx6bjZ5WVVzcEJwTm8zSFZtdU80QVp3bDN0RDJUUGhsWUxkeGM3RkNhQ21idw?oc=5",
-    "date": "Fri, 18 Dec 2026 02:35:02 GMT",
+    "title": "제일파마홀딩스, 공정거래위원회 CP 등급평가 ‘A등급’ 획득",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SLU94eWVTdzF2VDFDaUZ4V3c2ZVRpYmRXN1JuLUExaHdWejdNbzBSYzBtVHh3enlUbnUyQlVFWWdvM1RuZTdfLXFpVi0yeDJ6QjlGRjNwQnpVV1ZlcUZQbUd3QWFEUHFVYnc?oc=5",
+    "date": "Fri, 18 Dec 2026 08:39:11 GMT",
     "summary": "",
-    "source": "데일리e뉴스"
+    "source": "더스탁(The Stock)"
    },
    {
-    "title": "공정위, 주한 美기업과 소통…“국적 관계없이 동일한 법 집행”",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjR0hEOVcxRDBEZUlyS3dUVng0QXdPVkQ1WkQwMW8wUzQxNTJFMmNrTE5pa1VkOWtVQ0FqZ2FqTWpyQ1hVX2E0SnBYZ3ZoQQ?oc=5",
-    "date": "Fri, 18 Dec 2026 02:30:00 GMT",
+    "title": "법무부, 국제아동탈취 사건 조정제도 도입…2027년 상반기 시범 운영",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbm9HS2VqQXJTaUhaSGotbWFjZ3Q5VnVkR2ZtZ3JYUHc5cFVlOFd5Mk5QQkJZOU9XV1l3VW9RZElmZE5GeEZDcEVfYTE5eUxHb1h3SFI4ZjZYdmpXMHd2TGxXMjdFQnZZRmM1c09n?oc=5",
+    "date": "Fri, 18 Dec 2026 08:24:07 GMT",
     "summary": "",
-    "source": "전자신문"
+    "source": "국제뉴스"
    },
    {
-    "title": "HMM, 공정위 자율준수 평가 첫 도전에 'AA' 등급 획득",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QMGI2dU9KWVlYdVhfbFhxeHlpVEtpTm9jVEhRZGxWQU9xbGcyc2cwRWJ1eWFRYjdMaGJBdXJVUGV5aG96NUpoakpnYktDOVRDR3ItcDkxZ3JCRWtrVU1kZjBoQ2ctNVkwc2V3btIBckFVX3lxTE9PQmNHbTIyQmxFWHBKVkxNcXBLT1FFRWhJREY2WGhvM0lhdmhxWXA2bDgzb1IzVC05dl9LdzR4WnhsNUctR2JTYzE2MFRnR1RXLURfaG5fVS14VFhfcE9PNFZuOFFLQ2FMdFdxbGdpQTN0Zw?oc=5",
-    "date": "Fri, 18 Dec 2026 02:13:15 GMT",
-    "summary": "",
-    "source": "머니투데이"
-   },
-   {
-    "title": "현대위아, 공정위 자율준수 평가서 3년 연속 'AA' 획득",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jUjFoNTlXRmR0dEdEUnNNRDNDaFBEZnhVaUNrSUt0UU9ZYm1aR0lnS0JUMV9vbmtWTGJnT1paUUVzTFhmc1JEYURjcEEteDVzM2tzdUplTEhTejg0YXRNRG1ZdmJoZWRSckJSWdIBckFVX3lxTE1CdkNmVHA1QThTblV2M09CSzMxUEJ4LWNjOFBTQ2lNREljbFZSbGRLS2lXY2l5NDF1MlNSbHp0RlVfX2M2TTdkcV8xMnlnclhicUxUTXhITDEwTW55SV9hWV9sWEtraU8ybFB1TC1UbjdYZw?oc=5",
-    "date": "Fri, 18 Dec 2026 02:12:46 GMT",
-    "summary": "",
-    "source": "머니투데이"
-   },
-   {
-    "title": "한화엔진, 공정위 ‘2026 CP 등급평가’서 첫 AA 등급",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTzM5SWFPdDh0YjZDMXNMQklSS2IzWF9tQl9jMUh2RHJsQWJ2UVBzZVc0Z0N0czJhVFFNcHUzNW9SY2czdWxmNF9jNml1eTYzcTRXLXhuNjIycmZGYS1GMlhIUGE?oc=5",
-    "date": "Fri, 18 Dec 2026 02:07:51 GMT",
-    "summary": "",
-    "source": "매일일보"
-   },
-   {
-    "title": "삼성중공업, 공정위 ‘CP 등급 평가’서 AA 등급 획득",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxcWtMeV9wbHNPb01SOUVXYXlzZGIzTkdwT2ZFTlJ1WW1JLW8zdmotM01mV01icExBVUNfODd0RENLdUFCSDJvME84eFVQenNQTEVmWnUwM3JSbmlXSmNJVTlzazA?oc=5",
-    "date": "Fri, 18 Dec 2026 01:58:39 GMT",
-    "summary": "",
-    "source": "매일일보"
-   },
-   {
-    "title": "HMM, 공정위 CP 평가 첫 참여서 'AA' 획득",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fVjhnbThkNl9oT0stZ05yR1p6M2dZZTJsMkduRVlZck04ZUtOUUFFVV9oN2Q3eDAzVWlSbkJWMU8zMzdCR2JwMEZmRjVHaFVMNEhzQi01d2E3R2NHZUhPNzZTOUlPWDZTejFr?oc=5",
-    "date": "Fri, 18 Dec 2026 01:52:28 GMT",
-    "summary": "",
-    "source": "뉴스저널리즘"
-   },
-   {
-    "title": "美 법무부 해킹 이어 국무부도 침해 의심…일부 시스템 중단",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRnhtUzI1bFhQX0hvYzVZU19fSFFsZWFxenJNMXdlVUpxV09WQkxOVEVyUFlhaVNIaTZQWWc5V1BEejZuX21DamZhWUNPYk14WExHRzREY3Eyb3g3eXF2cWZUSHpFOXRw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:46:09 GMT",
-    "summary": "",
-    "source": "아이티데일리"
-   },
-   {
-    "title": "삼립, 공정위 ‘2026 공정거래 자율준수 등급평가’ A등급 획득",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZFZoX05JYlNEaU9sUFduYXU3VktXV2thOU9MRTlzT3dQbmN0YzdBTTBrSm0zaUdSaDE5Z09Ma2dodU9nMC1ud29RQjlwUnNwRUhvamU4QXFteGYzdW4zcXIxY0doU3M3UE5heDBKbw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:41:35 GMT",
-    "summary": "",
-    "source": "데일리e뉴스"
-   },
-   {
-    "title": "대화제약, 공정위 CP 평가 'A등급' 획득",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xZDBBeDRtNVYyMXhJQk4wcU5aQ1Y0TEdqZTFQb3B2alhUUGpKTXpvLVZlbHIwM0FsaDdiN2ZBbU1rMEJmYkN5bjRDTlRreG5n?oc=5",
-    "date": "Fri, 18 Dec 2026 01:41:00 GMT",
-    "summary": "",
-    "source": "후생신보"
-   },
-   {
-    "title": "종근당, 공정위 CP 등급평가서 7회 연속 'AA' 획득",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fVUZ3QmhCUDN2VFdQcUVzYjd3NjI1YXNpUDhkY3VpT1Fubkw5eGVrWG1MLXlMWjQwbmkyM1F1REthSnhfdzBjajZjUFpHUmhINDZjWWhud1RBOVlGQ1NWdVU2MUhOZw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:37:39 GMT",
-    "summary": "",
-    "source": "PRESS9"
-   },
-   {
-    "title": "美 법무 \"엡스타인 파일 추가 공개법 일부 위헌…법정서 다툴 것\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sMnR3S2NxazFUY1hNM0Z4WEdSZzJKTURCUDA0Wk14WGdURlRUZkxGRnhSOWR5LXQ1UmFscUJXTXNPZDZWNVhnRFdhbDhrbERkT1IyaDREOV9rMk5CU3FPLdIBeEFVX3lxTE5sUktMNG5tWllqRFNwSlk0ZFdZaWZsMHZZdkxRdjZJRi1LTGdzV3FOVUJ0M2ZtanhHcjZkZk9CaUhaVUhVZl9fejR1c28zMHVRNjJzbUtSZ3RXaTlCX0lLMXBEMm5GYjFiUDEyZGtvbU1uVUxqVm1peg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:36:20 GMT",
-    "summary": "",
-    "source": "뉴시스"
-   },
-   {
-    "title": "셀트리온제약, 공정위 CP 첫 평가서 A등급…준법경영 체계 입증",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11V0xvOGczRjRxTHpYMXU4MC1SMVlldGxLdmU2VTdWNXJUSTJNdWxmWXFKaDVRQUxvWjVmenZidXdLQUFnWWhmSVJxSkllb0JxQnRxeF8wTmZlaHJxSFdoQ3VmUF9LcWxteGxwTg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:35:51 GMT",
-    "summary": "",
-    "source": "바이오타임즈"
-   },
-   {
-    "title": "GC녹십자웰빙, 공정위 CP 등급평가 'AA'...첫 참여 성과",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSNWdfMnIyLUVIUnBvdGpuMWVTZ2ZaUlhrX1VJX3VXbU94QUsxWDJCQUp4aU9uN2NhLTJxN0JSeDBNRHpJWUtuVmk2UjlNSk5YRXRVdWxyYl95eUZfd1BEbHN0aWh1Zw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:32:56 GMT",
-    "summary": "",
-    "source": "PRESS9"
-   },
-   {
-    "title": "종근당, 공정위 '공정거래 자율준수 프로그램' 평가서 7회 연속 AA등급 획득",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MczRFS1YtcU45VFlZb291T1pXMHktS1loeXFhazNaSE12RkVaMlp5bmlGQWtzNXFuRzFidXV6ekYyVUt1NDJ2ZU9CeGdQT1FPanFVanRKaUxZQjRySUFOSl9EU3VETmEzNkxYOEM2a2tvcDQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:28:01 GMT",
-    "summary": "",
-    "source": "비즈니스포스트"
-   },
-   {
-    "title": "셀트리온제약, 공정위 CP 첫 등급평가서 A등급",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2YnhfR2NUZ2tBVEtKd0w2ZHZERkhEWmpJMVFGenJyS2VuVVI0TlU5NUF1V2NRZ0wxaUJmUGJXSi00RmlibVpGV2s5SmxPVExPTnJ1RW16LXpQVVBzWmxqQ3hZaEl5Zw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:24:40 GMT",
-    "summary": "",
-    "source": "PRESS9"
-   },
-   {
-    "title": "동아에스티, 공정위 CP 등급평가 'AA등급' 획득",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TNW9xQlVoaVgxcUVMNUpIZW9ueWtmemk0MnFaam02TUR1a2dqRkUxNVI2dWRpSkhRMGdMSWh3Qi1vMkdrRlM0OEs5c1preEU2U1Roa2NnTVhGWGUwUjBCSFVDQQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:21:58 GMT",
-    "summary": "",
-    "source": "보건신문"
-   },
-   {
-    "title": "동아에스티, 공정위 자율준수 평가 'AA등급' 획득",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GX0ZpWnpIRElOV291QlNHa1RTazdMYUNTTVB6RTllZG83UXVxYmtSejlnVHJzX0hDaEJzOGF0dUJQcTg4TXJocTZ2N3dzdWpEOGEzWlhqSmJNSDR3S1VuWg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:20:12 GMT",
-    "summary": "",
-    "source": "뉴스1"
-   },
-   {
-    "title": "엡스타인 미공개 파일 언제 풀리나…美 의회 조치에도 장기화 전망",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kRzhXNldGeDFXVmtiQ0l0cFNhVGF4VTR2M3VmQnhQczhpUHprUmV1RUJpbWFGQnhuRkhWbDc5aGx0aFE4eElVLVNUNm1hX3lGYU44VXZKMDNYRERGSXhMMNIBeEFVX3lxTE5GamZkWURPWjRENnRSb1FUenM5WGpPV3Q1TFR0LTRscFU3dUp6ajdRUlpLckpwczRRejRvYW10dHhSTmJJSGF2Qk5UNkdmQ3A1NE9QbG1NQnY4T2tHcm54NTNRS2pWMUN5LWtFTS13LS11Xy1IWUU2QQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:19:41 GMT",
-    "summary": "",
-    "source": "뉴시스"
-   },
-   {
-    "title": "동아에스티, 공정위 자율준수 평가서 ‘AA등급’ 획득∙∙∙직권조사 면제 혜택",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vMDZNNTFJT0trcFRFbnNhMlhYRUhydFlWeG9UWDkyZFJSNmJzY0RybEY4Z3d2djBydFh6dHhmU1NGU1ZyWENlbDVwSlZRVFQ5RjhIem4zeUo2UEF5OVBYeDNyVzNZMW4tNTJCcg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:16:00 GMT",
-    "summary": "",
-    "source": "바이오타임즈"
-   },
-   {
-    "title": "HK이노엔, 공정위 CP 평가 ‘AA등급’ 획득…과징금 감경 혜택 확보",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veHV2aEdaWl9JOEV2a0prdWpDUl9SbDAxTEx1Y1c3a2ZobFRPdHlxcGpPVXpzQTgxX1F4bVJ1a3RSUmxmeTBERThlaGhZQjUtTHR5MWZ5a2xBRE4zQ3kyODh1eC0xdlNNRTRXVg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:12:38 GMT",
-    "summary": "",
-    "source": "바이오타임즈"
-   },
-   {
-    "title": "법무부, 외국인 불법 배달 집중단속…불법취업 유학생 원칙적 강제퇴거",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkS1R1NTZ5TzBGR3JsZmtLem5RWk12RzRYQWh3aFc0RXZZcm9BTGtKMHRzZXl2XzFLT2p2Ti1RU1dUNGp2N2pvd1A4UHpONFpkYWtRbFJLMjRxblZjOUo2VXNnekhTak9BN2otcEpqX1Q?oc=5",
-    "date": "Fri, 18 Dec 2026 01:07:17 GMT",
-    "summary": "",
-    "source": "신아일보"
-   },
-   {
-    "title": "법무부 청소년 범죄예방위원 인천지역연합회 서구지구, 2026 송년회 및 장학금 수여식 개최",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MdFppY1ZCakE1V2lVR0ZBSFBnSU9KalJWNmY2cG9jV0NESjFnVjRBdjh0MUVJakZ0QlhtaDJwaGk1NVdleTBOb1NhMGgwV21UQjNGM19DUkFhNFNldW1Xbw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:55:04 GMT",
-    "summary": "",
-    "source": "매일뉴스"
-   },
-   {
-    "title": "종근당, 공정위 CP 등급평가 'AA' 등급 획득…7회 연속 유지",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YZ1Z0Q0FhVGdYb3otZlJnX1RiWTVzVERfMEgyTmkxbmNJT19iWTFWTUwtYjdPczl2a1JfNDAxWlhXMkY4aVprMzRaMmlQZkZYcFhuczJ2NERhbDN4a216TTUzSVMwQ19UazA4QQ?oc=5",
-    "date": "Fri, 18 Dec 2026 00:53:12 GMT",
-    "summary": "",
-    "source": "팜뉴스"
-   }
-  ],
-  "fund": [
-   {
-    "title": "신진창 금융위 부위원장, 정책금융지원협의회",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42MUNXWmZuYkYwVF9wRjdUV1lTelFXc2lNVmh1NVJQOUJCeC04RS05ZU5tS2N0MmVZZjBObVUtYktTc1VxNUtRelhGUQ?oc=5",
-    "date": "Fri, 18 Dec 2026 02:13:23 GMT",
-    "summary": "",
-    "source": "뉴스1"
-   },
-   {
-    "title": "금융위 내년 정책금융 261조원 푼다",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11Y3hnODk0cnlEVmlETVBvWkFqMHczSEFucnlxUXJOeVdFaGJPenZWR3hyd0E2NUtGX0MyRVZNdmsxX25aSHlRNkNmSEhDRXFqNFZwZGY0LVBRQXpNRTlqOWY3U1F5ZmdFNFpFeldYUdIBc0FVX3lxTE9tWkpzbHJlT1ZZV1V4eHYwaURyUTdhdUEzbl9BN1FuNFUyVU1lazI5V1NQZU5VTEFqaHR5YnVFSjd0emctTlBlMEZaSzFnaUllVFEzTlJuZ0VMdV90ckVScXNFLWpaY1V4UHVXUHBvSllPdHc?oc=5",
-    "date": "Fri, 18 Dec 2026 02:06:44 GMT",
-    "summary": "",
-    "source": "세이프타임즈"
-   },
-   {
-    "title": "금융위, 보험사 해약환급금준비금 완화…배당 숨통 트이나",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DanlId3piZW9NZlpYVkpOVGF0S0NKZ0ZHTllhX25XRFNnUmFJdjFTTHNDbmZoZ3ZaSTByTlFxb2RnOGZtaTdhdWJrWXJyb3U3OXBEVWdDTTBXclZKNDZlc0ZWM1NqWElJUFE?oc=5",
-    "date": "Fri, 18 Dec 2026 02:04:56 GMT",
-    "summary": "",
-    "source": "금융소비자뉴스"
-   },
-   {
-    "title": "내년 정책금융 261조 원 푼다… 비수도권 공급 비중 43%로 확대",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlNVNtQVl0TGpvbWdzLVdrQzNWaFlVZ1pUR3lMLU1NbEQtOGhrSnhhbDJsU0huMDA2d3ZQejU2cHpfM3RPTWo3dU9sRlg2Q2RVaUd1R281SkZCaUxWZlBKeXdRUUwwbmhjX29qVzN3?oc=5",
-    "date": "Fri, 18 Dec 2026 02:04:00 GMT",
-    "summary": "",
-    "source": "한국일보"
-   },
-   {
-    "title": "보안 강화에도 뚫린 4대 은행…금융위, 5대 지주·은행 소집",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NNllKdktGS3pfOEVSUC1EOWpVRVNKTFNpUTVKaVhNUms2aFJpOUphZ296ZGlIOVJhM0xFYU82M0FmRVo3Zi1XX25FZkxRMHpnLThUVU85ZjNvdmIwR01iRXduZDk1Q2NBYkJjcUNXa9IBc0FVX3lxTE05cUZRSXNmN0xrYVViakQyY3htTGtXVDRpMHBELW9KRFRjdVZXQ2dXY0xDWHZuYlZFaTZRN29BaUR2RHA3OGNLdW4xTWNfMDlaSDJTS213aVdKblRQaWNCNGRGM184amgxU2JsdGhBSFlvTUU?oc=5",
-    "date": "Fri, 18 Dec 2026 02:02:55 GMT",
-    "summary": "",
-    "source": "시사저널"
-   },
-   {
-    "title": "관세청, 해외 통관정보 제공 국가 늘린다…청장, 경산 K-뷰티 수출기업 방문",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jeGRyVWZDdEF4d3FlaWllZ0ZvWWplcVlWUXRHTnlGOTR4eHpEc1hOZUJmYWQ0YmoxWHBwMzdjdjM4bUFiYWlrRzYzZzZRb3VqQ2RfV2JSMkExZnJNaEs1X3hpMA?oc=5",
-    "date": "Fri, 18 Dec 2026 01:55:21 GMT",
-    "summary": "",
-    "source": "우리일보"
-   },
-   {
-    "title": "금융위, 내년 정책금융 260.5조 원 공급…160조 원 5대 중점분야 집중",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tSFRnX1NxdWc2aC1ZOUx6YkVKVUc0azU4b1JFYlVFUGpRWXExc2pXNWl0MFMxbUNadldGbVdhdjk5c3MwM29ta3cxM2MyWG96VS11YjJyd21qUVk?oc=5",
-    "date": "Fri, 18 Dec 2026 01:31:00 GMT",
-    "summary": "",
-    "source": "KBS 뉴스"
-   },
-   {
-    "title": "관세청 김은경 주무관, WCO 품목분류 인증교관 공식 인증",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qQ28ya2pjb1pnZVdyUkNYY0N1aEJqbDFRdkJXYjVlRTZGZnZHMlFGUjZ6YVoySzN0dzRGWDlGZUFxMHQ5djk0UVlQVUJqeUMtMXhma1ZoYktZWTJ3emtBQV91V1l1UkpRS05OcDhvRQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:30:19 GMT",
-    "summary": "",
-    "source": "조세일보"
-   },
-   {
-    "title": "금융위, 내년 정책금융 260.5조 공급…5대 전략분야에 160조",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdDNLZm9sazRod00wTWZ4b29HOWRKYWNEWUQzSmNhdHNUT0FJc29ub2YyaE5DSUR5d2JKTXVRRGNhNUhOY243VjFtNkpZNHhQczkyMzNLZDNDbHpZaVhMano4YWsyOWRNOC0ybWdXeXh5SUluZEMzT1hLRlhwemNhUktQOEtUQ19pLVpWQUYxWlpKZG5KQlBWUmFBNy1sX1dCSHc1X0pYeVk1Z0x2QnFjcy1zS2RiUXBSUmNFV1dRb0NmOTBMX19JSUE4NWNPY1NSX1piSmpGMGR1TWJzNExxZGJTWDFyU041SnVGSncwMlFLVlF3UTBuRA?oc=5",
-    "date": "Fri, 18 Dec 2026 01:30:00 GMT",
-    "summary": "",
-    "source": "데일리안"
-   },
-   {
-    "title": "4대 시중은행 잇따른 해킹 피해…금융당국, 5대 금융지주 긴급 소집",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENnlINThEMG9FV2RJODNiUmRnTEE5OGhybElwQzJfV3pZMVdfeE5WcWZjaS1ORHdWY1pEREs3OHo0RGJXYzA5bDFsWXBTZW5PTnkya1hBVl9scnRTOFdqdXE5NzAwMHJjNkN2bQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:26:33 GMT",
-    "summary": "",
-    "source": "메디컬투데이"
-   },
-   {
-    "title": "금융위, 해킹 피해 잇따르자 5개 금융지주·은행 22일 소집",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VcUJlaUVjUXJrR0VKOTlyMUpTaktiMWJSS1VqQlNlYnFRSTBxQWJ2UTRiQ2NGaHQ2Q3dnTHNsdkdPdzdOenZ5NS1Tbldya2YwdlFGNWltNFVGQ1Fa?oc=5",
-    "date": "Fri, 18 Dec 2026 01:25:00 GMT",
+    "title": "현대트랜시스, 공정위 자율준수 평가 2년 연속 'AA' 등급 획득",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rSzU1MS03UWYtRVZEMWZSMG5iMDBJUURyMkhuUGtXZENaa2djaFBiN0FQMy1FYUZDNFljZlE3SHdDY3JFUHFqZ0FHcV85YjZ2ckpsRGpYYTllUm8t?oc=5",
+    "date": "Fri, 18 Dec 2026 08:18:00 GMT",
     "summary": "",
     "source": "뉴스핌"
    },
    {
-    "title": "관세청 11월 마약단속왕에 서이주 주무관…국제우편 마약 차단",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CajRidHo2VHJWUmlTUk5SNmE0aE1xVnlHMkpWd2ZyR3lwSnFSa0pSS1VWY0tCdEZDSFUtQ2NLc3N3NDZuWjFNNFVMcldoNlcxUldPaVZfRVQ0ZU5TVkNnOE4ydG9kc0gyMWt2dG1Uaw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:23:14 GMT",
+    "title": "[게시판] 법무부, 주한 아세안 대사단 간담회 열어 협력 강화",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmdEQ3aWx1NTVGUThhbWtTbVcwNS1fQTNtdTBtY1hMRENCSDNkdFp0VjNyTGMwX01jQlBXNmZDRUxyOUpGMm9qNy1MWkNJanJfeHhJZ1dPT0REQ195cUZPTjNPTlY2SnR2ekRQYnJUdjdRWDJZ?oc=5",
+    "date": "Fri, 18 Dec 2026 08:16:32 GMT",
     "summary": "",
-    "source": "조세일보"
+    "source": "연합뉴스 한민족센터"
    },
    {
-    "title": "관세청 김은경 주무관, 세계관세기구(WCO) ‘품목분류 인증교관’ 인증 획득",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3cUpsS3Fmc1lZclNWUnNVYzlQdjRIUTF0UElWbm5tUWxqekRzT0g4bFExZFhISjBPR1JyWVNKNXREV2F4TXp5VzFCSFBnSkRWUzJsLThaLTItOXFWdmpRNGdjT0NpTk5uUGc?oc=5",
-    "date": "Fri, 18 Dec 2026 01:21:01 GMT",
+    "title": "난민 등 17명, 법무부 정책자문단에…\"정착 경험 나누고 싶어\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2dDh5ZUplTmxHS3gtVHZnSDZEYWZZUlZVS2hfQ25OVXJHWkFxYXg3Rk1IYllhZmE2alItN2xKMTJpNnlPMElFejAzY1NycExtZEZVSjJjRGEzQlnSAWBBVV95cUxObkt4ZjZraFlhYjNIV1dDYkI2VkNIbXpoRFhoTUhEakV2RHpKY2pXZjNkcFJvYVFVcE5kMmNJajMxZU9OTUZDZGlKaEIzbllIMW0wSTY5S0l2R0V4aEhDRFo?oc=5",
+    "date": "Fri, 18 Dec 2026 08:04:43 GMT",
     "summary": "",
-    "source": "Daily NTN"
+    "source": "연합뉴스"
    },
    {
-    "title": "관세청 김은경 주무관, WCO 품목분류 인증교관 획득",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Vd0VWUWdtM2lVRzh6Wm1zcGpxblFSMnc4QTU5VEVMWnMwbzBSbXhkUXlsOE1IOGt2Z1MzUC1uUlpid2VTRk9FQjl2dEduM3U2NWd3Q203cXFWejJzQm5tMnV2ZUc?oc=5",
-    "date": "Fri, 18 Dec 2026 01:17:26 GMT",
+    "title": "법무부, 헤이그 국제아동탈취협약 조정위원 34명 위촉",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oUXlRLUs3WnVlaXVBbDc4aEpYOXJzTy1NcXpReHdnamxDUm1mWnpHZWJIcDJFUjZaeEFvbjVjLUpLU2NKRmp3TmhxWVVTQnNYN01UMzBSNmR4QkXSAWBBVV95cUxPMGhDcUhEWlNWMXp5T01wOTZnOGRaZFpuOVJFRGZqdzlVbTV4eGxnYU1QeDYyMmN4U01uYUxlVDNRdTdlXzdkR2JmU3Y5ZjhWOTRLRVY5M1hYbHJVRWhBdUE?oc=5",
+    "date": "Fri, 18 Dec 2026 07:53:54 GMT",
     "summary": "",
-    "source": "한국세정신문"
+    "source": "연합뉴스"
    },
    {
-    "title": "관세청, 11월의 마약단속왕에 서이주 주무관 선정",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Gc2J3eVdHbVgzMVVnTGFWelp5LTM0Wnl4eHJZdWIzejRvbkdfVkN4SUtlMlFqdGh2aEtoZ1pRc3ZNVHZ5OEo0aFJhU3MzX0cyYlVKYWthanFCOWZPYlhPX3BuMVUxUnZMMHc?oc=5",
-    "date": "Fri, 18 Dec 2026 01:15:22 GMT",
-    "summary": "",
-    "source": "Daily NTN"
-   },
-   {
-    "title": "은행권 개인정보 유출 확산…금융위, 5대 금융지주 긴급 보안 점검",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PSmhMZGFIVmYtT0U3ZzZkTWU1ZnN2ZkVsaFd5bTV2VGxKOHFmOUtzRGFWVGV4d0tWWktVZXBmUHh5cklYVHFadEE5OGpTT1Iza1ZTMldqblN0T05QQmRNMTJ2SlpzUXM?oc=5",
-    "date": "Fri, 18 Dec 2026 01:14:49 GMT",
-    "summary": "",
-    "source": "제민일보"
-   },
-   {
-    "title": "금융위 고위직 인사 급물살…1급 네 자리 주인 모두 바뀌나",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00eVl0TWJQcnNWWGFScnFyREVOUW41TG1SVnhTUVNzRWFpOVJPakNjU3dHZHFodkMxRHZRd3c5NVZhb3ZtSnVOR01UTFZHNHEyS2lpdVpEazhPSExqUG5iM3lWSQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:14:31 GMT",
-    "summary": "",
-    "source": "조세금융신문"
-   },
-   {
-    "title": "4대 시중은행 잇단 해킹 피해…금융위, 5대 금융지주·은행 소집",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUjdGdjBuWDBabENtSUhPLVNMUDgtRU9MODFlWG9xc1RuRlNYblUxMGFiUWVZLUVCcnMzY2x4NHNqLU1OME5MMkpLNl94RU9DOG90RlFPV0xNczhLeUNFNnQ4dUNaS2gwX0k0bm1sbErSAXRBVV95cUxPMFdhT2hubTJoV1F4OWZqN2V0VDhfYk1WWmhpQWlFTmJGN3hlSFpOZVJBeEYxNGhNMTRtaWJhVE1jODdEczZrcDhvcm4yZmhHYlVXRHR6cWlLMno4SEZSRjhVSXllemRtMDVKOHU1UF9ZZmx3Mw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:10:26 GMT",
-    "summary": "",
-    "source": "산경투데이"
-   },
-   {
-    "title": "무더기 해킹사태에···금융위, 22일 5대 금융지주 소집",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSncyLVZGeXlwcVpyVEUwWFc0aFhKd0lSTzFnVHBMZVU3R2JOTlBfc290TzRGV0JiUkNWUnc4b2RWSi1UcmNVY0xjdThTa2lBcU9WQmNCYnkwRTZabWZENHJTcw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:07:21 GMT",
-    "summary": "",
-    "source": "쿠키뉴스"
-   },
-   {
-    "title": "은행권 연쇄 해킹에…금융위, 22일 5대 금융지주 소집",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mOGh5OGlKWGJ3OUZRaVF5QjBYb1lMYlZKU0UxeVBxekRldDRVZTRmZmtYRkR2QkpuTFpVeW15VW5MSE0zYVVYWVFvWUUyYkFlZzFsSU5EVjBEVnRjUGdTUkxfeFk?oc=5",
-    "date": "Fri, 18 Dec 2026 00:52:46 GMT",
-    "summary": "",
-    "source": "디지털데일리"
-   },
-   {
-    "title": "안창국·박민우 떠나는 금융위…고위직 '도미노 인사' 속도",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sMWkxYkM2bUZwR3lOanNtc3lrSUFSYzJRZm5JUDU2ZFJ1SDZNSTV0Nl8yUWN0bEtCdWo5ODZ3c09aNGh5TlBhVFZTakMzQm5kdXY1VkpPZ2VXcmNpcjhZeW5R?oc=5",
-    "date": "Fri, 18 Dec 2026 00:39:10 GMT",
+    "title": "'가스라이팅' 계약 취소·변동형 법정이율 도입…민법 개정 논의 본격화",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRXI0ZmtMcXM3amgtLWw5ZVFOWlFmQXQxSTM0MUJJNHZQYjRrN2hmdTFQSjMtYTZ0NnRVWkxUQkRwUHE2TmxoOU5PVG9aX3BqeHdnWVQ4alVTQm1PcVBiNjlKRzc?oc=5",
+    "date": "Fri, 18 Dec 2026 07:44:26 GMT",
     "summary": "",
     "source": "뉴스1"
    },
    {
-    "title": "관세청 김은경 주무관, ‘WCO 품목분류 인증교관’ 인증…관세청 소속 전문인력 10명으로 확대",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQzBCSzQ0ajFfaWtyOElHeUFuN19PWXRSd0tFNHlCak5yZDhzUkd4dDVvQjZrRWtHajFMdGJUbmNIeDM5UkxEOUhqMDlKSTlNbmlnR25TZjAzT2hlUmhzcmlHQXZCV2EtWFltSw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:35:39 GMT",
-    "summary": "",
-    "source": "세정일보"
-   },
-   {
-    "title": "관세청 11월 마약단속왕에 서이주 주무관…5건 7.4㎏ 밀수 차단",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0bGRqRmJweVRtclhsVHhSdVkwdHpPSFhlZHNjdWRzcHgtWkVHMUFVd1lhMmIyUzB0WldyR1EzU0dIVW11VVdXSGFvZmd6ZVR1ZjI2eW1raldMN2h0UkV6VA?oc=5",
-    "date": "Fri, 18 Dec 2026 00:35:01 GMT",
-    "summary": "",
-    "source": "뉴스1"
-   },
-   {
-    "title": "금융위, 22일 5대 금융지주·은행 소집…4대 은행 모두 뚫린 해킹 대응 점검",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtM005MkVNR3FRYmhLaXBVNjRFb3cyWWFhQXo4TnFjalppX0N4VXhjbEtZM0pNZklWUTU2SzBDcGVlWXd1TXp4dzlqeDJPMTF1SUJpejZ4Njhzemllb1dMVHJJRFYxSW8?oc=5",
-    "date": "Fri, 18 Dec 2026 00:30:37 GMT",
-    "summary": "",
-    "source": "제민일보"
-   },
-   {
-    "title": "관세청, 11월의 마약단속왕에 ‘서이주 인천세관 주무관’…‘마약류 5건, 7.4kg 적발’ 공로",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03RmMzLTJmSGJWcjIwb1NVUTRYcFQyNXJBN2FmVmFJN0ZWUHdrQzdiN0k5WTJRbzhJX2dvbjRlQVQ5VkdqTEdNOWoxRkl5SXRqaExsZkJpYmZ0T1ZRZTdJMWJ5QWo0eDliUHA0NA?oc=5",
-    "date": "Fri, 18 Dec 2026 00:30:05 GMT",
-    "summary": "",
-    "source": "세정일보"
-   }
-  ],
-  "biz": [
-   {
-    "title": "제주 첫 AI 데이터센터 '제주 디딤' 개소",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FUVU1X1lVcVRUajZRV3UxejdoTkhsempCWkdSV2E2cm5LT3J6QlpfbHkxUUgya3JGYmJPOGxGME43ZURKSTZLQTU2dVlYOVJsdktvaXB4T3BMaUhvbktCZnF4UWs3Mm1vS3JV?oc=5",
-    "date": "Fri, 18 Dec 2026 02:05:05 GMT",
-    "summary": "",
-    "source": "일간투데이"
-   },
-   {
-    "title": "세종시, 1인 기업·중장년 창업 지원센터 유치",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTmdITGIycm5HN3psUExMbk1SdE1RRVNmSy13cUVFYWVTMkx6ZEhER0MwcVFOd3JKV0ctTnRjYlJ3S1NfRVRZMlVkbHZnTm1fODdtcXpTeGFHV1VX?oc=5",
-    "date": "Fri, 18 Dec 2026 01:28:00 GMT",
-    "summary": "",
-    "source": "뉴스핌"
-   },
-   {
-    "title": "이소영 장관 \"지역 중기 혁신 기회 넓힌다\"",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tOVZkaHZRcmRjTU5RRmpZaWsxVW9QaW9KcEQ2czlsWHBRb1JGemw2bUQ1OWxUTUdVTTRzdXV5dm9EZm5GbU5hbEw5Q2FkOGU5OGRrQ2NEckN0aFpiVmw5MWhndEdLSjQ2RDl1NQ?oc=5",
-    "date": "Fri, 18 Dec 2026 01:19:19 GMT",
-    "summary": "",
-    "source": "중소기업신문"
-   },
-   {
-    "title": "K-뷰티, 페루 교두보로 중남미 공략… 중기부, 현지 유통망 확보 지원",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xdkF6SlZTbmJTRURXYUxJelV0OTliR1BvaHhMU19TNGZzaGhiTmYzMFRYS0s5UHA4Z0lweUZYNnBDeHVIekoyMDJNMGdvcGhYTUJCdU1ySE1Hdw?oc=5",
-    "date": "Fri, 18 Dec 2026 01:18:00 GMT",
-    "summary": "",
-    "source": "브릿지경제"
-   },
-   {
-    "title": "\"지역 펀드가 마중물\"…제주 바이오기업, 중기부 과제 뚫었다",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfNnh1UTdZT25lV1BwUWFhMEF0YUVsWXBnT19SQUF2ckx4bndtSkN3eThwR3lCMFRtZk9UVlhJM2xONW9jajYtQ2VTbTZ5dDBTaUF3NVNjZWFWNDdxc2hub9IBeEFVX3lxTE5QeG1MNFRpaTdnV1RjQk1hUkNVSm1pUTFfRmh3NVg0amdROVJJVnFFeTJhZ1lncXZHZENqQ1gwYlpsMG1XczlIRmZQaVZVWGpzOVc2cXl4ZTVNTHlWR2FtU0JrX3JqUnFVanJraGJ0TFQ2czVTSG9pVg?oc=5",
-    "date": "Fri, 18 Dec 2026 01:16:37 GMT",
+    "title": "법무부, 국제아동탈취 분쟁 재판 외 조정제도 도입…조정위원 34명 위촉",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIdS1yWEZEcElPZ09CSnV1LURrcEk1MzJ0dkRYOUpXUDNxTkRXV3BlbG9xQUtxT0dDZk4yQXVsem9tWnU2UThWRml3VEJ4T0hXcmgyYnRxa2lmcjVJc1BybtIBeEFVX3lxTE14MnR3SnJnOUxUb0FBeFRxZHVzMTN6MGVxRW9GUGhqTk1aMzNHTHhsZkxRcDZ2VlFUMWFERTJDMW45aTRSREV3OUk4X1BkUncza3lUSm5UTGgzRllUeWhwU29QXzA5OHVSUW14QnN0THM1aXlkdGlZdw?oc=5",
+    "date": "Fri, 18 Dec 2026 07:41:18 GMT",
     "summary": "",
     "source": "뉴시스"
    },
    {
-    "title": "\"제조기술에 아이디어 더한다\"… 중기부, 지역기업 동반성장 추진",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tQTgzV2ZOODBhMmZOcXRLdkxreEZWZFlNbTdKSUhRWDVDWF9oSFc2NDZFU1dVcDdfMnJXTnNKRUJnVkdSNHVaR2NXcTFySUt4VUhzTndTcWQwYVh2ZGpMQXRra2w?oc=5",
-    "date": "Fri, 18 Dec 2026 01:16:22 GMT",
-    "summary": "",
-    "source": "매일일보"
-   },
-   {
-    "title": "중기부, K-뷰티 중남미 판로 개척…페루서 수출 지원 행사",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLM1djWVlDNThJNTZLVEk1SDdWQU9LTFA2TGV1RFVPalljaEcxRXg3WFdSWDdGQmhMZU9qZ05UdzVZMXRzVGhpcDVISVpiR3lBMFdsdG1PX3NXX2FmQnpLWE5yc3Q?oc=5",
-    "date": "Fri, 18 Dec 2026 01:16:22 GMT",
-    "summary": "",
-    "source": "매일일보"
-   },
-   {
-    "title": "5년 새 수출 8배 뛴 페루...K뷰티 중남미 시장 공략",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tQTNkR0FJd3U2R1k2cXg4Z25XZ2RCcVVCZXFGUjRuT295RWdzcnZVSS1XYlZzeXgxWGE0VmNMRGJ4OGpIZlBka2YtZTZJNXExLWIyZmhNcFZCUQ?oc=5",
-    "date": "Fri, 18 Dec 2026 00:37:46 GMT",
+    "title": "GS건설, 공정위 CP 4년 연속 우수",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTlVZbkJNb2FHOWtRSUs4OUd0WG5ubmJ1RTYwQlJNWmpXS2UyNk8tQXZCUG00UE5FR1ZjZnVmTkowdXlQZGJxX3B1V2t6aGF5V3pHWUZoTy1aUQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:36:27 GMT",
     "summary": "",
     "source": "파이낸셜뉴스"
    },
    {
-    "title": "한유원, 소상공인 현장 소통 159회… 온라인 판로지원 실효성 높인다",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vOVVDSS0yYmlwOWZnNTJWOTZkeUliRVpqRHJOVlhOM3dIWGtNclFBeC1SMVY5b3hlakNkTjB6Y18wQjVfdm16aWhRV253ekYxTXMzMUtyTS1mZw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:17:00 GMT",
+    "title": "법무부, 국제아동탈취 분쟁 조정위원 34명 위촉…내년 시범 운영",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmdScW5wbGFyajRIMTNjUW9sVFVmVmttQUVaNlVuZjQ4bFlsaTZFdk4yZUlWeDhtZkQ3czNSSFpQc1dXYjg2c1VwZW9FMzR5eWJ4bkFaUVR2VWUwc0xKLXRaVENQekZab1ROZDVwSldqcV9HeV9xUEh6bDk3c3lZWQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:35:40 GMT",
     "summary": "",
-    "source": "브릿지경제"
+    "source": "이데일리"
    },
    {
-    "title": "대구·제주 지역 AI 인프라 본격 가동, 지역 중소기업 전환 지원",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40SUs4aFM2OW9ZaE9CbDJyMFM4bnpScjBsMTlCRDRGbHBzRkphR1pIcWQ5SFl5M3lIUWtKSFZPZjN4NDFNNUlqdUo1T2h6OEhINGxoNm1tV3V4anEyTkhmd09HZlVIVjZlLWc?oc=5",
-    "date": "Fri, 18 Dec 2026 00:09:42 GMT",
+    "title": "주요 건설사, 공정위 CP 평가서 우수 등급…SK에코플랜트 4년 연속 'AAA'",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2FuNDhsRTg0aE1rR3dRT21fQkZlZmJwR3BRRDlHQmxpSkl5d2wxTTJWVEZUVU5jNWhULVpOMWpVenRpLUtJbS1OWkU0LUZkWC0wSWJ6Y0cteHAzZkhBb2lwSzdLcVA5dExNZHRwRldvQnEyQjMtaHdIM2kxLTVQS2RtMXI?oc=5",
+    "date": "Fri, 18 Dec 2026 07:30:42 GMT",
     "summary": "",
-    "source": "도민연합뉴스"
+    "source": "글로벌이코노믹"
    },
    {
-    "title": "“공장 없이도 혁신 기술 사업화 가능”충북 청주에 ‘제조창업 공유공장’ 개소",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55Y1ktcmdqUGpITjlOdFpUZmVTQ0pMSDVfMkNnNVFfbGxFa2s4ZnkydWJGNFhBRmppTlVkSlRTamh0NnlqWGZNelpnNFBzN2RxZzJZT3hDLVEyWlFpMVJFVkwtOURUVTUwY19QUUJRTQ?oc=5",
-    "date": "Fri, 18 Dec 2026 00:09:09 GMT",
+    "title": "법무부, 국제아동탈취 분쟁 조정위원 34명 위촉…내년 상반기 시범운영",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sQ3Vfc3U3MUdpOVFBTHFEc1dYa04tanBPbkFONFA2cC0xWnVCdWZEOVc2Q29BN0tuWG1uYjdoejA0Q0VxMmhXYXdoQmM0Y0p5UHFTaHRNVDZsUEhSUjFzX3dSN0w?oc=5",
+    "date": "Fri, 18 Dec 2026 07:26:19 GMT",
     "summary": "",
-    "source": "뉴스파이어"
+    "source": "뉴스1"
    },
    {
-    "title": "5년간 수출 8배 뛴 페루…중기부, K-뷰티 중남미 진출 지원",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmlWbThkdm5pUDJuNnZWVTByOTVIU1kxRnhVeTZNZ2FrYjBDX0hwS24yMlhOVW9qX1h5a0VoanVBdFlyX3hNYWhxX2wxQkN1NHFGZzlIMkdkWW42SnZQYllGYUdxUzN0cm9jMEtBc1hVREpHSEN4Q0FudkFSdnJNWGdHTGpOcmxNcHM3SDRDNXjSAaQBQVVfeXFMTnhzaVJrbDhKSm5PejhpS0IxU1l3THFNYzFxbWkzRjZzOHFnVVJmUHVLUVcyWl9tZWxmSTgzZjVjeWM2TDVRcTcwcTRCVEp2NkdCbmVkRWZJZHhRbHVfRnBWa3dUY2dnenpRbWVIYnlHd0tWV0o1WWlGSE1EMmhEQlExX0RoZ081blhiN3J2ODdoQk5JVjdSUG9rTU4yNGhVRUVsMGs?oc=5",
-    "date": "Fri, 18 Dec 2026 00:06:00 GMT",
+    "title": "법무부, '헤이그 국제아동탈취협약 조정위원 위촉식' 진행",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16ZXNnNjJOZV82VElMN0lwRVI4b0xzVlVwRERlNWtPcmJfMXdZQTZDRk5wbTJXX3VtRU1xaTJfeU1HbDZkWmh5emdPUnNjR3RQanZMaGUyMEtIRzltVG1qZlRLYjdCWHlL?oc=5",
+    "date": "Fri, 18 Dec 2026 07:06:16 GMT",
+    "summary": "",
+    "source": "수도권지역뉴스"
+   },
+   {
+    "title": "NemesIIS 공격 확산…미 법무부 피해 공개",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYkk3RHVPS21waGVFRXFHaTRVMVVVQkk4QXk3M0p5dDg5cnI4a011UE9ZblZMVDlJZEFhaTVnbFhqbmtzRTd4Vnp6Mm5GUkRPLTJBbFZNRk5Nd3p6TnJoQnVTeU5oTjZzOXVTMQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:04:39 GMT",
+    "summary": "",
+    "source": "데이터넷"
+   },
+   {
+    "title": "[오늘의 브랜드] 삼립, 공정위 ‘2026 공정거래 자율준수 등급평가’ A등급 획득 外",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISW4yOFRyYUFIMUhJbUF4TU9ZNWVmZUdXYjZxc0xTQmlpS1o3YVZISFNaaC1OSW52VlNxdWZfV0hmaGJUYlktSXplVTZTM0ZOSVBKMEh4TS0yR1VYUlNjTGdsN2t3dmRkQlByRg?oc=5",
+    "date": "Fri, 18 Dec 2026 06:32:30 GMT",
+    "summary": "",
+    "source": "베이비뉴스"
+   },
+   {
+    "title": "김영식의 SK에코플랜트, 공정위 CP 평가 4년 연속 ‘AAA’…제도 도입 후 첫 기록",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OV3VNUWJ3ejRZYVJnTlZiN2gzSzFUQy1XZHNzbDJ3NVlfQlA2VnJiUUNDYUlWVU8wVFZNYVdLZEc1MllKMmIyTjVLUkJlbXFMLXVVT3E5UVFlZ1I1Rjd6ci1QY2lQeVk?oc=5",
+    "date": "Fri, 18 Dec 2026 06:24:24 GMT",
+    "summary": "",
+    "source": "팍스경제TV"
+   },
+   {
+    "title": "HK이노엔, 공정위 '공정거래 자율준수 프로그램' 평가서 4번째 AA등급 획득",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SbjlGYWRpT1AwWjdKUHAyUjAtbFB1VmJMb3hFcEhROGlZaFJ3eDJ4ck5fQkRwMzVDMnUtYWlQQ0oyYnZzV3plZE9pTFpRd1R2d1NBNmwtWTdYTTZ1SjF5MV80QmlfYVBqZUo1dnRNdFBTeFk?oc=5",
+    "date": "Fri, 18 Dec 2026 06:13:15 GMT",
+    "summary": "",
+    "source": "비즈니스포스트"
+   },
+   {
+    "title": "HK이노엔, 2026년 공정거래위원회 CP 등급 평가 ‘AA등급’ 획득",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oRmFBNExVWkpSOWdpcWZ1bEVVbVpPZHRfZVItQk1McXEyYlZYRFNiZTByNmRtLUV0aTZ2d3ZzckhRQkxLWGktRTVicEdHRXFrMlM4aHd1MWQwaWdUbmFHa0ZWc3MxbUowcXJr?oc=5",
+    "date": "Fri, 18 Dec 2026 05:59:13 GMT",
+    "summary": "",
+    "source": "CNB뉴스"
+   },
+   {
+    "title": "삼성중공업, 공정거래위원회 CP 평가 ‘AA’ 등급…협력사 상생 경영",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2XzVoV0xYaUVtOXBLTHRQNEQ0M3Z4cnhLRUs5YTcxbzI5bTZMQ3QxRVdOcjlTeDVzOVpVSWFPcWhpTC03QTdoYV9XQUo3aGs0b2NZbFo5NWtsU0t2ODZaOEFTakQ2SmNaV3NETA?oc=5",
+    "date": "Fri, 18 Dec 2026 05:53:29 GMT",
+    "summary": "",
+    "source": "ER 이코노믹리뷰"
+   },
+   {
+    "title": "현대건설·GS건설 등 담합 의혹 조사에도 ‘공정거래 우수’…공정위, 제도 손본다",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FOGlPc1lBX2JESGN4SFNrdFNSN1VaWmdUdHlfUTBDXzB1Mi0zVXdzaF9lUVh4SjBBNlg4c2dWZTJHRTVMWHdXWFRnbzBBSW9DUlcwVmlKTDdOazZvR1hGcUhpbHRXSDdq?oc=5",
+    "date": "Fri, 18 Dec 2026 05:47:44 GMT",
+    "summary": "",
+    "source": "녹색경제신문"
+   },
+   {
+    "title": "제약업계, 공정위 CP 평가서 잇단 우수등급…준법경영 강화",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBId250LU9JVWRYQWFpN0pFUWVsWVV4ekZYV1FXMTQ4MGhaMXZIOXV6MFVkRi1FT0wzVVFfY01DMERDVGZFRHlNOEgtbE1VdFoyZTNnMjdaZFphZGJjT1NpQktXZVF1Q1J5anMtYkxSWW4?oc=5",
+    "date": "Fri, 18 Dec 2026 05:36:16 GMT",
+    "summary": "",
+    "source": "신아일보"
+   },
+   {
+    "title": "주병기 공정거래위원장 \"기업 국적 상관없이 동일하게 법 집행”",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JbHIyQUFfTTFnU1p5WXV1dTEtNW01TGZEUnROeWRpNFBRdmlzeU9mRFB4NGdMaFZlMzBVVVBCNk04cWpSQ2JjSnZoTnZxVzczT3dLclJDV2MyZw?oc=5",
+    "date": "Fri, 18 Dec 2026 05:26:21 GMT",
+    "summary": "",
+    "source": "한국경제"
+   },
+   {
+    "title": "영풍 \"고려아연의 '황산 반출 차단'은 공정거래법 위반\"...공정위 조사 결과에 쏠린 눈",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjcDFlT0o2emptSk1WcDh6WjNFTWwyME1GbkJ3cUdORktkbVlPcV9DQ2swRmR2VGgtbFdTX1Z6VEptV3lwZ0dlOGVKXzdkbUQyS0hDeXQ0Z2ZmekpDUzVtcUxxMDRXQVlCVWpFOTV5Zlg?oc=5",
+    "date": "Fri, 18 Dec 2026 05:20:07 GMT",
+    "summary": "",
+    "source": "오피니언뉴스"
+   },
+   {
+    "title": "공정위원장 \"국적 무관 동일한 원칙\"…미국기업 차별 우려 반박(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WNWFxSkVia0RTQVpsdVBFODZVWTlLYTdzOU9DNUlkRmlpVEM4RGU2MnYtSm1GekxSb1VKcmZqaE1DYk13c0JsUk1MTXgybzdEa2pPUkZBSXYzZGvSAWBBVV95cUxQM3NFSC1JT3hqUGFTcEpBMVhkMWJacWo2N3pObFMwMHcwR2dIMUs1SzU1eUxucVhBaUpGMVN1R3kyMGNBeWZsdWlSWDlMM1ptS2ppWlotWVc0ZkdCUTZ6S3A?oc=5",
+    "date": "Fri, 18 Dec 2026 05:17:27 GMT",
+    "summary": "",
+    "source": "연합뉴스"
+   }
+  ],
+  "fund": [
+   {
+    "title": "이억원 금융위원장 “AI 자금 지원이 내년 금융당국의 새로운 과제”",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalJuVVU0WElIRWhBZGFNWkVRV3VNYVhZY3JqS19SZ1FTRW1xUlhIZF92SVBUQ1dJM1dMSWtSc2F0cFVoTkZnWUdtRVVFb1BnYW50V2MxY0hZTS1RUTJTQ0J6QTVybGQwUi1BYnFpb2g2V3I2T1J5ckIxUDFsZmpKMNIBlAFBVV95cUxOcjVyX3hUV3ZqQm90UGtKczJLd0MwVXprRHRsc1pqT2lwbDVtNzVwZWJLVXc2ck43Si04WUNqX1p0UUxXWTV4anlyUy1oS0xVczJ4Qmx0YkN0bFk4X2JNcUx4WjF3bHcweWJDUjVoUVRLTmpiQUtZbWNKMndRbkI3MGNEaHNJUUN4aTIxbWNINFJGXzNm?oc=5",
+    "date": "Fri, 18 Dec 2026 08:47:00 GMT",
     "summary": "",
     "source": "Chosunbiz"
    },
    {
-    "title": "위기를 넘어 새로운 도약으로 2026년 재기지원사업 성과공유회 개최",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42VVhHcDI5VFJUZVFNWWdLSkc2YWlqNTMwaV9lNUJuRjl0UzU1NF9MNDZFSEJVTmtyX3VMbDViSWZrUWZHa1hXeHB4a25vcmxTek5BLTZpcUJTSFVLQ0VKQ1AxRHRwWHAtUEhKNQ?oc=5",
-    "date": "Fri, 18 Dec 2026 00:05:32 GMT",
+    "title": "이억원 금융위원장 “내년 AI 대응·고금리 리스크 관리 과제”",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XelpNX1V5TnlsQkdBaFRDMFdRc3FRbVYtYTdGODgzaVk3UGZSOUdfM0doOU1HYXhzRmZ4cE5idDh1QWxNYjJWWG11a21uS19CdWdGSg?oc=5",
+    "date": "Fri, 18 Dec 2026 08:31:00 GMT",
     "summary": "",
-    "source": "메가충청뉴스"
+    "source": "이투데이"
    },
    {
-    "title": "중기부, 기업 간 협업으로아이디어는 신제품으로, 특산품은 대표상품으로",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNSDdyTDlMWF92bU54dWx2X2pmdUE5WnhhSmp4QnEyaWNFUnVscXNhQjNWVUV1dHM0azIwU3VtY1VCRC13dm80ajJJMjZwbV8tYTJXWGh1blVwT1FSZHZEbGhn?oc=5",
-    "date": "Fri, 18 Dec 2026 00:02:14 GMT",
+    "title": "이억원 금융위원장 “‘오디세이’ 같던 1년…내년 숙제는 AI 괴물”",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Z2NPeGR2dUxoOXBMOGI4NGJNNG9CZjZITmJENVNvMVhlTVB1NWZrTEJsRXRNQXJoM0FNcTljNGw2dm1PQ3dwdXZXajlGSHVmZDg1bzVWWHY5dWJLVDMzZHN0cw?oc=5",
+    "date": "Fri, 18 Dec 2026 08:22:43 GMT",
     "summary": "",
-    "source": "서울Pn"
+    "source": "쿠키뉴스"
    },
    {
-    "title": "국경을 넘어 정책이 만나고 기업이 연결된다… ｢한-페루 스타트업 정책교류회｣ 개최",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96V28zNWdqQng2QnNGa2xFNU1FRUN4dFFDeTF3NXZHSGlocjF2cFRWbjNLeWlSQzJzTFdZV2dITE9nOVVBRGR2end3cVRvUlhaemIxX29tMV9mRVN0bzQ5S3RR?oc=5",
-    "date": "Fri, 18 Dec 2026 00:01:28 GMT",
+    "title": "금융위 내년 정책금융 260조 공급, 첨단산업 포함 5대 중점 분야에 집중 투입",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lWHNBa2lYdWxCVW96VU9NaWFEdHR3MmVBeVk2VHFIenJzUkJxRHhiTWJQX0VaNFFja0RvN3RtVE5PZjRlbjNQSHlhdERSQjFqa01lRm1PUDVEZjE1U0s4NHFveUJyWGZDdzJKajhLZDdIQ2c?oc=5",
+    "date": "Fri, 18 Dec 2026 07:55:06 GMT",
     "summary": "",
-    "source": "서울Pn"
+    "source": "비즈니스포스트"
    },
    {
-    "title": "국경을 넘어 정책이 만나고 기업이 연결된다… ‘한-페루 스타트업 정책교류회’ 개최",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0YTBYT2xrZXNyUnFBNzEzUVZ6MzdoNUprTzEyTEo0bk5LM3FCY0R0SXBFNzZnVXlqUjl3eDB5N1lJZkRHZzBXdXlLMXdpdnE2MDE1T3VfNDhaenR3b29wZVE1TjBKdjN3bzVlQVdR?oc=5",
-    "date": "Fri, 18 Dec 2026 00:01:21 GMT",
+    "title": "금융위, 내년 정책금융 260.5조 공급…AI 등 5대 중점분야에 160조원",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2YTFlZTVMZm02bTk4N3FuUTJYUXFFVHc4QjJkTzFRUTNIbmVMT2pZV2IzNlB2YVc1bEVkVUtsbWpPWHhJZW1yU1ZVd2ZqVWRGc3NZTENBTTdrc2NfdlkxV2k4cVBqLTJtYTZNek5yREQ3QzA?oc=5",
+    "date": "Fri, 18 Dec 2026 07:51:31 GMT",
     "summary": "",
-    "source": "서프라이즈뉴스"
+    "source": "디지털투데이"
    },
    {
-    "title": "중기부, '2차 모두의 창업' 2라운드 진출자 2200명 선정",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDb0VOLVlwMWkzYUV6QmgyWDVpZkpVTG1uM1VDVHN3RkJrSlJwRG9oZkdFQThxbjVDaTVxeUtJQVZ5bFJfa0NZR2FtLWJuZ2lKazJ1NUNCTmZoT3lXSmRFdVF1T2NzZw?oc=5",
-    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "title": "이억원 \"내년 민생경제 개선·초격차 성장에 금융정책 역량 집중\"",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1ZnFobTR3OE5zLTFTYm9SVjZFbUllY0JrQ3VfS2w0a2k2dkhuQW9iV1pFM2N3WkU5NE9oTUxfRTVYWTlhd0ZBQjhqVWtNbVdHVUVVeXk4Y3FBd2dxczZrX0lraWg2NEZJMWc?oc=5",
+    "date": "Fri, 18 Dec 2026 07:36:56 GMT",
     "summary": "",
-    "source": "벤처타임즈"
+    "source": "금융소비자뉴스"
    },
    {
-    "title": "볼거리·즐길거리 풍성하고 쾌적한 전통시장 만든다 - 중소벤처기업부, 「전통시장 활성화 방안」 발표",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UzFQWnNKLTNQZXcwY3ZCWjQ3Z1p5bUNqMFNfa2gwc1lCWmktOFFJd1JfMDBaMkcxZDk3YmZONWRLRTJNeWwzMS04SGxJQ0RVazZLdmRrT1dQRTVDZHl1ZjBR?oc=5",
-    "date": "Thu, 17 Dec 2026 22:01:28 GMT",
+    "title": "이억원 금융위원장 “가계부채·AI 대응이 내년 금융 과제”",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mTHpXbC1KSFkyWXRRRkhoN2xfR2dEUHJOeEQtV2dxcXl0WDJFME9rX0ZLWGQ5bVlGUXNDOVBEYkIxREVWRDF0cEg3Yw?oc=5",
+    "date": "Fri, 18 Dec 2026 07:23:00 GMT",
     "summary": "",
-    "source": "서울Pn"
+    "source": "재경일보"
    },
    {
-    "title": "중기부, 2026년 지역상권육성 성과공유회 개최",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XaW9wYUdJT2RoTU9MY0FKWU9kU1lEckNETnh5dlZRXy16a3FBSnoxN2NoN050cC04djItVmRwOFpMVVdobTBTQ3pQbXBBMzA3SUV2ZFVLZlI1eDFLRzBYLTJn?oc=5",
-    "date": "Thu, 17 Dec 2026 22:01:28 GMT",
+    "title": "이억원 금융위원장 “내년 생산적 금융 제도화”…AI 대응도 핵심 과제",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5TllDTlhXS0hVWG5RekNQM0RoZ0wyY2oyUktpYWllNzAzZzdBa0pra0lmNzJnTmxUZ2FOQzR4cUNHS0tmOEh2QkFqeWVsRnhmMUJwWENyVWR2S1hrWmc?oc=5",
+    "date": "Fri, 18 Dec 2026 07:22:00 GMT",
     "summary": "",
-    "source": "서울Pn"
+    "source": "뉴스투데이"
    },
    {
-    "title": "중기부 이소영 장관, 전북에서 지역 혁신성장을 이끌 기업과 인재를 만나다",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zc1N2eVFhSXBrMXZjcmJvZ2JQQnZuQjRHWDA3WXhPODNKZGFXNGZrNUw0TEZMWU8wTG5fLWE5QU43QXUzYTNDV2FaTHRqTDlsNzFhVmpFalFRQXhEM2pMSm9UX0ZycVh5UGNSMlJSVQ?oc=5",
-    "date": "Thu, 17 Dec 2026 21:28:29 GMT",
+    "title": "생산적 금융에 힘 싣는 금융위…내년 정책금융 260.5조원 공급",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hSEtvTUZlRi1IZldQUWZIY2UxWkstX0Z3bm92REhxT3JrQUtmWnA3U3l5bmRMVnllLUNHVTlBMEdFcjZ6OHlFUHFVdkFRUDBaWFAtOHVLVDZ3akhMekdMNmZiZmlqbERXeldEVlBQWWRoWm1v?oc=5",
+    "date": "Fri, 18 Dec 2026 07:14:54 GMT",
     "summary": "",
-    "source": "내외일보"
+    "source": "파이낸셜포스트"
    },
    {
-    "title": "상생결제 지급액 올해 200조원 돌파 눈앞… LG이노텍, 2차 협력사까지 확산",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRUVXT0F1SXcwMnNCMVduMnBmc2NqNXZpekJmaWE1SXlpUjZZYlJEVE5VdTJzTWJ2SW1sOXU1b2dfNWhnT1dHVmhHMjZTNjZpQWhDMkE5SXNPdmQ0QlMyamJrbWlucnhvNVBoQUhOcTU5Q3M5WHhzdFNHZDlvVzQyNHp3c1FGaUtzNWc?oc=5",
-    "date": "Thu, 17 Dec 2026 21:08:40 GMT",
+    "title": "이억원 금융위원장 “AI라는 괴물”…금융권 보안·자금조달 새 숙제",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hT250SEh3eEJmN3AtVTlNamwza2RZTGlPSWpYUVJvWTRSQ3ZwazVJTFRJN1ZRREtIdURWR0xNZjZMQW1mdUpfdkU4c05nZFBnX1FTd2UxWUF2NGxjR00wZUItUndaZw?oc=5",
+    "date": "Fri, 18 Dec 2026 06:57:25 GMT",
+    "summary": "",
+    "source": "마이데일리"
+   },
+   {
+    "title": "이억원 금융위원장 “AI 보안·자금조달 새 과제”",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fQ05hT1dmSFE1amVBY3pYWlBYdGNfZ3hiV25CZWVRdV9xN25nZkM0V0Y3UG1PblJIZ3loaFRnd0ttZVBEY3pqTURGdkMxZHlGUzl2WFNIQQ?oc=5",
+    "date": "Fri, 18 Dec 2026 06:54:43 GMT",
+    "summary": "",
+    "source": "세계비즈"
+   },
+   {
+    "title": "이억원 \"올해 금융 대전환…내년 민생·초격차 성장에 집중\"",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qRUJsMEljV3c2NXhWemVIcGdxOVBRQWtCa2RmcERleHVJc05wbHVJM1lSUzMwWXZvUW1OVVVYeGFVVFNfSkJSd0FfcjJITXRvZDFhWmIwRXN5bkhxNjhwYkhfUVlaaE1mdHRsWmtQQmhMNk0?oc=5",
+    "date": "Fri, 18 Dec 2026 06:40:12 GMT",
+    "summary": "",
+    "source": "마켓인"
+   },
+   {
+    "title": "이억원 \"금융위, 올 한 해 '오디세이' 항해…내년 AI 자금조달 지원 숙제\"",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KeHRYbVVMZGFlYkFrdGt4NFZqRGhmazdGTDg3TGtISUEtRUNpWVJNVzhLWTJ5U21qMFpNY0xVN3B2bDdKdlpmdU4xd01pVWts?oc=5",
+    "date": "Fri, 18 Dec 2026 06:35:52 GMT",
+    "summary": "",
+    "source": "블루밍비트"
+   },
+   {
+    "title": "이억원 금융위원장 \"AI라는 엄청난 괴물, 어떻게 다룰지가 내년 숙제\"",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2NBTDJ4WFBJNWhNZTVtRWVlVG9ZYThURGJmUmlnX3g0YWtmTS1ocVVvN3FBWjhlODNSd3gtTDNNQVp6am9qNEh3MU9pYUZITTdzWHV5N201SVpuRlM3eGxCTjd6Ti0za0xNT3REWDNSS19PQmFkT3h2Y1g0dnFLakh4TnBKSDBZenhYZkZB?oc=5",
+    "date": "Fri, 18 Dec 2026 06:34:00 GMT",
     "summary": "",
     "source": "조선일보"
    },
    {
-    "title": "중기부, 페루서 국내 미용 기업 10개사 중남미 시장 진출 지원",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aM3B3allZZTU3MGNBbHBPY3JpaUdCVy04Wi1KNmtMbUxjalB0S0RxbjNId0dYYWN3U21PZ2NRbTBySlRRZXVsVGNiMTFSLUdiYlE?oc=5",
-    "date": "Thu, 17 Dec 2026 21:00:02 GMT",
+    "title": "금융위 기업공시 개선 등 적극행정 우수공무원 8명 시상",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HVTNEdTViQXFzcFE3Wk1zYTRBZ2cwTnBJUE5obnNnV0JxeHBxaTZRTC1OdEpwaDNoWGlCMGhJTE9DdmExbkNLdTlieU5wT1FRWmROSmdocWE2aHZkeFZLTkQ2VFdkQzNvclE0RVdB?oc=5",
+    "date": "Fri, 18 Dec 2026 06:29:32 GMT",
     "summary": "",
-    "source": "매일경제 마켓"
+    "source": "세이프머니"
    },
    {
-    "title": "중기부, 내년에 수도권으로 '지역기업 동반 도약 사업' 확대",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RdVdrWEI5a0FxNlZoc2JlTk5rbDdudnBCdXZBSC1xVE9iZUFkUDE4QlN3QWpRTU8xZ3FnQ3ZpZndpT1FHNjZaZ0ZGNURpNGpEV2c?oc=5",
-    "date": "Thu, 17 Dec 2026 21:00:02 GMT",
+    "title": "이억원 \"금융위, 올 한 해 '오디세이' 항해…내년 AI 자금조달 지원 숙제\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51cXo3VjhEUFF2OHJpNGpHRHQtWkdzZVRSczNwRXRjQ2ZSQWJjTDlodHcxMlNHcVMtMGU3UHJPdFVsRnMtRURzUHQ1d0dfNk1xZExCSHNwbk9wUQ?oc=5",
+    "date": "Fri, 18 Dec 2026 06:25:31 GMT",
     "summary": "",
-    "source": "매일경제 마켓"
+    "source": "한국경제"
    },
    {
-    "title": "스타트업·소공인 공동 제품개발 지원...내년 수도권으로 확대",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VnAzbzU2SUdRMG4xcTM0MTJrc09aZjBUTmhYTG5WRmRCa0lhWDhxckJYNEZpOTlRSzBhQ1FRbkQxeUg2U3lNUzhrV3pDdHhUWW44V2I2ZTN3bi1R?oc=5",
-    "date": "Thu, 17 Dec 2026 21:00:00 GMT",
+    "title": "이억원 금융위원장 “민생경제 개선과 초격차 성장 뒷받침에 금융정책 역량 집중”",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12cG5oYTdpMFhoUEkyUnJ6OUYybmFoeUlzMi1ucmxTWnZ3X1MzenZSMDdXY1E2RXBwcnI0aUZBRUdyNGc1X1VCN0hCeDY0QTV4Qzl6aTVB?oc=5",
+    "date": "Fri, 18 Dec 2026 06:18:19 GMT",
+    "summary": "",
+    "source": "헤럴드경제"
+   },
+   {
+    "title": "이억원 \"AI라는 괴물 어떻게 다룰지\"...금융권 보안·자금조달 '새 숙제'",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCX0ctcGdFRmYwSnBXaUpMQjRxa2FROWZtUlp3dHR2RGRGbFBFM0VjM2JIdHJES1RSNl8xQll2Rm53RVR2SXdXWWtjWWJ2dEpJeUxia3E0NnlndUt1?oc=5",
+    "date": "Fri, 18 Dec 2026 06:15:00 GMT",
     "summary": "",
     "source": "뉴스핌"
    },
    {
-    "title": "중기부, K-뷰티 中企 10곳 중남미 진출 지원…페루서 판로 모색",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDWV9HWVktc1R0Q0RvSUZXVU1XcnBsTlRSWUc2SF9zWl9DVEFfZTF0Y1lBMndWOVpGc1JwWEdJRkt0ejg0RDlBZUZsYlFYX3RTZUJaZQ?oc=5",
-    "date": "Thu, 17 Dec 2026 21:00:00 GMT",
+    "title": "이억원 \"금리 상승 따른 잠재리스크 세심히 대응···체감경기 개선 주력\"",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aR1NZbUtYZnZKVlNoc2lxWk1xRTFVekozdnpfTFJlQWRMRlNwN2FTV1dyb3lndkUzXzFjMWZ3THRfSkdBWmtMTmdkblVLeDg2UTcyRzVlNEl4dkJXbzVJQk9OVzMxT25mbXc?oc=5",
+    "date": "Fri, 18 Dec 2026 06:14:44 GMT",
     "summary": "",
-    "source": "이투데이"
+    "source": "서울파이낸스"
+   },
+   {
+    "title": "이억원 \"금융권, 'AI괴물' 대응 숙제로…보안문제·자금조달도\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUEdtUDBMT0w1d3E0SHZ6bXd6djlWeGJYblNyR0paNWluRTkwZDJpQ0FmNU5ZSi1vN2x4TlFkSzRfNUZQRF9rMDBnVjFlYWVOWWhTakVDTXRFWWPSAWBBVV95cUxORkV0RktDdGMyYUtVclJlUlF1aHFJMDVfZDVHLUlRNmxyODlVUWNXbk0zYVJhbGdCYlh6UzFWcWxJaU1KUHFNcURlVmpxSUJmZFNVREM5T2J6WUEzei0zRnU?oc=5",
+    "date": "Fri, 18 Dec 2026 05:51:20 GMT",
+    "summary": "",
+    "source": "연합뉴스"
+   },
+   {
+    "title": "4대 은행 모두 해킹 피해...금융위, 5대 금융지주·은행 불러 보안 점검",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyTXJqUVBGNzJwOURqM1N5NFUxX2d3a09IcHI5NmFGRGZ3OVNKekgyZmZ0NUNKYnJZVklWNTU2a2VQcFdDVGEyTVREM1VsRTFibjFvWUY1aFlvMkNLLTJ4bkZPUlBsbU1L?oc=5",
+    "date": "Fri, 18 Dec 2026 05:41:59 GMT",
+    "summary": "",
+    "source": "녹색경제신문"
+   },
+   {
+    "title": "금융위, 온투업에 저축은행 돈길 넓히는데…자격 갖춘 업체는 많아야 7곳",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ET1RZLTRWVnNWWEVOLWU3aXZhMmJjOUdvSGNZZkQ5czBNdFBndEJIcjk3VTg2VWE0bi1odkcyNC1fS19lLVkwNk12ZUR2STgzZGs1ekRQX0xOOWU0OVNtdzBTQ0x1YU9O?oc=5",
+    "date": "Fri, 18 Dec 2026 05:37:27 GMT",
+    "summary": "",
+    "source": "녹색경제신문"
+   },
+   {
+    "title": "기업 살린 상폐 완화…개미 보호 놓친 금융위",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ialoxUk04RFM0RGdJQktubmM1OVBneUJacDBTUVhGcHFPTjliSmxMUUYyM2ttWXM0cndORUJSQ2EtNlRiaWJCd0VDc0JybGl6cGdtNlN4Q3ozWlhGVFNnbA?oc=5",
+    "date": "Fri, 18 Dec 2026 05:36:40 GMT",
+    "summary": "",
+    "source": "뉴스토마토"
+   },
+   {
+    "title": "이억원 금융위원장 \"내년 생산적 금융 제도화…AI 자금조달도 새 과제\" By EBN",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45WEQ3LVh5NG5fYjByQVJYSk9kdk0tRHhGSVo5dDJvNlBVZWtYSS15SkNKOWltMmVRVVJsMTV1ckhuSVdWS0ktYWV2dlU5SWpHX0FKU1dvVGN5eHZoRzlzb0xsc3l2UVk4QXBON3VyVGY?oc=5",
+    "date": "Fri, 18 Dec 2026 05:30:00 GMT",
+    "summary": "",
+    "source": "Investing.com 한국어"
+   },
+   {
+    "title": "내년 정책금융 260.5조 공급···AI·양자 등 5대 분야에 160조",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zM3VvOWdfSWtwcngyZnRtNzZkemRkX19CRDVNLWFNQm91TFlHc2d4R0hRNFFJNUhYaXp3OWhqRkptNlVCRk1iZHNNSURGeXZka2lVOGxNYmZYbXl6YnlzZ2sxUmxqSlZZdXc?oc=5",
+    "date": "Fri, 18 Dec 2026 05:26:21 GMT",
+    "summary": "",
+    "source": "서울파이낸스"
+   }
+  ],
+  "biz": [
+   {
+    "title": "노용석 중기부 제1차관, 'K-뷰티 글로우 위크 인 페루' 참석",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sajdzaEFHSUhTX1NScTYwakNkS1FFMHJvX2dpX0wxZjBodXNpSlN6c19yYVRHcldwRU5QbDBJWFFxdUU4d1NabmtWSUJxZmt1NUNhVA?oc=5",
+    "date": "Fri, 18 Dec 2026 08:06:00 GMT",
+    "summary": "",
+    "source": "더글로벌기빙뉴스"
+   },
+   {
+    "title": "한국-페루 잇는 창업의 기회, 한-페루 스타트업 협력 기반 마련 - 전체 | 카드/한컷 | 멀티미디어",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85eHZCQ0RNR210R0JqcV84WWZibTIzSkpncnJTbERySHJHTDQwMlhoS0hETmdwQ1Rya0hmMnlleUFDQjY5Q3U1R2xYVlFWTzh3RjBNYWpvR1BJbVA4c0FLU1hacEVQeWJiZ0c3RW93?oc=5",
+    "date": "Fri, 18 Dec 2026 07:40:34 GMT",
+    "summary": "",
+    "source": "대한민국 정책브리핑"
+   },
+   {
+    "title": "우리 가게, 얼마나 스마트할까? 중기부, 소상공인 맞춤형 디지털 수준진단 서비스 개시",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4aVdQUUdfSmNMLUNQM20xQ2ktRG1VQTZuVVFhWm1Ca1EyR1ZscW8tUEd6RUk2QS1NTHdicTB4dkk0em1ZN3h6Y1NOM2stM3hfYmFrQU14dlRfMW16eUdfZjZ3TnN3UQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:33:45 GMT",
+    "summary": "",
+    "source": "뉴뉴스"
+   },
+   {
+    "title": "'아이디어→신제품, 특산품은 대표상품으로'…중기부, 기업 간 협업 '엄지척'",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpeUpuRVEycDB6UWVpaDNseWNFQzVOMjZodjZYZjNHX1pZVVpzN0x5SXRCSjZsT3JxbFZEaVZiNWlmczdISkRiaGtvSTByYUtrR1pmR0dkM29mTF8tbzNxSzdZUGNRVVpHSl9B0gFwQVVfeXFMT3hJN1J1ZDFrYjdORFM1Uzd0V2EtZ1RRWllWMFZpSWJya3d6S2c3WWJMWVFSTjY3RjBqbVFLUkNDczJrTTBOMWd2UWkzcWZkQ3dLaExORWp5SVdmYXNqaTZNYUFHY0VvbVZIbnVSNkhfNA?oc=5",
+    "date": "Fri, 18 Dec 2026 07:28:36 GMT",
+    "summary": "",
+    "source": "머니투데이"
+   },
+   {
+    "title": "중기부, '지역기업 동반도약 성과공유회' 개최",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ybWtOSkJKZHVxZmlncEdLU011RUNLYWViNnBXNDR2NE4yTVdGc0RDU09qTFlfTkFocHgzT2c0WmVEemRIVlJkV1o1UENJTmhjTEU5RlFIMFk4QlktNGJURXBrNDVzNDF6SjQwYXhB?oc=5",
+    "date": "Fri, 18 Dec 2026 07:26:00 GMT",
+    "summary": "",
+    "source": "뉴스후플러스"
+   },
+   {
+    "title": "중기부, 충북 청주에 제조창업 공유공장 개소",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qc0ZOSkNTRldEYnZxN2hlUlR1UE1yRV9aejhjS0hlYm1jZWdPV2IzekItT2ZmblVGSWtsNTNOSTVicy1vYzRYUXp6YmF2R3Z3NE9Zc1RjbGZUZjhXUi14aHdxMWpnemJf?oc=5",
+    "date": "Fri, 18 Dec 2026 07:00:46 GMT",
+    "summary": "",
+    "source": "환경일보"
+   },
+   {
+    "title": "중기부, 한·페루 스타트업 정책교류회 개최",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfX0ZSWlRrMU5fRGtQekRKZV9KR3dnWHM3R1U1M1l1SU9QbFhudlBFc3JmLVNZeXgtOWJUaFRZSUE0MGF6SFFVVl9qM1BfbWhmN1MxM05tQkxCUm1XRW9XRUMwTVFray1k?oc=5",
+    "date": "Fri, 18 Dec 2026 07:00:46 GMT",
+    "summary": "",
+    "source": "환경일보"
+   },
+   {
+    "title": "핀무브 문동진 대표, 이어드림스쿨 6기 졸업식서 중소벤처기업진흥공단 이사장상 수상",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMzZjMEY4akxZR2x2Yl9tWDNIREt4cFJqQ3VIT1BDYzVOeDltZnhkVTREWi1uU3kzNzJzWUtjLThDbEVFVDJlUXNmZUR3a0IxUDF2VV9RSWtWOTlFa01jZWYzOHZvNUNISjBn?oc=5",
+    "date": "Fri, 18 Dec 2026 06:44:27 GMT",
+    "summary": "",
+    "source": "퍼블릭뉴스통신"
+   },
+   {
+    "title": "구자근 의원, 2회 ‘2026 대한민국 중소·중견기업 대상’ 의정발전 공로상 수상",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05TnJ6Z2phUEdrWGxjU1dhSXBBcjVnd0N0MjZOM0huMmVlTU1ZUk5NcUxVc1pFMTVJUTM2anl4VmhkTjVzOS1nT2xtNjhvRG5QeXc?oc=5",
+    "date": "Fri, 18 Dec 2026 06:17:12 GMT",
+    "summary": "",
+    "source": "경북IT뉴스"
+   },
+   {
+    "title": "전북중기청, 우수 중소기업인·지원 유공자 22명 포상",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcU41dERGaXJUYndEaXFEbkxtajh1ak03RVBxMEQ5d0hCZEZYdmxTVkRURVhIaktIYTA3dGFmOS1obVFjU2VEc0oxV3lHRXBGRnRKUDlIWjlRQndEUmlNZjlLVTBVdEtR?oc=5",
+    "date": "Fri, 18 Dec 2026 06:06:24 GMT",
+    "summary": "",
+    "source": "투데이안"
+   },
+   {
+    "title": "중소벤처기업부 이소영 장관, 전북에서 지역 혁신성장을 이끌 기업과 인재를 만나다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QWmdndEZYTHVPcTd2SFk2Z1hHazlJeUJ4SUdQNTVrV2s4ZHJpVXFxZ09mU3Z5WHhoNnBsTi1YWGRGR3BMQm91VFVZenJ6Q3NES1htOTlEaEtpYW9QVVozeWFTbFZra1dQd1hDNNIBUkFVX3lxTE45cHN2RG8tNkNWUWVUeXFRS21MaERnU1ExRGRaTHNscHlzbTlTUFc2RF9sMS1zeG5iM1BON2wtRU1zRWlvelNDYllKTmlHcTB3LVE?oc=5",
+    "date": "Fri, 18 Dec 2026 05:30:18 GMT",
+    "summary": "",
+    "source": "프레스뉴스"
+   },
+   {
+    "title": "중소벤처기업부, 기업 간 협업으로아이디어는 신제품으로, 특산품은 대표상품으로",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fRUhMRXFXdnJYRmxwNXI0Rl9nc3dHbFFiZ0wtbk5KWjNscngyci1xUXNkelRERGhVTFBEZmtyT0EzWUxtWU41UGZqMXZzdWdMSFhZaDBGQlhHT1g3MXhaYkJhT05QOEdQdDZOM9IBUkFVX3lxTFB0NXcyQW54bWxzWmtFYVJtYW56M0xnQnJVbW9XempjWlZlQVh6MnhTY2ZDeVo0cGJvblE5QmpSWDFfYlZ4NjhtLWxzSklSRVFUMHc?oc=5",
+    "date": "Fri, 18 Dec 2026 05:30:18 GMT",
+    "summary": "",
+    "source": "프레스뉴스"
+   },
+   {
+    "title": "[제주 24시] 제주 첫 인공지능 ‘제주 디딤 AI 데이터센터’ 오픈…제주테크노파크 바이오센터에 구축",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RFdnUS1HSEpOT1RVS2JQX0t4cWlxZGM0b1VlaDg1SmhHUjd3YUxnTEo1T2RFTXNoaEM0U2ZwRlg4NlBJOTNZWGxJMmtrdHJrUDhXallySlRocEpXVTd5dmFycHprSlJlbnVMWk5FUdIBc0FVX3lxTE5Cdk1yV255TWxZRTRTVEFnT0FjTklXSERZUEFfeW1PdGFDbE1XNUhLVEZ3TFBpcVdjWDljQXdTb2JGNlY1TGxHMmlqQjVYSlVkR2d4WEJLRDdMRjdTU2ZNRFlDWHM3ZUZzM2NWMkVURWNnNEk?oc=5",
+    "date": "Fri, 18 Dec 2026 05:15:00 GMT",
+    "summary": "",
+    "source": "시사저널"
+   },
+   {
+    "title": "중소벤처기업부, 한-페루, 스타트업 협력 양자면담 개최 스타트업 생태계 활성화를 위해 맞손",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWV09TM0gzVnFxWllxRnMtdHd5bEpsVkdKQW1vX1hBMGpMOF93RUxXdVpWWlFaOGFyWVVfRmJoRUdiQzBBMWV4Vnk3TQ?oc=5",
+    "date": "Fri, 18 Dec 2026 04:42:00 GMT",
+    "summary": "",
+    "source": "뉴스체인지"
+   },
+   {
+    "title": "중소벤처기업부, 이소영 장관의 세 번째 '1박 2일 현장 속으로' 호남행, 서남권 반도체 생태계부터 살핀다",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PZHJialZScWtCdVJwU3VVanhJZFZhRFZIOU9TSmhxM1p1cnB0ZW5XRkd1aDZ0TXF3cjd2U2laVk9veHBwdWJ5UzIwNkQ?oc=5",
+    "date": "Fri, 18 Dec 2026 04:41:00 GMT",
+    "summary": "",
+    "source": "시사일보"
+   },
+   {
+    "title": "모두의 창업’ 2라운드 진출자 2200명 선정…사업화·투자유치 지원",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdWZ0MTdvczhHb19aMmNKYVcyc1dnRDhmaThHNG5nS0lsWXlkT3lqT0EyV3U4X0lSRmlROEtGdTI3ZWlvMHhUVXl4NTJydkRXT29maFZBTDFTMmNybjRTLS1SNm4zU21US2d2eWRn?oc=5",
+    "date": "Fri, 18 Dec 2026 04:35:04 GMT",
+    "summary": "",
+    "source": "포커스경제"
+   },
+   {
+    "title": "이소영 중기부 장관, 전북에서 지역 혁신성장 주역들과 소통",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmTkJULXlNSGZOdUxjY0sxMVJoM1A3eFdpOFhHR3JSUzA0QWlxMHRsc0VhOXZoYWVKaVVveHJYc3JKRXBiUU1oX2xfRFVSMldXa0dYajYzVE1jZw?oc=5",
+    "date": "Fri, 18 Dec 2026 04:20:36 GMT",
+    "summary": "",
+    "source": "서남투데이"
+   },
+   {
+    "title": "벤처·이노비즈·메인비즈 비교, 업력 3년 안 되면 벤처기업 확인부터",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xbE1fZ3pGd1RKUWR2Rk82NTR6UERKSWRpU242WjVKN2Q2YzNZVk5tQ19HVGxhdjQ1QmZJY083NzhLY1htenU1eXJpczU4Zw?oc=5",
+    "date": "Fri, 18 Dec 2026 04:20:06 GMT",
+    "summary": "",
+    "source": "한국IT산업뉴스"
+   },
+   {
+    "title": "\"공장 없이도 혁신 기술 사업화 가능\"충북 청주에 「제조창업 공유공장」 개소",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1acVZYQWlVNjJ4QzRJbEtOSDd2NWJLbU9PWjd1NXRJbG9wMTYxeURrNzkzbnlETVVnMnBWb1laUkhTbkdvNDRWS3h1YUZCb054Qkg2YnRTT2NXNmlxeWc?oc=5",
+    "date": "Fri, 18 Dec 2026 04:01:12 GMT",
+    "summary": "",
+    "source": "한국방송뉴스"
+   },
+   {
+    "title": "제주 첫 AI 데이터센터 문 열어…지역 산업 인공지능 전환 지원",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTU0hSVk5GOEwtbnpxN0E0cDRyTkwtTlNuWFRXbU9rN0pqQnczNmJoeVBRNy13WnlhcHBjZk5mS2ExSmFoSmpEcHRRT1c5YTlRdW1UXzJSWjZpZ0RORXc?oc=5",
+    "date": "Fri, 18 Dec 2026 03:29:26 GMT",
+    "summary": "",
+    "source": "제주팟닷컴"
+   },
+   {
+    "title": "한유원 소상공인 현장 소통 159회…온라인 판로 사업 점검",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PSGVTWUx0emdHSGNHclphSzBhUzdybExxRC1Rb2pPZ3dmSW5HMzBVSWhiMzVPMG1oVzNDcDRrblhRUG95Y3VMS19KUQ?oc=5",
+    "date": "Fri, 18 Dec 2026 03:00:47 GMT",
+    "summary": "",
+    "source": "재경일보"
+   },
+   {
+    "title": "한유원, 올해 소상공인 온라인 판로지원 현장 소통 159회",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZUw5ak9keEhLTE15WTAwQU1vZmFEWjVSaXQzZVFZMXBEVEo3Skh5ZGhiaDRuX3NPSldyREsyRnlucGlsRURmS2ZzTlBsUkU2NmdwR3BaaUs1N3PSAWBBVV95cUxNSnY1RXhPYl9xVFczSnM5dGViNl9NbFZpb1BIVE9pVkdEeWxwSk9DWWRxQ1V0TW9QZ3d3TnF2NDRscEVOU3VvNFNtcFN4UXZZN3VfYTRycmNUdFA3cHppOWo?oc=5",
+    "date": "Fri, 18 Dec 2026 02:52:40 GMT",
+    "summary": "",
+    "source": "연합뉴스"
+   },
+   {
+    "title": "K-뷰티 중소기업 10곳, 페루 판로 공략…연말까지 중남미 온라인 기획전",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVXZueDRwUlBPYU5wLUNoUV81R2FyOUhSV040NXF3STlDNDU0SFhZS1JtWDNXSHRManNhY2Q0WExVcnlmTl9BNnpqWTJ1RXN5VU04?oc=5",
+    "date": "Fri, 18 Dec 2026 02:45:20 GMT",
+    "summary": "",
+    "source": "유스연합"
+   },
+   {
+    "title": "충남테크노파크, 중부권 5극3특 성장엔진 사업설명회 개최 및 첨단바이오 협력",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3dFdSMGVGNDNtX1dCRTBtMG9jaHdyeWN4OGpuWUtZS3lZU0xlUkxaR3U2VTUxYnlHQnNqWGJjczZBSnI1cmJrVWlvTzNyeE1nbFhlUzVpX19mTzMyYV9LejM2N1RpSjVYRzBXc0tFSm3SAXRBVV95cUxNcEVTX1ZXZEJUbE5nNjdjVFhOQkdSejBHT0Jid0c2cXNZREhGS05TOHFtTTZ4UElhRmNVbTN6RkJ0UmgtWEFhaWJUQ3J4WmVRNjVocWRiWnFOSEY0TkcwUGN2VXZWbVB3NEZGSmhYU3ZmNlZ1QQ?oc=5",
+    "date": "Fri, 18 Dec 2026 02:42:00 GMT",
+    "summary": "",
+    "source": "뉴스워커"
+   },
+   {
+    "title": "운전대 잡은 산타클로스",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aQnJMZGgzNmtNS3hvX2JEam5UdlZpMlJxeVB1Q1dIZ1E2bXJfaGJBUHJMYWZIZGhvb05qZElKWDExTFpfOGR3bVV3UQ?oc=5",
+    "date": "Fri, 18 Dec 2026 02:21:38 GMT",
+    "summary": "",
+    "source": "뉴스1"
    }
   ],
   "money": [
@@ -1065,6 +1065,13 @@
   ],
   "guide": [
    {
+    "title": "플랫폼세무사회, 업체관리·부가세 자료수집 등 한층 편리해졌다",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNFZSUVRTWDQ5cDliLVBTSEFtcEpjOFBkWnFCek9lLTUxMzQ0STdGb29FZnJEdnQ2YWY1MlJ4VHRHT2dFQnBTd1JONkhNaUdwWmcxVGdBLXlTZWZhY3FQR3VjanUycnExTkE?oc=5",
+    "date": "Fri, 18 Dec 2026 07:25:43 GMT",
+    "summary": "",
+    "source": "www.intn.co.kr"
+   },
+   {
     "title": "택스이지, 1월 부가세 신고 앞두고 업데이트…'27년 개정세법 반영",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05eVZBOGxlTkR6ZnQxS01sZnU2SkZTRmdOdVlhX1FvMm1rMldvY3E3a2pHc0F6cTVUODRQc01TVV9ZTHdYQzd4NTcyYkkxdlhrQkFlYk5hV3d6SWRMT2pSNXJ6WTFqZDEzaXBUc9IBckFVX3lxTE1ZY3NDdWVxQ0pYY21wZHIyU0M3SmVtMzRXRkZmNDluWlhyX1VZVnAwbkVWLTBpQmpSbW4yeXBNZHZIZlR1WE9hR19odVRFOVc1ZnhUY21VU002WUlheEdESjBDVGtTMWJJeU5tSmtDX2hOZw?oc=5",
     "date": "Thu, 17 Dec 2026 07:56:37 GMT",
@@ -1156,6 +1163,13 @@
     "source": "하이몽골리아뉴스"
    },
    {
+    "title": "의왕시, 5년치 부가세 뒤져 6억7000만원 환급",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92RTVxb2hwdGlJV3hfMUhnc1ptdHJEZ1FRSWFQUDJRVTU0RzlnU0pwMFpoTW9PYjRSMG81SG1zRGxSZnZJMG04QTNkSkxEWnZqemh3NnFPVHFlQnVUNHFBMnVnWk4ydTdEOVBV?oc=5",
+    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "summary": "",
+    "source": "서울경제TV"
+   },
+   {
     "title": "세무사회 “소상공인 카드매출 부가세 세액공제 공제한도 그대로 유지해야”",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NeGJXSXYtRHJkZnRWc0dlUmdMbWsyRU5TQzdxdGFjei1IWVBOS1ZGV2d5eC12Q19udENjcnhLQVJsaXhtRUstWGd4b0t2NWJubDVLTjlIYVBHN1J0VHhzX3BxM1E5TWtWTVBWZ2R5b2xXNG5B?oc=5",
     "date": "Mon, 30 Nov 2026 08:00:00 GMT",
@@ -1224,20 +1238,6 @@
     "date": "Tue, 03 Nov 2026 08:00:00 GMT",
     "summary": "",
     "source": "필드뉴스"
-   },
-   {
-    "title": "10월 부가세 예정신고·납부…호우·홈플러스 피해기업 2개월 연장",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XMDdBZkZSTDlzOXlYdjhHLTVucXRNTWlWWEZiTU81SWh4SUhabDN6VDBSaE9INnV2c0F0cnNVaUwzaERFalY2b05NTEZIcDZDQk01bzA1WjZPOHhHRUt3U1Z2YnNSVUZYelE?oc=5",
-    "date": "Mon, 26 Oct 2026 07:00:00 GMT",
-    "summary": "",
-    "source": "Daily NTN"
-   },
-   {
-    "title": "호우·홈플러스 사태에 10월 부가세 납기 연장",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEtnV0lJX3lRSlBUMnBhNHZfQTJ2blRITmJfNlItMzdQZ1BwVS1ZSzdBdVFVSkJ3bS1HSjI5VGZiMVRHUzdQdk9sc0l2U2ZmN1BBRUVoVTFId2ltdzluVmE0ZnMxVW83eGtYbEdnX3NlemhBb05qenN2R21ldmFTbDFYMko1cnRJYlUw?oc=5",
-    "date": "Sun, 25 Oct 2026 07:00:00 GMT",
-    "summary": "",
-    "source": "글로벌이코노믹"
    }
   ]
  }
