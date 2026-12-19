@@ -2,6 +2,15 @@
  {
   "date": "2026-12-19",
   "kind": "market",
+  "edition": "자정판",
+  "title": "12월 19일 (토) 투자 브리핑 · 자정판",
+  "file": "briefings/2026-12-19-market-자정판.pdf",
+  "top": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.92%↑ - 프라임경제",
+  "count": 12
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 19일 (토) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-19-market-아침판.pdf",
