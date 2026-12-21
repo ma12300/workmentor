@@ -2,6 +2,15 @@
  {
   "date": "2026-12-21",
   "kind": "market",
+  "edition": "아침판",
+  "title": "12월 21일 (월) 투자 브리핑 · 아침판",
+  "file": "briefings/2026-12-21-market-아침판.pdf",
+  "top": "[N2 모닝 경제 브리핑-12월 21일] 美 증시, 기술株 강세에 3대지수 상승…나스닥 1.92%↑ - 뉴스투데이",
+  "count": 14
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "market",
   "edition": "자정판",
   "title": "12월 21일 (월) 투자 브리핑 · 자정판",
   "file": "briefings/2026-12-21-market-자정판.pdf",
