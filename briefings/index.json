@@ -2,6 +2,15 @@
  {
   "date": "2026-12-25",
   "kind": "market",
+  "edition": "아침판",
+  "title": "12월 25일 (금) 투자 브리핑 · 아침판",
+  "file": "briefings/2026-12-25-market-아침판.pdf",
+  "top": "일론 머스크, 테슬라 로보택시 오스틴서 무인 테스트 시작… 안전성 논란 증폭 - 다나와 자동차",
+  "count": 8
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "market",
   "edition": "자정판",
   "title": "12월 25일 (금) 투자 브리핑 · 자정판",
   "file": "briefings/2026-12-25-market-자정판.pdf",
