@@ -2,6 +2,15 @@
  {
   "date": "2026-12-29",
   "kind": "market",
+  "edition": "저녁판",
+  "title": "12월 29일 (화) 투자 브리핑 · 저녁판",
+  "file": "briefings/2026-12-29-market-저녁판.pdf",
+  "top": "[서학개미 레이더] 나스닥 0.38% 밀렸다…반도체 규제 우려에 기술주 약세 - 코인리더스",
+  "count": 18
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "market",
   "edition": "아침판",
   "title": "12월 29일 (화) 투자 브리핑 · 아침판",
   "file": "briefings/2026-12-29-market-아침판.pdf",
