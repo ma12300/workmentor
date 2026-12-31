@@ -64,7 +64,12 @@ jobs:
         continue-on-error: true
         env:
           FEED_MAX: "100"
-        run: node scripts/collect-v4.mjs
+        run: |
+          for i in 1 2 3; do
+            if node scripts/collect-v4.mjs; then exit 0; fi
+            if [ "$i" -lt 3 ]; then echo "뉴스 수집 거절됨 — 60초 뒤 다시"; sleep 60; fi
+          done
+          exit 1
 
       # 오늘 날짜의 기고 PDF 가 초안 릴리스에 있으면 브리핑 뒤에 붙인다. 없으면 그냥 지나간다.
       - name: fetch-extra
@@ -86,19 +91,16 @@ jobs:
         run: |
           git config user.name "workmentor-bot"
           git config user.email "bot@workmentor.co.kr"
-          git checkout -- gov-feeds.json
-          git add briefings/index.json
-          if git diff --cached --quiet; then
-            echo "변경 없음 — 커밋 생략"
-            exit 0
-          fi
-          git commit -m "auto: morning briefing [skip ci]"
-          # 다른 커밋과 경합 시 rebase 후 재시도 (최대 3회)
-          for i in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "push 경합 — rebase 후 재시도 ($i/3)"
-            git pull --rebase origin main || exit 1
+          cp briefings/index.json /tmp/mine.json
+          # 그 사이 올라온 최신본 위에 오늘 항목만 끼워 넣는다 (경합하면 다시, 최대 5회)
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            node scripts/lib/merge-index.mjs /tmp/mine.json
+            git add briefings/index.json
+            if git diff --cached --quiet; then echo "변경 없음 — 커밋 생략"; exit 0; fi
+            git commit -q -m "auto: morning briefing [skip ci]"
+            if git push -q origin HEAD:main; then echo "목록 저장 완료 ($i번째)"; exit 0; fi
+            sleep 3
           done
-          git push
+          exit 1
