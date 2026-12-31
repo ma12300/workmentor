@@ -56,7 +56,7 @@ jobs:
         if: steps.gate.outputs.go == 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
-          npm install pdfkit --no-save --no-package-lock --loglevel=error
+          npm install pdfkit pdf-lib --no-save --no-package-lock --loglevel=error
 
       # 발행 직전에 뉴스를 새로 모은다. 실패하면 저장소에 있던 최근 수집본으로 만든다.
       - name: collect-latest-news
@@ -65,6 +65,15 @@ jobs:
         env:
           FEED_MAX: "100"
         run: node scripts/collect-v4.mjs
+
+      # 오늘 날짜의 기고 PDF 가 초안 릴리스에 있으면 브리핑 뒤에 붙인다. 없으면 그냥 지나간다.
+      - name: fetch-extra
+        if: steps.gate.outputs.go == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Seoul
+        run: gh release download brief-extra -p "$(date +%F).pdf" -O brief-extra.pdf || echo "오늘 기고 PDF 없음"
 
       - name: build-briefing
         if: steps.gate.outputs.go == 'true'

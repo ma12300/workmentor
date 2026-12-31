@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import PDFDocument from "pdfkit";
 import { morningKey, savePdf, prunePdfs } from "./lib/brief-store.mjs";
 import { similarity } from "./lib/verify-core.mjs";
+import { appendExtra } from "./lib/brief-extra.mjs";
 
 /* ───────── 설정 ───────── */
 const SITE = "https://www.workmentor.co.kr";
@@ -168,15 +169,16 @@ for (let i = range.start; i < range.start + range.count; i++) {
 
 doc.end();
 await new Promise(res => doc.on("end", res));
-await savePdf(out, Buffer.concat(chunks));   /* 실패하면 여기서 끝나고 목록도 바뀌지 않는다 */
-console.log(`PDF 생성: ${out} (${Buffer.concat(chunks).length.toLocaleString()} bytes, TOP ${TOP.length}건 + ${SECTIONS.length}개 분류)`);
+const { pdf, extra } = await appendExtra(Buffer.concat(chunks), "brief-extra.pdf");
+await savePdf(out, pdf);   /* 실패하면 여기서 끝나고 목록도 바뀌지 않는다 */
+console.log(`PDF 생성: ${out} (${pdf.length.toLocaleString()} bytes, TOP ${TOP.length}건 + ${SECTIONS.length}개 분류 + 기고 ${extra}쪽)`);
 
 /* ───────── index.json 갱신 + 보존 정책 ───────── */
 const idxPath = "briefings/index.json";
 let idx = [];
 try { idx = JSON.parse(readFileSync(idxPath, "utf-8")); } catch (_) {}
 idx = idx.filter(b => b.date !== ymd || b.kind === "market");   /* 같은 날 재실행 → 교체 (투자 브리핑은 그대로) */
-idx.unshift({ date: ymd, title: `${M}월 ${D}일 (${WD}) 아침 브리핑`, at: `${HH}:${MI}`, file: out, top: TOP[0].title, count: TOP.length + SECTIONS.reduce((s, x) => s + x.rows.length, 0) });
+idx.unshift({ date: ymd, title: `${M}월 ${D}일 (${WD}) 아침 브리핑`, at: `${HH}:${MI}`, extra, file: out, top: TOP[0].title, count: TOP.length + SECTIONS.reduce((s, x) => s + x.rows.length, 0) });
 idx = idx.slice(0, KEEP_DAYS * 4);   /* 하루 최대 4건(아침 1 + 투자 3) */
 writeFileSync(idxPath, JSON.stringify(idx, null, 1));
 
