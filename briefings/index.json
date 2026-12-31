@@ -10,15 +10,6 @@
  {
   "date": "2027-01-01",
   "kind": "market",
-  "edition": "아침판",
-  "title": "1월 1일 (금) 투자 브리핑 · 아침판",
-  "file": "briefings/2027-01-01-market-아침판.pdf",
-  "top": "세계 부자 1위 머스크…이재용 95위·조정호 343위 - 연합뉴스",
-  "count": 5
- },
- {
-  "date": "2027-01-01",
-  "kind": "market",
   "edition": "자정판",
   "title": "1월 1일 (금) 투자 브리핑 · 자정판",
   "file": "2027-01-01-market-midnight.pdf",
