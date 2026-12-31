@@ -1,0 +1,47 @@
+name: verified-brief
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"   # 30분 간격 (GitHub 사정으로 실제로는 더 드물게 돌 수 있음)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verified-brief
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # 카드를 못 만들면 여기서 실패로 끝나고 커밋하지 않는다 — 화면은 직전 상태 유지
+      - name: build-verified-brief
+        run: node scripts/build-verified-brief.mjs
+
+      - name: commit
+        run: |
+          git config user.name "workmentor-bot"
+          git config user.email "bot@workmentor.co.kr"
+          git add verified-brief.json
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋 생략"
+            exit 0
+          fi
+          git commit -m "auto: verified brief [skip ci]"
+          for i in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "push 경합 — rebase 후 재시도 ($i/3)"
+            git pull --rebase origin main || exit 1
+          done
+          git push
