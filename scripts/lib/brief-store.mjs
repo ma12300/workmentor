@@ -10,17 +10,20 @@ const EDITION = { "아침판": "morning", "저녁판": "evening", "자정판": "
 export const morningKey = ymd => `${ymd}.pdf`;
 export const marketKey = (ymd, edition) => `${ymd}-market-${EDITION[edition]}.pdf`;
 
-async function call(method, path, body, headers = {}) {
+async function request(method, path, body, headers = {}) {
   const key = env.SUPABASE_SERVICE_ROLE_KEY;
   if (!key) throw new Error("SUPABASE_SERVICE_ROLE_KEY 미설정");
   const r = await fetch(`${API}/${path}`, {
     method, body, headers: { apikey: key, Authorization: "Bearer " + key, ...headers }, signal: AbortSignal.timeout(60000),
   });
   if (!r.ok) throw new Error(`보관함 ${method} 실패: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
-  return r.json();
+  return r;
 }
+const call = async (...a) => (await request(...a)).json();
 
 export const savePdf = (name, buf) => call("POST", `${BUCKET}/${name}`, buf, { "Content-Type": "application/pdf", "x-upsert": "true" });
+
+export const loadPdf = async name => Buffer.from(await (await request("GET", `${BUCKET}/${name}`)).arrayBuffer());
 
 /* 목록에서 빠진 PDF 를 지운다. 방금 다른 작업이 올린 파일을 지우지 않도록 이틀 지난 것만 대상으로 한다. */
 export async function prunePdfs(keep) {

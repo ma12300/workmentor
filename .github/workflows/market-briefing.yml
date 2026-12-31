@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 줄 서 있다 시작해도 최신 목록을 본다
 
       - uses: actions/setup-node@v4
         with:
@@ -33,28 +35,41 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
 
       - name: install-deps
-        run: npm install pdfkit --no-save --no-package-lock --loglevel=error
+        run: npm install pdfkit pdf-lib --no-save --no-package-lock --loglevel=error
 
       - name: build-market-briefing
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: node scripts/build-market-briefing.mjs
 
+      # 오늘 날짜의 기고 PDF 가 초안 릴리스에 있으면 아침판 뒤에 붙인다. 실패해도 투자 브리핑은 그대로 나간다.
+      - name: attach-extra
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Seoul
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          gh release download brief-extra -p "$(date +%F).pdf" -O brief-extra.pdf || true
+          node scripts/attach-extra.mjs
+
       - name: commit
         run: |
           git config user.name "workmentor-bot"
           git config user.email "bot@workmentor.co.kr"
-          git add briefings
-          if git diff --cached --quiet; then
-            echo "변경 없음 — 커밋 생략"
-            exit 0
-          fi
-          git commit -m "auto: market briefing [skip ci]"
-          for i in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "push 경합 — rebase 후 재시도 ($i/3)"
-            git pull --rebase origin main || exit 1
+          git show HEAD:briefings/index.json > /tmp/before.json
+          cp briefings/index.json /tmp/mine.json
+          cp briefings/market-seen.json /tmp/seen.json
+          # 그 사이 올라온 최신본 위에 이번에 바뀐 항목만 넣는다 (경합하면 다시, 최대 5회)
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            node scripts/lib/merge-index.mjs /tmp/before.json /tmp/mine.json
+            cp /tmp/seen.json briefings/market-seen.json
+            git add briefings/index.json briefings/market-seen.json
+            if git diff --cached --quiet; then echo "변경 없음 — 커밋 생략"; exit 0; fi
+            git commit -q -m "auto: market briefing [skip ci]"
+            if git push -q origin HEAD:main; then echo "목록 저장 완료 ($i번째)"; exit 0; fi
+            sleep 3
           done
-          git push
+          exit 1
