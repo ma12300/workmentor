@@ -3,8 +3,9 @@
    GitHub Actions에서 실행 (한글 폰트: fonts-noto-cjk 필요) · 같은 날 앞선 판과 중복 기사 자동 제거
    실행: node scripts/build-market-briefing.mjs   테스트: MARKET_MOCK=1 node scripts/build-market-briefing.mjs */
 
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import PDFDocument from "pdfkit";
+import { marketKey, savePdf, prunePdfs } from "./lib/brief-store.mjs";
 
 /* ───────── 설정 ───────── */
 const BRAND = "#F26F1F", INK = "#1F2430", SUB = "#6C7386", LINE = "#E5E8EF", NAVY = "#25436B";
@@ -143,7 +144,7 @@ outer: for (let round = 0; TOP.length < TOP_N && round < PER_TOPIC; round++) {
 const FONT_R = [process.env.BRIEF_FONT, "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"].filter(Boolean);
 const FONT_B = [process.env.BRIEF_FONT_BOLD, "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc", ...FONT_R].filter(Boolean);
 const doc = new PDFDocument({ size: "A4", margins: { top: 54, bottom: 60, left: 48, right: 48 }, bufferPages: true, info: { Title: `워크멘토 투자 브리핑 ${ymd} ${EDITION}`, Author: "워크멘토" } });
-const out = `briefings/${ymd}-market-${EDITION}.pdf`;
+const out = marketKey(ymd, EDITION);
 const chunks = [];
 doc.on("data", c => chunks.push(c));
 
@@ -217,7 +218,7 @@ for (let i = range.start; i < range.start + range.count; i++) {
 
 doc.end();
 await new Promise(res => doc.on("end", res));
-writeFileSync(out, Buffer.concat(chunks));
+await savePdf(out, Buffer.concat(chunks));   /* 실패하면 여기서 끝나고 목록도 바뀌지 않는다 */
 console.log(`PDF 생성: ${out} (${Buffer.concat(chunks).length.toLocaleString()} bytes, 핵심 ${TOP.length} + 총 ${total}건, ${chapters.length}개 장)`);
 
 /* seen 상태 저장 (다음 판 중복 방지) */
@@ -232,9 +233,5 @@ idx.unshift({ date: ymd, kind: "market", edition: EDITION, title: `${M}월 ${D}�
 idx = idx.slice(0, KEEP_ENTRIES);
 writeFileSync(idxPath, JSON.stringify(idx, null, 1));
 
-/* 보존: index에 없는 market PDF 삭제 */
-const kept = new Set(idx.map(b => (b.file || "").split("/").pop()));
-for (const f of readdirSync("briefings")) {
-  if (/-market-.+\.pdf$/.test(f) && !kept.has(f)) { try { unlinkSync("briefings/" + f); console.log("보존 기간 경과 삭제:", f); } catch (_) {} }
-}
+for (const f of await prunePdfs(new Set(idx.map(b => b.file)))) console.log("보존 기간 경과 삭제:", f);
 console.log(`index.json 갱신 완료 (${EDITION})`);

@@ -36,6 +36,8 @@ jobs:
         run: npm install pdfkit --no-save --no-package-lock --loglevel=error
 
       - name: build-market-briefing
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: node scripts/build-market-briefing.mjs
 
       - name: commit

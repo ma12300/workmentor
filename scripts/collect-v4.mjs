@@ -70,13 +70,14 @@ for (const [key, query] of Object.entries(GROUP_QUERIES)) {
   const rows = await fetchGroup(key, query);
   const t = x => { const d = new Date(x.date); return isNaN(d) ? 0 : d.getTime(); };
   rows.sort((a, b) => t(b) - t(a));
-  out.groups[key] = rows.slice(0, 25);
+  out.groups[key] = rows.slice(0, Number(env.FEED_MAX) || 25);   /* 아침 브리핑은 더 많이 모은다 */
 }
 
 const total = Object.values(out.groups).reduce((s, a) => s + a.length, 0);
 console.log(`총 ${total}건 수집`);
 
 import { writeFileSync } from "node:fs";
+import { env } from "node:process";
 if (total === 0) {
   console.error("수집 0건 — 실패로 종료 (기존 gov-feeds.json 유지)");
   process.exit(1);

@@ -4,14 +4,14 @@
   "kind": "market",
   "edition": "자정판",
   "title": "1월 1일 (금) 투자 브리핑 · 자정판",
-  "file": "briefings/2027-01-01-market-자정판.pdf",
+  "file": "2027-01-01-market-midnight.pdf",
   "top": "뉴욕증시 3대 지수 사흘 연속 약세…다우 5만선 붕괴 - nbn 시사경제",
   "count": 33
  },
  {
   "date": "2026-12-31",
   "title": "12월 31일 (목) 아침 브리핑",
-  "file": "briefings/2026-12-31.pdf",
+  "file": "2026-12-31.pdf",
   "top": "중국서 도난차량 되찾고 범죄자금 추적…관세청 5명 대한민국 공무원상",
   "count": 28
  },
@@ -20,14 +20,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 30일 (수) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-30-market-아침판.pdf",
+  "file": "2026-12-30-market-morning.pdf",
   "top": "美증시, S&P500·다우 동반 ‘데드크로스’...연말 산타랠리 불씨 꺼지나 - 더퍼블릭",
   "count": 22
  },
  {
   "date": "2026-12-30",
   "title": "12월 30일 (수) 아침 브리핑",
-  "file": "briefings/2026-12-30.pdf",
+  "file": "2026-12-30.pdf",
   "top": "대전시, 물류·운수업 종사자 5753명 지원…고용부 평가 A등급",
   "count": 28
  },
@@ -36,14 +36,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 29일 (화) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-29-market-저녁판.pdf",
+  "file": "2026-12-29-market-evening.pdf",
   "top": "쿠바 공습에 엔화값 5개월 만에 최저…日 외환시장 개입 ‘경고등’ - 중앙일보",
   "count": 3
  },
  {
   "date": "2026-12-29",
   "title": "12월 29일 (화) 아침 브리핑",
-  "file": "briefings/2026-12-29.pdf",
+  "file": "2026-12-29.pdf",
   "top": "중기부, 내년 소상공인 정책금융 16.7조원…중·저신용자 지원 확대",
   "count": 28
  },
@@ -52,14 +52,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 28일 (월) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-28-market-아침판.pdf",
+  "file": "2026-12-28-market-morning.pdf",
   "top": "미국 비트코인 현물 ETF, 크리스마스 주간에 100억원 유입 - 경향게임스",
   "count": 5
  },
  {
   "date": "2026-12-28",
   "title": "12월 28일 (월) 아침 브리핑",
-  "file": "briefings/2026-12-28.pdf",
+  "file": "2026-12-28.pdf",
   "top": "부산시, 고용노동부 ‘2026년 청년성장프로젝트·청년도전지원사업’ 3년 연속 ‘최우수’ 선정",
   "count": 28
  },
@@ -68,14 +68,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 27일 (일) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-27-market-아침판.pdf",
+  "file": "2026-12-27-market-morning.pdf",
   "top": "일론 머스크 테슬라 CEO, 차세대 모델 비용 현재 절반으로 낮출 것...모델 2는? - 다나와 자동차",
   "count": 10
  },
  {
   "date": "2026-12-27",
   "title": "12월 27일 (일) 아침 브리핑",
-  "file": "briefings/2026-12-27.pdf",
+  "file": "2026-12-27.pdf",
   "top": "하나은행, 중소벤처기업 금융지원상 대통령 표창…5조3335억원 금융지원 성과",
   "count": 28
  },
@@ -84,7 +84,7 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 26일 (토) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-26-market-자정판.pdf",
+  "file": "2026-12-26-market-midnight.pdf",
   "top": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
   "count": 13
  },
@@ -93,14 +93,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 26일 (토) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-26-market-아침판.pdf",
+  "file": "2026-12-26-market-morning.pdf",
   "top": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다 - 제민일보",
   "count": 11
  },
  {
   "date": "2026-12-26",
   "title": "12월 26일 (토) 아침 브리핑",
-  "file": "briefings/2026-12-26.pdf",
+  "file": "2026-12-26.pdf",
   "top": "법인자금 해외로 빼돌린 역외탈세자들 “꼼짝 마라”",
   "count": 28
  },
@@ -109,14 +109,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 25일 (금) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-25-market-아침판.pdf",
+  "file": "2026-12-25-market-morning.pdf",
   "top": "[뉴욕증시] 기술주 강세에 나스닥 0.63% 상승…‘산타클로스 랠리’ 시동 - 글로벌이코노믹",
   "count": 15
  },
  {
   "date": "2026-12-25",
   "title": "12월 25일 (금) 아침 브리핑",
-  "file": "briefings/2026-12-25.pdf",
+  "file": "2026-12-25.pdf",
   "top": "국세청, 호우·우박 등 피해 특별재난지역에 납부기한 연장 등 세정지원",
   "count": 28
  },
@@ -125,14 +125,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 24일 (목) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-24-market-아침판.pdf",
+  "file": "2026-12-24-market-morning.pdf",
   "top": "뉴욕증시, 기술주 강세로 하루 만에 반등…다우 5만106.46·나스닥 1.14%↑ - 공감신문",
   "count": 20
  },
  {
   "date": "2026-12-24",
   "title": "12월 24일 (목) 아침 브리핑",
-  "file": "briefings/2026-12-24.pdf",
+  "file": "2026-12-24.pdf",
   "top": "포스코, 중소기업 AI 전환·1조 금융지원으로 ‘철강 공급망’ 상생 강화",
   "count": 28
  },
@@ -141,14 +141,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 23일 (수) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-23-market-아침판.pdf",
+  "file": "2026-12-23-market-morning.pdf",
   "top": "[뉴욕증시] 美·中 반도체 갈등 재확산에 기술주 약세…나스닥 1.08%↓ - 신아일보",
   "count": 14
  },
  {
   "date": "2026-12-23",
   "title": "12월 23일 (수) 아침 브리핑",
-  "file": "briefings/2026-12-23.pdf",
+  "file": "2026-12-23.pdf",
   "top": "2027년 중소기업 정책자금 5조 2,506억 원 공급… 이차보전 1조 원으로 확대",
   "count": 28
  },
@@ -157,14 +157,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 22일 (화) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-22-market-아침판.pdf",
+  "file": "2026-12-22-market-morning.pdf",
   "top": "[미장 브리핑] 뉴욕증시, 다우존스 상승... S&P 500 상승 - 센머니",
   "count": 22
  },
  {
   "date": "2026-12-22",
   "title": "12월 22일 (화) 아침 브리핑",
-  "file": "briefings/2026-12-22.pdf",
+  "file": "2026-12-22.pdf",
   "top": "유망 中企 키우고 소상공인 '올인원' 지원…내년 '성장'에 방점",
   "count": 28
  },
@@ -173,14 +173,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 21일 (월) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-21-market-아침판.pdf",
+  "file": "2026-12-21-market-morning.pdf",
   "top": "S&P500 선물, 기술주 반등에 상승세…美 국채금리 혼조 - KB Think",
   "count": 2
  },
  {
   "date": "2026-12-21",
   "title": "12월 21일 (월) 아침 브리핑",
-  "file": "briefings/2026-12-21.pdf",
+  "file": "2026-12-21.pdf",
   "top": "'금융 샌드박스' 문 열렸다… 금융위, 4분기 혁신금융서비스 접수 개시",
   "count": 28
  },
@@ -189,14 +189,14 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 20일 (일) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-20-market-자정판.pdf",
+  "file": "2026-12-20-market-midnight.pdf",
   "top": "美 ETF로 자금 몰려…올 2조달러 '밀물' - 매일경제 마켓",
   "count": 13
  },
  {
   "date": "2026-12-20",
   "title": "12월 20일 (일) 아침 브리핑",
-  "file": "briefings/2026-12-20.pdf",
+  "file": "2026-12-20.pdf",
   "top": "\"가혹한 연말\"…티메프 지원금 468억 상환 도래",
   "count": 28
  },
@@ -205,7 +205,7 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 19일 (토) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-19-market-자정판.pdf",
+  "file": "2026-12-19-market-midnight.pdf",
   "top": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.92%↑ - 프라임경제",
   "count": 12
  },
@@ -214,14 +214,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 19일 (토) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-19-market-아침판.pdf",
+  "file": "2026-12-19-market-morning.pdf",
   "top": "운전대도 페달도 없앤 머스크 야심작…서비스 확대 2주 만에 '쾅' - 한국경제",
   "count": 2
  },
  {
   "date": "2026-12-19",
   "title": "12월 19일 (토) 아침 브리핑",
-  "file": "briefings/2026-12-19.pdf",
+  "file": "2026-12-19.pdf",
   "top": "충남TP, 중부권 첨단바이오 육성 본격화…기업지원 167.9억 원",
   "count": 28
  },
@@ -230,14 +230,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 18일 (금) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-18-market-아침판.pdf",
+  "file": "2026-12-18-market-morning.pdf",
   "top": "코스피보다 2배 오른 코스닥…15% 반등 속 보안·로봇주 '활활' - 뉴스1",
   "count": 1
  },
  {
   "date": "2026-12-18",
   "title": "12월 18일 (금) 아침 브리핑",
-  "file": "briefings/2026-12-18.pdf",
+  "file": "2026-12-18.pdf",
   "top": "국세청, 근로장려금 110만 가구에 5382억 원 조기 지급…내년 지원 확대",
   "count": 28
  },
@@ -246,14 +246,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 17일 (목) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-17-market-아침판.pdf",
+  "file": "2026-12-17-market-morning.pdf",
   "top": "다우존스, 5거래일 연속 하락 마감…나스닥 1.48% 급등 - IDNFinancials",
   "count": 17
  },
  {
   "date": "2026-12-17",
   "title": "12월 17일 (목) 아침 브리핑",
-  "file": "briefings/2026-12-17.pdf",
+  "file": "2026-12-17.pdf",
   "top": "중기부, 페루와 스타트업 협력 강화…중남미 진출 지원 확대",
   "count": 28
  },
@@ -262,14 +262,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 16일 (수) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-16-market-저녁판.pdf",
+  "file": "2026-12-16-market-evening.pdf",
   "top": "고양이가 길을 막아 테슬라 차량이 시동이 꺼졌습니다. 일론 머스크가 입장을 밝혔습니다. - Vietnam.vn",
   "count": 17
  },
  {
   "date": "2026-12-16",
   "title": "12월 16일 (수) 아침 브리핑",
-  "file": "briefings/2026-12-16.pdf",
+  "file": "2026-12-16.pdf",
   "top": "김영훈 “정년연장 땐 좋은 일자리 충돌…청년 채용 안 줄게 지원할 것”",
   "count": 28
  },
@@ -278,7 +278,7 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 15일 (화) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-15-market-저녁판.pdf",
+  "file": "2026-12-15-market-evening.pdf",
   "top": "[미장 브리핑] 뉴욕증시, 다우존스 하락... S&P 500 약세 - 센머니",
   "count": 35
  },
@@ -287,14 +287,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 14일 (월) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-14-market-저녁판.pdf",
+  "file": "2026-12-14-market-evening.pdf",
   "top": "머스크 “인류 이미 AI 특이점 진입…15년 내 로봇 수십억대 보급” - 블록미디어",
   "count": 19
  },
  {
   "date": "2026-12-14",
   "title": "12월 14일 (월) 아침 브리핑",
-  "file": "briefings/2026-12-14.pdf",
+  "file": "2026-12-14.pdf",
   "top": "세무사회, 중기부와 '중소기업 지방세 지원' 첫 발간",
   "count": 28
  },
@@ -303,14 +303,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 13일 (일) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-13-market-저녁판.pdf",
+  "file": "2026-12-13-market-evening.pdf",
   "top": "뉴욕 증시 기술주 반등 속 나스닥 1.1% 상승 - 기독일보",
   "count": 9
  },
  {
   "date": "2026-12-13",
   "title": "12월 13일 (일) 아침 브리핑",
-  "file": "briefings/2026-12-13.pdf",
+  "file": "2026-12-13.pdf",
   "top": "강기성 제29대 대구경북지방중소벤처기업청장 취임…현장 밀착 지원·전통 제조업 AX 전환 역점",
   "count": 28
  },
@@ -319,14 +319,14 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 12일 (토) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-12-market-자정판.pdf",
+  "file": "2026-12-12-market-midnight.pdf",
   "top": "뉴욕증시, 기술주 반발매수 유입 혼조마감…나스닥 1.1%↑ - 여성신문",
   "count": 5
  },
  {
   "date": "2026-12-12",
   "title": "12월 12일 (토) 아침 브리핑",
-  "file": "briefings/2026-12-12.pdf",
+  "file": "2026-12-12.pdf",
   "top": "고용노동부 '산단 행복일터' 137개 기업 참여… 일·생활 균형 지원",
   "count": 28
  },
@@ -335,14 +335,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 11일 (금) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-11-market-저녁판.pdf",
+  "file": "2026-12-11-market-evening.pdf",
   "top": "월가, 연준 강세장 종료 우려에 미 3대 지수 급락 - TradingKey",
   "count": 12
  },
  {
   "date": "2026-12-11",
   "title": "12월 11일 (금) 아침 브리핑",
-  "file": "briefings/2026-12-11.pdf",
+  "file": "2026-12-11.pdf",
   "top": "자본위, 대통령 소속 자문기구로…금융위 부위원장이 지원단장 맡는다",
   "count": 28
  },
@@ -351,14 +351,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 10일 (목) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-10-market-저녁판.pdf",
+  "file": "2026-12-10-market-evening.pdf",
   "top": "금리 인상 선반영·ETF 자금 유입⋯ 비트코인 반등 지속할까 - 블록미디어",
   "count": 23
  },
  {
   "date": "2026-12-10",
   "title": "12월 10일 (목) 아침 브리핑",
-  "file": "briefings/2026-12-10.pdf",
+  "file": "2026-12-10.pdf",
   "top": "대전테크노파크, '기술혁신거점 활성화·지역기업지원 유공' 중기부 장관상 - 보도자료 | 기사",
   "count": 28
  },
@@ -367,14 +367,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 9일 (수) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-09-market-저녁판.pdf",
+  "file": "2026-12-09-market-evening.pdf",
   "top": "다우 50,738 3거래일 만에 반등…나스닥 0.84% '기술주가 끌었다' - CBC뉴스",
   "count": 8
  },
  {
   "date": "2026-12-09",
   "title": "12월 9일 (수) 아침 브리핑",
-  "file": "briefings/2026-12-09.pdf",
+  "file": "2026-12-09.pdf",
   "top": "중기부, 대기업·딥테크 스타트업 협업 지원…395억 투자유치도",
   "count": 28
  },
@@ -383,14 +383,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 8일 (화) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-08-market-저녁판.pdf",
+  "file": "2026-12-08-market-evening.pdf",
   "top": "[ETF 특징주] 美 ETF 올해 자금 유입 2조달러 눈앞...반도체·비트코인은 이탈 - 뉴스핌",
   "count": 16
  },
  {
   "date": "2026-12-08",
   "title": "12월 8일 (화) 아침 브리핑",
-  "file": "briefings/2026-12-08.pdf",
+  "file": "2026-12-08.pdf",
   "top": "공정위, 신세계면세점 현장조사…총수 친척 업체 부당지원 의혹",
   "count": 28
  },
@@ -399,14 +399,14 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 7일 (월) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-07-market-저녁판.pdf",
+  "file": "2026-12-07-market-evening.pdf",
   "top": "[미장 브리핑] 뉴욕증시, 다우 하락...S&P 500 약세 - 센머니",
   "count": 21
  },
  {
   "date": "2026-12-07",
   "title": "12월 7일 (월) 아침 브리핑",
-  "file": "briefings/2026-12-07.pdf",
+  "file": "2026-12-07.pdf",
   "top": "중기부, 강원권 등 창업중심대학 6곳 신규 모집 > 뉴스데스크",
   "count": 28
  },
@@ -415,14 +415,14 @@
   "kind": "market",
   "edition": "아침판",
   "title": "12월 6일 (일) 투자 브리핑 · 아침판",
-  "file": "briefings/2026-12-06-market-아침판.pdf",
+  "file": "2026-12-06-market-morning.pdf",
   "top": "테슬라·스페이스X 합병 시 SPCX 주주 지분 최대 50% 희석 우려 - Benzinga",
   "count": 13
  },
  {
   "date": "2026-12-06",
   "title": "12월 6일 (일) 아침 브리핑",
-  "file": "briefings/2026-12-06.pdf",
+  "file": "2026-12-06.pdf",
   "top": "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫 회의",
   "count": 28
  },
@@ -431,21 +431,21 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 5일 (토) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-05-market-저녁판.pdf",
+  "file": "2026-12-05-market-evening.pdf",
   "top": "[서학개미 레이더] 테슬라(TSLA) 400만 대 칩 ‘버그’ 실토…대역폭 8분의 1 - 코인리더스",
   "count": 13
  },
  {
   "date": "2026-12-05",
   "title": "12월 5일 (토) 아침 브리핑",
-  "file": "briefings/2026-12-05.pdf",
+  "file": "2026-12-05.pdf",
   "top": "관세청 '모두의 수출' 종합대책 추진…수출 유망기업 3000곳 발굴·지원",
   "count": 28
  },
  {
   "date": "2026-12-04",
   "title": "12월 4일 (금) 아침 브리핑",
-  "file": "briefings/2026-12-04.pdf",
+  "file": "2026-12-04.pdf",
   "top": "현대백화점, 국세청과 'K-술' 판로 지원 협약...더현대 서울서 첫 팝업",
   "count": 28
  },
@@ -454,7 +454,7 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 3일 (목) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-03-market-저녁판.pdf",
+  "file": "2026-12-03-market-evening.pdf",
   "top": "[뉴욕 증시] 다우 7거래일째 오름세...S&P500·나스닥·필리 지수 4거래일 만 하락 - 한양경제",
   "count": 28
  },
@@ -463,14 +463,14 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 3일 (목) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-03-market-자정판.pdf",
+  "file": "2026-12-03-market-midnight.pdf",
   "top": "머스크 동생도 테슬라·스페이스X 합병 지지…“AI 승산 커진다” - 글로벌이코노믹",
   "count": 3
  },
  {
   "date": "2026-12-03",
   "title": "12월 3일 (목) 아침 브리핑",
-  "file": "briefings/2026-12-03.pdf",
+  "file": "2026-12-03.pdf",
   "top": "동양생명, GA 판매시책 1000% 관리 질의에 무응답…금융위 '모집비용 57% 초과' 업체 비공개",
   "count": 28
  },
@@ -479,7 +479,7 @@
   "kind": "market",
   "edition": "자정판",
   "title": "12월 2일 (수) 투자 브리핑 · 자정판",
-  "file": "briefings/2026-12-02-market-자정판.pdf",
+  "file": "2026-12-02-market-midnight.pdf",
   "top": "뉴욕증시, AI 기술주 반등에 3대 지수 상승...나스닥 1.45%↑ - https://www.ppss.kr/",
   "count": 13
  },
@@ -488,7 +488,7 @@
   "kind": "market",
   "edition": "저녁판",
   "title": "12월 2일 (수) 투자 브리핑 · 저녁판",
-  "file": "briefings/2026-12-02-market-저녁판.pdf",
+  "file": "2026-12-02-market-evening.pdf",
   "top": "[미장 브리핑] 뉴욕증시, 다우 강보합... S&P 500 상승 - 센머니",
   "count": 33
  }

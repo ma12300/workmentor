@@ -1,10 +1,12 @@
 /* 워크멘토 아침 브리핑 PDF 생성기 v1
-   gov-feeds.json → 핵심 뉴스 자동 선별 → briefings/YYYY-MM-DD.pdf + index.json
+   gov-feeds.json → 최근 24시간 뉴스 전부 → 비공개 보관함의 YYYY-MM-DD.pdf + index.json
    GitHub Actions에서 매일 아침 실행 (한글 폰트: fonts-noto-cjk 필요)
    실행: node scripts/build-briefing.mjs  (저장소 루트 기준) */
 
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import PDFDocument from "pdfkit";
+import { morningKey, savePdf, prunePdfs } from "./lib/brief-store.mjs";
+import { similarity } from "./lib/verify-core.mjs";
 
 /* ───────── 설정 ───────── */
 const SITE = "https://www.workmentor.co.kr";
@@ -38,27 +40,32 @@ function fmtKST(s) {
 const tOf = x => { const d = new Date(x.date); return isNaN(d) ? 0 : d.getTime(); };
 const dedupeKey = t => String(t || "").replace(/\s+/g, "").slice(0, 22);
 
-/* 오늘의 TOP: 전 그룹 풀 → 키워드 가점 + 최신성 → 상위 7 (제목 중복 제거) */
+/* 오늘의 TOP: 최근 24시간 전 그룹 풀 → 키워드 가점 + 최신성 → 상위 7 (같은 소식 중복 제거) */
+const isFresh = x => Date.now() - tOf(x) < 24 * 3600e3;
+const used = [];
+const isNew = x => !used.some(t => dedupeKey(t) === dedupeKey(x.title) || similarity(t, x.title) >= 0.5);
 const pool = [];
 for (const [key, rows] of Object.entries(data.groups || {})) {
-  for (const x of rows || []) pool.push({ ...x, group: key });
+  for (const x of rows || []) if (isFresh(x)) pool.push({ ...x, group: key });
 }
 const scored = pool
   .map(x => ({ ...x, s: (KW.test(x.title) ? 2 : 0) + tOf(x) / 1e13 }))
   .sort((a, b) => b.s - a.s);
-const seen = new Set(), TOP = [];
+const TOP = [];
 for (const x of scored) {
-  const k = dedupeKey(x.title);
-  if (seen.has(k)) continue;
-  seen.add(k); TOP.push(x);
+  if (!isNew(x)) continue;
+  used.push(x.title); TOP.push(x);
   if (TOP.length >= 7) break;
 }
 
-/* 분류별 최신 3건 (TOP과 중복 제외) */
+/* 분류별: 최근 24시간 소식 전부 (TOP·같은 소식 제외). 3건이 안 되면 지난 소식으로 3건까지 채운다. */
 const SECTIONS = [];
 for (const [key, name] of Object.entries(NAMES)) {
-  const rows = (data.groups?.[key] || []).filter(x => !seen.has(dedupeKey(x.title))).slice(0, 3);
-  rows.forEach(x => seen.add(dedupeKey(x.title)));
+  const rows = [];
+  for (const x of data.groups?.[key] || []) {
+    if (!isFresh(x) && rows.length >= 3) break;      /* 수집본은 최신순이다 */
+    if (isNew(x)) { used.push(x.title); rows.push(x); }
+  }
   if (rows.length) SECTIONS.push({ name, rows });
 }
 
@@ -77,7 +84,7 @@ if (!TOP.length) { console.error("선별된 뉴스 0건 — 브리핑 생성 중
 /* ───────── PDF 생성 ───────── */
 mkdirSync("briefings", { recursive: true });
 const doc = new PDFDocument({ size: "A4", margins: { top: 54, bottom: 60, left: 48, right: 48 }, bufferPages: true, info: { Title: `워크멘토 아침 브리핑 ${ymd}`, Author: "워크멘토" } });
-const out = `briefings/${ymd}.pdf`;
+const out = morningKey(ymd);
 const chunks = [];
 doc.on("data", c => chunks.push(c));
 
@@ -161,21 +168,17 @@ for (let i = range.start; i < range.start + range.count; i++) {
 
 doc.end();
 await new Promise(res => doc.on("end", res));
-writeFileSync(out, Buffer.concat(chunks));
+await savePdf(out, Buffer.concat(chunks));   /* 실패하면 여기서 끝나고 목록도 바뀌지 않는다 */
 console.log(`PDF 생성: ${out} (${Buffer.concat(chunks).length.toLocaleString()} bytes, TOP ${TOP.length}건 + ${SECTIONS.length}개 분류)`);
 
 /* ───────── index.json 갱신 + 보존 정책 ───────── */
 const idxPath = "briefings/index.json";
 let idx = [];
 try { idx = JSON.parse(readFileSync(idxPath, "utf-8")); } catch (_) {}
-idx = idx.filter(b => b.date !== ymd);   /* 같은 날 재실행 → 교체 */
-idx.unshift({ date: ymd, title: `${M}월 ${D}일 (${WD}) 아침 브리핑`, file: `briefings/${ymd}.pdf`, top: TOP[0].title, count: TOP.length + SECTIONS.reduce((s, x) => s + x.rows.length, 0) });
-idx = idx.slice(0, KEEP_DAYS);
+idx = idx.filter(b => b.date !== ymd || b.kind === "market");   /* 같은 날 재실행 → 교체 (투자 브리핑은 그대로) */
+idx.unshift({ date: ymd, title: `${M}월 ${D}일 (${WD}) 아침 브리핑`, at: `${HH}:${MI}`, file: out, top: TOP[0].title, count: TOP.length + SECTIONS.reduce((s, x) => s + x.rows.length, 0) });
+idx = idx.slice(0, KEEP_DAYS * 4);   /* 하루 최대 4건(아침 1 + 투자 3) */
 writeFileSync(idxPath, JSON.stringify(idx, null, 1));
 
-/* 오래된 PDF 삭제 (index에 없는 파일) */
-const kept = new Set(idx.map(b => b.file.split("/").pop()));
-for (const f of readdirSync("briefings")) {
-  if (/^\d{4}-\d{2}-\d{2}\.pdf$/.test(f) && !kept.has(f)) { try { unlinkSync("briefings/" + f); console.log("보존 기간 경과 삭제:", f); } catch (_) {} }
-}
+for (const f of await prunePdfs(new Set(idx.map(b => b.file)))) console.log("보존 기간 경과 삭제:", f);
 console.log(`index.json 갱신: ${idx.length}건 보관`);
