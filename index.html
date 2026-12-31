@@ -308,7 +308,13 @@ h2.section { font-weight: 800; font-size: 24px; color: var(--navy); letter-spaci
 .brandmark svg { display: block; }
 .brandmark .bm-divider { width: 2px; height: 52px; background: rgba(255,255,255,0.45); }
 .brandmark .bm-text { text-align: left; font-weight: 800; font-size: 27px; line-height: 1.12; letter-spacing: 0.12em; color: #fff; }
-.hero .kicker { font-size: 12.5px; font-weight: 700; letter-spacing: 0.22em; color: var(--brand); margin-bottom: 14px; text-transform: uppercase; }
+.hero .kicker { font-size: 16px; line-height: 1.5; font-weight: 700; letter-spacing: 0.2em; color: var(--brand); margin-bottom: 14px; perspective: 500px; }
+/* 앞면·뒷면 문구가 위로 돌아가며 5초씩 번갈아 보인다 — !important: 애니메이션을 끈 기기에서도 보이게 */
+.kick-flip { display: inline-grid; transform-style: preserve-3d; animation: kickFlip 12s ease-in-out infinite !important; }
+.kick-flip > span { grid-area: 1 / 1; white-space: nowrap; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.kick-flip > span + span { transform: rotateX(180deg); }
+@keyframes kickFlip { 0%, 42% { transform: rotateX(0); } 50%, 92% { transform: rotateX(180deg); } 100% { transform: rotateX(360deg); } }
+@media (max-width: 720px) { .hero .kicker { font-size: 14px; letter-spacing: 0.08em; } }
 .hero h1 {
   font-weight: 800;
   font-size: clamp(24px, 4vw, 37px);
@@ -760,7 +766,7 @@ footer select { border: 1px solid var(--line); border-radius: 6px; padding: 4px 
       <span class="bm-divider"></span>
       <span class="bm-text">WORK<br />MENTOR</span>
     </div>
-    <p class="kicker">일과 사람 그리고 정책 지원의 멘토</p>
+    <p class="kicker"><span class="kick-flip"><span>일과 사람 그리고 정책 지원의 멘토</span><span>힘내자 대한민국 ! , Fighting Korea !</span></span></p>
     <h1>
       <span class="hl-hr">A.I 혁신과 인재 </span>그리고
       <span class="hl-fund">기업 지원의 모든&nbsp;것</span>,<br />
