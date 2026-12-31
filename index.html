@@ -577,6 +577,9 @@ h2.section { font-weight: 800; font-size: 24px; color: var(--navy); letter-spaci
   .wm-market-briefing__market { grid-template-columns: repeat(2, 1fr); }
 }
 .showstack .cocard .desc, .showstack .cocard .co-sub { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* 위로 돌아가는 효과(wmRoll)에서 넘어가는 옛 내용 */
+.showstack, .wm-market-briefing__grid, .wm-market-briefing__market, .wm-hl-list { position: relative; }
+.wm-ghost { position: absolute !important; margin: 0 !important; box-sizing: border-box; pointer-events: none; animation: none !important; }
 .showcase .cocard { animation: wmUp 0.5s ease both; cursor: pointer; }
 .showcase .cocard:nth-child(2) { animation-delay: 0.07s; }
 .showcase .cocard:nth-child(3) { animation-delay: 0.14s; }
@@ -2631,6 +2634,35 @@ function showLesson(l) {
   openModal("detailModal");
 }
 
+/* ---------- 홈: 내용이 바뀐 칸만 위로 돌아가는 효과 ----------
+   옛 내용의 복사본(ghost)을 같은 자리에 겹쳐 위로 넘기고, 새 내용은 아래에서 돌아 올라온다.
+   draw 는 화면을 다시 그리는 함수, selectors 는 그 안에서 움직일 칸들. */
+function wmRoll(selectors, draw) {
+  const live = sel => [...document.querySelectorAll(sel)].filter(n => !n.classList.contains("wm-ghost"));
+  const before = selectors.map(sel => live(sel).map(n => ({ text: n.textContent, copy: n.cloneNode(true) })));
+  draw();
+  /* '애니메이션 줄이기'를 켠 기기에서도 보여준다 — 운영자 결정(2027-01-01) */
+  if (document.hidden || !Element.prototype.animate) return;
+  selectors.forEach((sel, s) => live(sel).forEach((el, i) => {
+    const old = before[s][i];
+    if (!old || !el.offsetParent) return;            /* 첫 표시이거나 다른 페이지를 보는 중 */
+    /* 기존의 '살짝 떠오르기'는 새로 그릴 때마다 걸린다 — 회전과 겹치지 않게 끝낸다 */
+    el.getAnimations().forEach(a => { if (a.animationName === "wmUp") a.finish(); });
+    if (old.text === el.textContent) return;         /* 그대로인 칸은 움직이지 않는다 */
+    const ghost = old.copy;
+    ghost.removeAttribute("id");
+    ghost.querySelectorAll("[id]").forEach(n => n.removeAttribute("id"));
+    ghost.setAttribute("aria-hidden", "true");
+    ghost.classList.add("wm-ghost");
+    Object.assign(ghost.style, { left: el.offsetLeft + "px", top: el.offsetTop + "px", width: el.offsetWidth + "px", height: el.offsetHeight + "px" });
+    el.parentElement.appendChild(ghost);
+    const t = { duration: 700, delay: i * 60, easing: "cubic-bezier(.35,.05,.2,1)", fill: "both" };
+    ghost.animate([{ transform: "perspective(700px) translateY(0) rotateX(0)", opacity: 1 },
+      { transform: "perspective(700px) translateY(-50%) rotateX(90deg)", opacity: 0 }], t).onfinish = () => ghost.remove();
+    el.animate([{ transform: "perspective(700px) translateY(50%) rotateX(-90deg)", opacity: 0 },
+      { transform: "perspective(700px) translateY(0) rotateX(0)", opacity: 1 }], { ...t, fill: "backwards" });
+  }));
+}
 /* ---------- 홈 매칭 카드 ---------- */
 /* ---------- 홈: 좌 기업정보 2칸 · 우 요청공고 2칸 (5초 자동 전환) ---------- */
 let hcIdx = 0, hjIdx = 0, hcTimer = null, hcHover = false;
@@ -2643,7 +2675,7 @@ function renderHomeCompanies() {
       if (hcHover) return;                 /* 마우스를 올려두면 잠시 멈춤 */
       if ((DB.companies || []).length > 4) hcIdx = (hcIdx + 4) % DB.companies.length;
       if ((DB.jobs || []).length > 4) hjIdx = (hjIdx + 4) % DB.jobs.length;
-      drawHomeShowcase();
+      wmRoll(["#homeCoCol .cocard", "#homeJobCol .cocard"], drawHomeShowcase);
     }, 10000);
   }
   const wrap = document.getElementById("homeShowcase");
@@ -4557,7 +4589,7 @@ async function loadStocks() {
       WM_STOCKS.rows = d.stocks;
       loadStocks._okAt = Date.now();     /* 마지막 성공 시각 — 신선도 판정용 */
       loadStocks._fail = 0;
-      updateStockCard();
+      wmRoll(["#wmStockCard"], updateStockCard);
     }
   } catch (_) {
     loadStocks._fail = (loadStocks._fail || 0) + 1;
@@ -4569,7 +4601,7 @@ function wmStockBoot() {
   wmStockBoot._on = true;
   loadStocks();
   setInterval(() => { if (!document.hidden) loadStocks(); }, 60 * 1000);   /* 데이터 1분 갱신 (숨은 탭 건너뜀 — 복귀 시 즉시 갱신) */
-  setInterval(() => { WM_STOCKS.i++; updateStockCard(); }, 10 * 1000); /* 표시 10초 회전 */
+  setInterval(() => { WM_STOCKS.i++; wmRoll(["#wmStockCard"], updateStockCard); }, 10 * 1000); /* 표시 10초 회전 */
 }
 
 function renderBriefing(data) {
@@ -4616,7 +4648,7 @@ function renderBriefing(data) {
       BRIEF.timer = setInterval(() => {
         if (BRIEF.hover) return;
         BRIEF.idx = (BRIEF.idx + 6) % BRIEF.pool.length;
-        drawBriefCards();
+        wmRoll([".wm-market-briefing__card"], drawBriefCards);
       }, 10000);
     }
     if (!list._hoverBound) {
@@ -4678,7 +4710,7 @@ function renderBriefing(data) {
         HL.timer = setInterval(() => {
           if (HL.hover) return;                       /* 읽는 중엔 잠시 멈춤 */
           HL.idx = (HL.idx + 8) % HL.rows.length;
-          drawHeadlines();
+          wmRoll([".wm-hl-row"], drawHeadlines);
         }, 10000);
       }
     }
@@ -4778,7 +4810,8 @@ async function loadMarketBriefing() {
   try {
     const res = await fetch(MARKET_API + "/?api=market&v=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
-    renderBriefing(wmApplyVerifiedBrief(await res.json(), await vbPromise));
+    const brief = wmApplyVerifiedBrief(await res.json(), await vbPromise);
+    wmRoll([".wm-market-briefing__card", ".wm-market-briefing__metric", ".wm-hl-row"], () => renderBriefing(brief));
     loadMarketBriefing._okAt = Date.now();      /* 마지막 성공 시각 (자체 시계) */
     loadMarketBriefing._fail = 0;
   } catch (e) {
