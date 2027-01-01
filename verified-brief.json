@@ -1,9 +1,9 @@
 {
-  "confirmedAtKST": "2027-01-02 02:17:30 KST",
+  "confirmedAtKST": "2027-01-02 07:52:16 KST",
   "generatedBy": "verified-brief-v2",
   "counts": {
-    "articles": 298,
-    "droppedSingleSource": 84,
+    "articles": 232,
+    "droppedSingleSource": 77,
     "droppedNumeric": 0
   },
   "items": [
@@ -12,14 +12,45 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
+      "category": "가상자산",
+      "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
+      "summary": "블루밍비트·토큰포스트에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"비트코인 채굴 난이도, 첫 연간 14.6% 하락\"",
+      "marketImpact": "",
+      "whyImportant": "",
+      "publishedAtKST": "2027-01-02 01:41:22 KST",
+      "originalTime": "",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
+      "imageUrl": "",
+      "sources": [
+        {
+          "name": "블루밍비트",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
+          "publishedAtKST": "2027-01-02 01:41:22 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QY2lGT215WlhfV2w3R1JtUFNOVDcwbDZsYl9yeW9kRE15TFoyb04tT20zXzNtdnpUQlVyZmdMQjVuMWhOcGNRM056bFBxaURnUksyaGhzWkZYaU5Ka0JsZ9IBZkFVX3lxTE5TOVF0bWdTTFM4Smh1eHVhVWZaUXRxbWNWRlZVbm5pUF9xZVZnWGEtX1ZlTWlEUHBnLWdBV3k1MGVHc2ZmS3hlUHRMVUpwQ3RNQ3NnaHdYb2k0VWY2ZThPOERNUV9pUQ?oc=5",
+          "publishedAtKST": "2027-01-02 01:38:14 KST",
+          "originalTime": "",
+          "type": "media"
+        }
+      ]
+    },
+    {
+      "id": "auto-2",
+      "urgent": false,
+      "verified": true,
+      "status": "confirmed",
       "category": "가상자산 규제",
       "title": "미 상원 은행위, 재편되는 가상자산 규제 관문... 업계가 주목할 인물들은 (ETH, 상원 은행위, 엘리자베스 워런, 셰러드 브라운)",
-      "summary": "민심뉴스·CoinDesk에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"미 상원 은행위가 다시 가상자산 규제 관문이 된다면…업계가 마주할 인물들\"",
+      "summary": "민심뉴스·CoinDesk에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"미 상원 은행위가 다시 가상자산 입법의 관문이 된다면…업계가 마주할 인물들\"",
       "marketImpact": "",
       "whyImportant": "",
       "publishedAtKST": "2027-01-02 01:27:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -39,62 +70,31 @@
       ]
     },
     {
-      "id": "auto-2",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "가상자산",
-      "title": "비트코인 현물 ETF, 3233만6900달러 순유출",
-      "summary": "토큰포스트·PANews에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"비트코인 현물 ETF, 어제 3233만6900달러 순유출…12개 ETF 전원 순유입 없어\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 23:28:55 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "토큰포스트",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LbEZZQ3RVd1JLemZYOFRLdHI4bWNUeU9GUU9rdHJkRG41S2tCeS1kXzBCUW1HY21tVmk3RVNNWFVVRXhYV2RqX2NoQl9SakJMUXFOOXQ3NW_SAV5BVV95cUxQd3VtS3FIeE5vZW9XZTNjSFBsQ3FuaGIyWm9EdDBpZGx2RTgyZGE5dGFxZm9VRUNDYlVfY1RMUmpCR2Y3ZmRrWTlCMDFGM21PdWVnTzBYeWhCZzRFU0hn?oc=5",
-          "publishedAtKST": "2027-01-01 22:46:51 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "PANews",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwLTc0ODdnNDMxZmgyWnctNmlaRDVpOTNIdVFpaVR0OF9fWWpLSDB6LURodU1CRDBVWHZMSFpJVWhMYlB2Vk1LdGhLbEZzbWhvVnhLUTJwQnNITXRIMlFVRndnTl94c3hpdW1rbjE1NVpaSzFNd01aUTZSZlBTMGs?oc=5",
-          "publishedAtKST": "2027-01-01 23:28:55 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
       "id": "auto-3",
       "urgent": false,
       "verified": true,
       "status": "confirmed",
       "category": "환율",
-      "title": "달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등",
-      "summary": "전자신문·뉴닉·뉴스1 등 4곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"달러, 2026년 11년 만에 최대 강세, 유로·엔 약세 속 원화는 반등 💵\"",
+      "title": "달러, 2026년 11년 만에 최대 강세, 유로·엔 약세 속 원화는 반등 💵",
+      "summary": "뉴닉·전자신문·뉴스1 등 5곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등\"",
       "marketImpact": "",
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 19:25:54 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
       "imageUrl": "",
       "sources": [
-        {
-          "name": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWEZHQkptUldiLTEyZHZOd2NveWJtaEJaMzdFY1FDakc0OUlqbkdfS0hrTElQWjVRUFRZRDlFeG16VlZfckJGNW5xWGFKdw?oc=5",
-          "publishedAtKST": "2027-01-01 10:16:19 KST",
-          "originalTime": "",
-          "type": "media"
-        },
         {
           "name": "뉴닉",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TbHlqQlpoT0RwMFZBa19sTDR1cGxsR1dQeWNMc0JlU21JOW9VZzlZV2dTajlVbDZqLWJrWFZEYTd4bVQtQjI1V2FIYVhWVTJiVC1F?oc=5",
           "publishedAtKST": "2027-01-01 19:25:54 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWEZHQkptUldiLTEyZHZOd2NveWJtaEJaMzdFY1FDakc0OUlqbkdfS0hrTElQWjVRUFRZRDlFeG16VlZfckJGNW5xWGFKdw?oc=5",
+          "publishedAtKST": "2027-01-01 10:16:19 KST",
           "originalTime": "",
           "type": "media"
         },
@@ -107,8 +107,15 @@
         },
         {
           "name": "뉴스투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fWEhneDNPX0Z3S00yQmdxeTVDUjNaaHZXekxtSEd5RjR3UFg4R2pKZkhXVFhxeG15NFRZaEZoNWxUNGhyLVp0TU5PbkhYRjNlNnVLbWo5d1JRX0VHbUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOUdydHVJaE8tVWxOMVVBSnFvcEtWSjV4RGVLX1d5RkNhVEQyNURsNi1QVVRlY3Z4SC03cUkzb05zeV9OWHZRVm1VdWtJRWZiSXJxTV95N2s?oc=5",
           "publishedAtKST": "2027-01-01 10:49:00 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "채널A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16a1F5Q2tqbVRJZU0wOW9VeDI0d3Y1MFJ2ZXQ5MXZOZDhRMzhCUjI2bmNMN1RVMlBnejRpWnJKMlBuMkxfSHF3eHRoVEs0eEJlVEFpbGdBRWNFLW9heWfSAWNBVV95cUxOOGg5dm4xU09oa0Y2X1dvcWcySVVGODMxRlhzTmxPaEdsaEVHRy1FXzUzME5QMjlHbTFtaDF3YmhWb0RwUWZwR3Z5ZVRsLWZnVDRQYUM4VmllZ1lNaHBpR0liMXM?oc=5",
+          "publishedAtKST": "2027-01-01 11:22:00 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -121,25 +128,18 @@
       "status": "confirmed",
       "category": "미국 증시",
       "title": "뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐",
-      "summary": "제민일보·블록미디어·OBC 뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회\"",
+      "summary": "제민일보·OBC 뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕｜뉴욕증시 4일째 하락 마감…S&P 연간 6.1% 그쳐\"",
       "marketImpact": "",
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 11:57:47 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
       "imageUrl": "",
       "sources": [
         {
           "name": "제민일보",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
           "publishedAtKST": "2027-01-01 11:57:47 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "블록미디어",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5adEotSXQ5c1p4cWx3Tk91NHBjeTU5NEM2X254QlRRZnM0LVREZDJHOFZON19xc0toMGxYTGRTbDE2YWo2TzM1Z0otcFhnaUprbnBHeXk5cUE?oc=5",
-          "publishedAtKST": "2027-01-01 06:13:05 KST",
           "originalTime": "",
           "type": "media"
         },
@@ -164,7 +164,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 11:31:53 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -188,44 +188,6 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "미국 증시",
-      "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
-      "summary": "매일경제·스페셜타임스·연합뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"산타 없이 끝난 올해 뉴욕증시…3대 지수 나흘째 하락\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 09:57:22 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSNFVjdGUxZmxJR1VYRUtzd2xtbDh5d01RMldxRzZ2NjZTQ2ZpV0JsanJJdVVMNWhVUUY2NjB3YmJMNl9GYVE?oc=5",
-          "publishedAtKST": "2027-01-01 09:57:22 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCUzhSZXFoQnlkNVJWRWtMenlwLUx6UjRJenpwU3lwNjIzTnhzTmpXYUxYMUtGeWlSRHJ1VEZCakdCRVpYcUV0YllKcUFQTG04clNfWGFWaUNYeklZMzBNenA1OFh6TkFTek84dk5yY2hQWVE?oc=5",
-          "publishedAtKST": "2027-01-01 07:32:23 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzY3dYTkM3S1Uxd1JObmUzSXdHdTdQNGREcHpjTW00M3Q0RnFRQ2NETk5DVHhBakxQN0h1S1hlNGNILWFUbTI1bG9kVXdZQ1FuWGszOWxrRDVETUXSAWBBVV95cUxOd1R0SmlOYTdLT05lelM2Q2tMcjBNd2ItNi1wSUpPOWJiQmZoWUF6SWJUNFJfQk81Mno2b1NsbUxGY3hzRC16VUp1d1loRWhCNU9Pcy01X1VNTnN5TW9PbzU?oc=5",
-          "publishedAtKST": "2027-01-01 07:29:47 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-7",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
       "category": "한국 증시",
       "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위",
       "summary": "이뉴스코리아·FETV에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락\"",
@@ -233,7 +195,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 09:47:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "confirmedAtKST": "2027-01-02 07:52:16 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -247,37 +209,6 @@
           "name": "FETV",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5",
           "publishedAtKST": "2027-01-01 08:00:00 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-8",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "환율",
-      "title": "원·달러 환율 1,325.9원 마감…1년 새 113원 넘게 내렸다",
-      "summary": "이뉴스코리아·Dosya Haber에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"올해 마지막 거래일 원/달러 환율 1,325.9원 마감\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 09:09:00 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 02:17:30 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "이뉴스코리아",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WWXNrY2poTEVZNVpBM0UzbGZwQTZwcGFJOHB0NUUxRnRVSWlVSWdPNmxqcXlSaVBObm9FcGRrTzN3ZW5YVHpNcGhfSjFaYVU?oc=5",
-          "publishedAtKST": "2027-01-01 09:09:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OVlCaHNndEk5d0dVRlZFRXJINDBJVHA2Y3d3b0RnbGdraXpRVjRQbFlIMl9weVFjcVdtTWV5MlhOZ0FCNmFuMGhrTHFrZ1Q5ZUxLQXJhWkpMUkVSeF9tM2pZZFJJSWtqSzN3?oc=5",
-          "publishedAtKST": "2027-01-01 07:24:00 KST",
           "originalTime": "",
           "type": "media"
         }
