@@ -1,9 +1,9 @@
 {
-  "confirmedAtKST": "2027-01-01 17:53:20 KST",
+  "confirmedAtKST": "2027-01-02 02:17:30 KST",
   "generatedBy": "verified-brief-v2",
   "counts": {
-    "articles": 333,
-    "droppedSingleSource": 96,
+    "articles": 298,
+    "droppedSingleSource": 84,
     "droppedNumeric": 0
   },
   "items": [
@@ -12,41 +12,27 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "환율",
-      "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 \"출렁\"",
-      "summary": "라디오코리아·재경일보·Dosya Haber 등 4곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"2026년 마지막날 원/달러 환율 1,325.9원 마감\"",
+      "category": "가상자산 규제",
+      "title": "미 상원 은행위, 재편되는 가상자산 규제 관문... 업계가 주목할 인물들은 (ETH, 상원 은행위, 엘리자베스 워런, 셰러드 브라운)",
+      "summary": "민심뉴스·CoinDesk에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"미 상원 은행위가 다시 가상자산 규제 관문이 된다면…업계가 마주할 인물들\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 12:42:28 KST",
+      "publishedAtKST": "2027-01-02 01:27:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "라디오코리아",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBveWdaOHhPd21GNzhNNEdEdHdHekQ5dHFJdXBibkVDekw0Y3JtWklNclQ3dVBSbktrVW4xdC0xc2htUXN3Nk44RDFtaTNnVFBJV1lKRjJWN2hwNi1kanNZ?oc=5",
-          "publishedAtKST": "2027-01-01 02:02:32 KST",
+          "name": "민심뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HM19meWdlTjVndjZ4R2F5T0c2dVdBa01pUXBZS1lvVTJjaTgtckw1WHdnSzdCOFd5cFdBREJ0MUlUeFNvV0RlNW1YNjdGclkydE5MejFLWENvQ2JfVTQ1UWQ0cmZ1bWhlbWR1Szl3?oc=5",
+          "publishedAtKST": "2027-01-02 01:27:00 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yNDAzQnhWeGMxTTJHc3hfZVNjVzB3TXQxSnBQQ3lVS2toa2VkcHpzSHF1ZEQ5YTFZR294RHR0YkYzM3gwckYtRE1nTQ?oc=5",
-          "publishedAtKST": "2026-12-31 20:57:31 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OVlCaHNndEk5d0dVRlZFRXJINDBJVHA2Y3d3b0RnbGdraXpRVjRQbFlIMl9weVFjcVdtTWV5MlhOZ0FCNmFuMGhrTHFrZ1Q5ZUxLQXJhWkpMUkVSeF9tM2pZZFJJSWtqSzN3?oc=5",
-          "publishedAtKST": "2027-01-01 07:24:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "이뉴스코리아",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WWXNrY2poTEVZNVpBM0UzbGZwQTZwcGFJOHB0NUUxRnRVSWlVSWdPNmxqcXlSaVBObm9FcGRrTzN3ZW5YVHpNcGhfSjFaYVU?oc=5",
-          "publishedAtKST": "2027-01-01 12:42:28 KST",
+          "name": "CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmk0b2N5eGpoZmtycmh3eHJyYW1qYk42SVExVk5NNG11ckdPVUF1SGlHTUtxX3NVZ0w3Y2F2alBLSGtwTUVveHI0NUJPZE9rT3d2d0pPVEJNQlZNTzgtcGNxR3VoNUlsaXpBMXkza05jU0xnZjVXT08wQ0NBUUJBdjNqcTdLbmZ3ODVQVFN0U2pFclQ2OUZFRXdaSlNuMC1OOGdoR2JiQTluRVhudFNqUUV1bmpzQ0FUMEdYTEdvcnlzZHQyZkg3b1l6VkQxZw?oc=5",
+          "publishedAtKST": "2027-01-02 01:13:16 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -57,27 +43,27 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "AI·반도체",
-      "title": "SK하이닉스, 21조원 노광장비 확보…AI 메모리 수요 자신감",
-      "summary": "더페어·매일산업뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"'HBM4E 8단 양산' SK하이닉스, 'CES 2027'서 차세대 AI 메모리 총출동\"",
+      "category": "가상자산",
+      "title": "비트코인 현물 ETF, 3233만6900달러 순유출",
+      "summary": "토큰포스트·PANews에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"비트코인 현물 ETF, 어제 3233만6900달러 순유출…12개 ETF 전원 순유입 없어\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 12:15:27 KST",
+      "publishedAtKST": "2027-01-01 23:28:55 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "더페어",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Kd0swMVd5cXQwbmdPYkI4emJ4bGRWM1JWbWZndGYxVDE5SlFnbWVjRG5jVm5SZnd1UlM4cVhtVExqUHZwai1oSEFSQ3NxU0FPZ2h1M2MybWhQek1wSHVnYTlPX0I5UU9CaEJMUDBWYk7SAXRBVV95cUxOQUJFN1VQNEM0RzZLQ2JWR3FfbzBKeVhILVBodkE4cy1NSjhNT0hqdUJLdDdSQ25nX2lpMkNLUk9HU1E5TmRlV1ZVWVhhdUhIZVlWUU4wNm5FS3c0emJqeFE4Q1c2cF9oaTd3NVJpc1V1X2hqcw?oc=5",
-          "publishedAtKST": "2027-01-01 12:15:27 KST",
+          "name": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LbEZZQ3RVd1JLemZYOFRLdHI4bWNUeU9GUU9rdHJkRG41S2tCeS1kXzBCUW1HY21tVmk3RVNNWFVVRXhYV2RqX2NoQl9SakJMUXFOOXQ3NW_SAV5BVV95cUxQd3VtS3FIeE5vZW9XZTNjSFBsQ3FuaGIyWm9EdDBpZGx2RTgyZGE5dGFxZm9VRUNDYlVfY1RMUmpCR2Y3ZmRrWTlCMDFGM21PdWVnTzBYeWhCZzRFU0hn?oc=5",
+          "publishedAtKST": "2027-01-01 22:46:51 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "매일산업뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oMmtSRHJndkdmNDV2dEJTSm1iRjNYc21fb1pYSFRUekcyaUE1M29JZWl1bkYzbjJkQ3ZjUnk2cjF0TDIxLWRkcHVUTW9DS1g5dlppZWg0dlc0ZTc4NGtDRldTUQ?oc=5",
-          "publishedAtKST": "2027-01-01 09:00:00 KST",
+          "name": "PANews",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwLTc0ODdnNDMxZmgyWnctNmlaRDVpOTNIdVFpaVR0OF9fWWpLSDB6LURodU1CRDBVWHZMSFpJVWhMYlB2Vk1LdGhLbEZzbWhvVnhLUTJwQnNITXRIMlFVRndnTl94c3hpdW1rbjE1NVpaSzFNd01aUTZSZlBTMGs?oc=5",
+          "publishedAtKST": "2027-01-01 23:28:55 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -88,48 +74,41 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "미국 증시",
-      "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관세·국채금리 5.2%↑",
-      "summary": "메가경제·제민일보·스페셜경제 등 6곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐\"",
+      "category": "환율",
+      "title": "달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등",
+      "summary": "전자신문·뉴닉·뉴스1 등 4곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"달러, 2026년 11년 만에 최대 강세, 유로·엔 약세 속 원화는 반등 💵\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 11:57:47 KST",
+      "publishedAtKST": "2027-01-01 19:25:54 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "메가경제",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNid9IBckFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNidw?oc=5",
-          "publishedAtKST": "2027-01-01 11:56:34 KST",
+          "name": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWEZHQkptUldiLTEyZHZOd2NveWJtaEJaMzdFY1FDakc0OUlqbkdfS0hrTElQWjVRUFRZRDlFeG16VlZfckJGNW5xWGFKdw?oc=5",
+          "publishedAtKST": "2027-01-01 10:16:19 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
-          "publishedAtKST": "2027-01-01 11:57:47 KST",
+          "name": "뉴닉",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TbHlqQlpoT0RwMFZBa19sTDR1cGxsR1dQeWNMc0JlU21JOW9VZzlZV2dTajlVbDZqLWJrWFZEYTd4bVQtQjI1V2FIYVhWVTJiVC1F?oc=5",
+          "publishedAtKST": "2027-01-01 19:25:54 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "스페셜경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTDZWbW5xYVNWTWtnU2JEbkJOMG5TZ3JYMFpLSzlMNC1EaFBIWnhVMUdzY044YndkV3FYcUFsb3RPVXBYMW5OQVdTRGp2Y2xuRUNjUkhtXzVsallUQUlPUVZpMUZOZ3l1dWJNSA?oc=5",
-          "publishedAtKST": "2027-01-01 08:54:10 KST",
+          "name": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVYnRLN1lzdkhBWUdVTHlTYzNfeHhKT2hNZ080eGFJY21QLU9KSFJVVlVGdVNPbVBhMEhMd3E1azFnWVEyZU5DUnZiMA?oc=5",
+          "publishedAtKST": "2027-01-01 14:49:53 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IYzZhME4yc0F3SnJWRTJnam1iejNOaGpQanpxZEI5Tk5fWkJDcURYOS1nZTg4eE1ISEFvMURpeWpKNkVqbEN2UjhmNA?oc=5",
-          "publishedAtKST": "2027-01-01 07:52:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "블루밍비트",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjR3BQZmkwUmdZR3oxYnUzQmROeTMxcXhMaGx1MVVXUUhuSVJmeUNjSWJjcDhOazJtZmZkaUtrYm5FdzFwbC1JZHFVcHA1RFI1?oc=5",
-          "publishedAtKST": "2027-01-01 00:06:18 KST",
+          "name": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fWEhneDNPX0Z3S00yQmdxeTVDUjNaaHZXekxtSEd5RjR3UFg4R2pKZkhXVFhxeG15NFRZaEZoNWxUNGhyLVp0TU5PbkhYRjNlNnVLbWo5d1JRX0VHbUE?oc=5",
+          "publishedAtKST": "2027-01-01 10:49:00 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -141,13 +120,82 @@
       "verified": true,
       "status": "confirmed",
       "category": "미국 증시",
+      "title": "뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐",
+      "summary": "제민일보·블록미디어·OBC 뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회\"",
+      "marketImpact": "",
+      "whyImportant": "",
+      "publishedAtKST": "2027-01-01 11:57:47 KST",
+      "originalTime": "",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "imageUrl": "",
+      "sources": [
+        {
+          "name": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
+          "publishedAtKST": "2027-01-01 11:57:47 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "블록미디어",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5adEotSXQ5c1p4cWx3Tk91NHBjeTU5NEM2X254QlRRZnM0LVREZDJHOFZON19xc0toMGxYTGRTbDE2YWo2TzM1Z0otcFhnaUprbnBHeXk5cUE?oc=5",
+          "publishedAtKST": "2027-01-01 06:13:05 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZmRHMzZIdnJyNU1zbmkzb3o3OVBLMUdIQjNMTGlEWUw1X3ltb2gtNUlnQ0VwZ0lDUzNvYWNSSWt3NGp3NDhnZUkzNl9LWWJBVlVwNXNxeE5NMS1yVFlLem1la2tVNVVKa2c?oc=5",
+          "publishedAtKST": "2027-01-01 09:53:53 KST",
+          "originalTime": "",
+          "type": "media"
+        }
+      ]
+    },
+    {
+      "id": "auto-5",
+      "urgent": false,
+      "verified": true,
+      "status": "confirmed",
+      "category": "원자재",
+      "title": "Fed 매파 선회·강달러에 꺾인 금값…2026년 17% 하락, 13년 만에 최대",
+      "summary": "CNews·제민일보에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭\"",
+      "marketImpact": "",
+      "whyImportant": "",
+      "publishedAtKST": "2027-01-01 11:31:53 KST",
+      "originalTime": "",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
+      "imageUrl": "",
+      "sources": [
+        {
+          "name": "CNews",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93bzY5VE9PUFlVZjNNaXVTQ3BiaDhxMEhrQjNEVVhHcjBjWkpRSkkzREpBR1A5bDBwVlE2NkJ0V1NybWdCQ1g5TXJMTWFaS0xFNlpOUlc4c0dicGVwdTM5OUFNMWJSLWdlaXBmMUZlVXpHbnc5X0Rz?oc=5",
+          "publishedAtKST": "2027-01-01 11:31:53 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50a2dKdHdwSlZTYzI2V08tNDlYMmhZd0JnTDJDLXJBNmhURWpUcEc0Y1pZTy1PNWpKZTI4WGo1Znl1dUZLRklIWDVvRHl2eTNZSHF5cFVLdHE1ZzBXV2FtXzl0Y0poQQ?oc=5",
+          "publishedAtKST": "2027-01-01 09:34:21 KST",
+          "originalTime": "",
+          "type": "media"
+        }
+      ]
+    },
+    {
+      "id": "auto-6",
+      "urgent": false,
+      "verified": true,
+      "status": "confirmed",
+      "category": "미국 증시",
       "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
       "summary": "매일경제·스페셜타임스·연합뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"산타 없이 끝난 올해 뉴욕증시…3대 지수 나흘째 하락\"",
       "marketImpact": "",
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 09:57:22 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -174,7 +222,7 @@
       ]
     },
     {
-      "id": "auto-5",
+      "id": "auto-7",
       "urgent": false,
       "verified": true,
       "status": "confirmed",
@@ -185,7 +233,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-01 09:47:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -205,38 +253,31 @@
       ]
     },
     {
-      "id": "auto-6",
+      "id": "auto-8",
       "urgent": false,
       "verified": true,
       "status": "confirmed",
       "category": "환율",
-      "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-      "summary": "연합뉴스·서울경제·뉴시스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"외환당국, 3분기 180억달러 매수 ‘역대 최대’\"",
+      "title": "원·달러 환율 1,325.9원 마감…1년 새 113원 넘게 내렸다",
+      "summary": "이뉴스코리아·Dosya Haber에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"올해 마지막 거래일 원/달러 환율 1,325.9원 마감\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2026-12-31 18:46:03 KST",
+      "publishedAtKST": "2027-01-01 09:09:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 17:53:20 KST",
+      "confirmedAtKST": "2027-01-02 02:17:30 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
-          "publishedAtKST": "2026-12-31 18:46:03 KST",
+          "name": "이뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WWXNrY2poTEVZNVpBM0UzbGZwQTZwcGFJOHB0NUUxRnRVSWlVSWdPNmxqcXlSaVBObm9FcGRrTzN3ZW5YVHpNcGhfSjFaYVU?oc=5",
+          "publishedAtKST": "2027-01-01 09:09:00 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05U3BqQnZEZlVDOE9PRVVVQ05uTW9MUDFmcXR5VVBTTTI4Q1AzX0xiNmN1bmE0NHVPdHN0dl96R1NDZ3pQRnRQd0xJaWNwQ0I4UXM00gFTQVVfeXFMTTlTcGpCdkRmVUM4T09FVVVDTm5Nb0xQMWZxdHlVUFNNMjhDUDNfTGI2Y3VuYTQ0dU90c3R2X3pHU0NnelBGdFB3TElpY3BDQjhRczQ?oc=5",
-          "publishedAtKST": "2026-12-31 18:10:52 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lcHZ6U0tPUVQyaU9XVUJET1JmQXdvOG42ZjdwNWZSNFBMdWVqcUg0YVRubjZDX0szbkE1NURZLWpJTnNZNU5oQ09aYVM1cmdJY3Z3OExqa0stNHdUZ0dxZtIBeEFVX3lxTE1QcnRnMUxXb25RRXJybERYNVd2ajBocEFleFVnLVkySG1iZ2tRM3hNcEZEMEJGeW5kcjhnNUNja3FSQVgyZDdtd2ZTNXVCcDZWcDI1N2htbUR2RkNXVHlRRmJNekZJTGY0dEFjN25UNW1teVFCS0hkRQ?oc=5",
-          "publishedAtKST": "2026-12-31 18:16:12 KST",
+          "name": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OVlCaHNndEk5d0dVRlZFRXJINDBJVHA2Y3d3b0RnbGdraXpRVjRQbFlIMl9weVFjcVdtTWV5MlhOZ0FCNmFuMGhrTHFrZ1Q5ZUxLQXJhWkpMUkVSeF9tM2pZZFJJSWtqSzN3?oc=5",
+          "publishedAtKST": "2027-01-01 07:24:00 KST",
           "originalTime": "",
           "type": "media"
         }
