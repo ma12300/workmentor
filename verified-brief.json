@@ -1,9 +1,9 @@
 {
-  "confirmedAtKST": "2027-01-01 10:21:39 KST",
+  "confirmedAtKST": "2027-01-01 17:53:20 KST",
   "generatedBy": "verified-brief-v2",
   "counts": {
-    "articles": 350,
-    "droppedSingleSource": 100,
+    "articles": 333,
+    "droppedSingleSource": 96,
     "droppedNumeric": 0
   },
   "items": [
@@ -12,34 +12,41 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "미국 증시",
-      "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑]",
-      "summary": "한국경제·연합뉴스·서울경제TV에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓\"",
+      "category": "환율",
+      "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 \"출렁\"",
+      "summary": "라디오코리아·재경일보·Dosya Haber 등 4곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"2026년 마지막날 원/달러 환율 1,325.9원 마감\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 08:23:48 KST",
+      "publishedAtKST": "2027-01-01 12:42:28 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5",
-          "publishedAtKST": "2027-01-01 07:51:25 KST",
+          "name": "라디오코리아",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBveWdaOHhPd21GNzhNNEdEdHdHekQ5dHFJdXBibkVDekw0Y3JtWklNclQ3dVBSbktrVW4xdC0xc2htUXN3Nk44RDFtaTNnVFBJV1lKRjJWN2hwNi1kanNZ?oc=5",
+          "publishedAtKST": "2027-01-01 02:02:32 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JWa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5",
-          "publishedAtKST": "2027-01-01 06:15:52 KST",
+          "name": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yNDAzQnhWeGMxTTJHc3hfZVNjVzB3TXQxSnBQQ3lVS2toa2VkcHpzSHF1ZEQ5YTFZR294RHR0YkYzM3gwckYtRE1nTQ?oc=5",
+          "publishedAtKST": "2026-12-31 20:57:31 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "서울경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kNDFiVjJJZnFTR2VaVFByVFJHZVp3c3BSV284RWlrY2g0OUI3LS1BbWp0Wi1fZjNNbVZyTlEtSjhuSGlrZjItcmFfcXRZcVZtVWxUdklLN3h3NDA1NEw2cl85Zzc?oc=5",
-          "publishedAtKST": "2027-01-01 08:23:48 KST",
+          "name": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OVlCaHNndEk5d0dVRlZFRXJINDBJVHA2Y3d3b0RnbGdraXpRVjRQbFlIMl9weVFjcVdtTWV5MlhOZ0FCNmFuMGhrTHFrZ1Q5ZUxLQXJhWkpMUkVSeF9tM2pZZFJJSWtqSzN3?oc=5",
+          "publishedAtKST": "2027-01-01 07:24:00 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "이뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WWXNrY2poTEVZNVpBM0UzbGZwQTZwcGFJOHB0NUUxRnRVSWlVSWdPNmxqcXlSaVBObm9FcGRrTzN3ZW5YVHpNcGhfSjFaYVU?oc=5",
+          "publishedAtKST": "2027-01-01 12:42:28 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -50,27 +57,27 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "미국 증시",
-      "title": "이란·구리 관세·금리 충격에 뉴욕증시 4일째 하락",
-      "summary": "재경일보·이투데이에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕증시, 유가 급등ㆍ구리 관세에 하락⋯나스닥 0.96%↓\"",
+      "category": "AI·반도체",
+      "title": "SK하이닉스, 21조원 노광장비 확보…AI 메모리 수요 자신감",
+      "summary": "더페어·매일산업뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"'HBM4E 8단 양산' SK하이닉스, 'CES 2027'서 차세대 AI 메모리 총출동\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 07:52:00 KST",
+      "publishedAtKST": "2027-01-01 12:15:27 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IYzZhME4yc0F3SnJWRTJnam1iejNOaGpQanpxZEI5Tk5fWkJDcURYOS1nZTg4eE1ISEFvMURpeWpKNkVqbEN2UjhmNA?oc=5",
-          "publishedAtKST": "2027-01-01 07:52:00 KST",
+          "name": "더페어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Kd0swMVd5cXQwbmdPYkI4emJ4bGRWM1JWbWZndGYxVDE5SlFnbWVjRG5jVm5SZnd1UlM4cVhtVExqUHZwai1oSEFSQ3NxU0FPZ2h1M2MybWhQek1wSHVnYTlPX0I5UU9CaEJMUDBWYk7SAXRBVV95cUxOQUJFN1VQNEM0RzZLQ2JWR3FfbzBKeVhILVBodkE4cy1NSjhNT0hqdUJLdDdSQ25nX2lpMkNLUk9HU1E5TmRlV1ZVWVhhdUhIZVlWUU4wNm5FS3c0emJqeFE4Q1c2cF9oaTd3NVJpc1V1X2hqcw?oc=5",
+          "publishedAtKST": "2027-01-01 12:15:27 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Eb2NzRVBfZTVxYjBETnFRNWVJNUpJdnVPOUl4dTJiVHdacWZ6Yy14ZmlsNlJKbWdfUERNTWFTb0lpdGQ0bUw1bUNGbXNRLWQzYmJqbA?oc=5",
-          "publishedAtKST": "2027-01-01 06:35:00 KST",
+          "name": "매일산업뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oMmtSRHJndkdmNDV2dEJTSm1iRjNYc21fb1pYSFRUekcyaUE1M29JZWl1bkYzbjJkQ3ZjUnk2cjF0TDIxLWRkcHVUTW9DS1g5dlppZWg0dlc0ZTc4NGtDRldTUQ?oc=5",
+          "publishedAtKST": "2027-01-01 09:00:00 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -81,48 +88,48 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "환율",
-      "title": "원·달러 환율, 7.1원 내린 1325.9원 마감",
-      "summary": "뉴시스·연합뉴스·Chosunbiz 등 7곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)\"",
+      "category": "미국 증시",
+      "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관세·국채금리 5.2%↑",
+      "summary": "메가경제·제민일보·스페셜경제 등 6곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2026-12-31 20:57:31 KST",
+      "publishedAtKST": "2027-01-01 11:57:47 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lSWRDVldYUmYzRDh0azFENEMxZENGQkt2Snk4WWsycVJwOVJqYV9UUDR6ZUZuMzdpQl81eEk0aHlwbDN1RURrUDBOUHlvcFdyWXEyTk9tMUFkcXJQcmtoMNIBeEFVX3lxTE9SR0Y4UTFKc3lIRGxfLUJSSExDV19DeDlsS0FBeWRSU2l2d2pGbUQ5VGdXaWxoOWZILVc5bEYyckUzNUhPUE42YjhCVjNWLW03T3NVM1UwRmRDeEpiQ0UzblQwMnhXY0NGTUNqT0JKSFFWY1Jjdlk1dQ?oc=5",
-          "publishedAtKST": "2026-12-31 15:44:35 KST",
+          "name": "메가경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNid9IBckFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNidw?oc=5",
+          "publishedAtKST": "2027-01-01 11:56:34 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CSTJZTG1VcVQyZFptTEZLS2wzaGotOFBwNDNaUU5WSG9IcnJLQWNtNVlBVFVteDg5SmZzMWFFX19NRFktVzZLcDFXSEVVdkZQeTk2Qm56bDB2MGvSAWBBVV95cUxQTzZYT0U1MzBjZGpYbE04T25ZUXNGSEgzbC1pdHZyUE9OTUFiRDhLQkF0RlVvS3gyYjI2dmVRX0ZIbjlmendjMlI1aFMwSjNXdzh4NEprTTBLMVctN1QzV2c?oc=5",
-          "publishedAtKST": "2026-12-31 15:32:09 KST",
+          "name": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
+          "publishedAtKST": "2027-01-01 11:57:47 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3JRa2dsLWFmQVhmcXRFdWRUb3pTaVk5b21lU2ZGZ1FOSmh3LVg0VUp0UlktTDNvd3NISk56UTktZERZOGFhTFhjOFU2dGFYZ19yMFBnMGFmNnVBaVpsQjhfZVpCbFlIU0xWT3E5SzhibElHd09WQTY1LTNWLVkwV1owX2hkd9IBmgFBVV95cUxNWXZqWXZ3Qk9DcjZzZVNTUlQ5ZVJfdHZEYnFGZlY0OTVKRG5WS2tHMjFGTE5aWFh3TnhXVElHbkkxbXA1WFY3Tm5rczMxYklXU0U5Szgwbl9LMlR5TUxnbmEyZl83dFNVZlE2eHE4eDJRcGtzU01NNzlWUDNHS2JlM0kzeGlVdF91MERuWVlJVzI2Vk15dndaaW93?oc=5",
-          "publishedAtKST": "2026-12-31 15:36:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "데일리굿뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93ZE5MYW9JNjk4TzczOWsyTG8zVmFSa1gxMlhMZjFJZU5HallLSzRkV2FueVB6NmhyVlNCbnB2VzNwU1hMcUVXNG05VG5sSG1oa3dtWl9lekhQbGNJWGVqUGs0T3VLRF9tVi1aSdIBcEFVX3lxTE1CbVpPOTFDTlE1U3hmUXlTaUU5N244UEFzb3ppMFZfQ0hyaTNkWGU4cWZFX180alFRQ3RWSjJ6LVhrdVJ6T0xieGwzdTdPRmZNS0FVYTlFOXRvMjM5Tk82SzBKYTU2VDVEcE9EOWdJdms?oc=5",
-          "publishedAtKST": "2026-12-31 16:27:28 KST",
+          "name": "스페셜경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTDZWbW5xYVNWTWtnU2JEbkJOMG5TZ3JYMFpLSzlMNC1EaFBIWnhVMUdzY044YndkV3FYcUFsb3RPVXBYMW5OQVdTRGp2Y2xuRUNjUkhtXzVsallUQUlPUVZpMUZOZ3l1dWJNSA?oc=5",
+          "publishedAtKST": "2027-01-01 08:54:10 KST",
           "originalTime": "",
           "type": "media"
         },
         {
           "name": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yNDAzQnhWeGMxTTJHc3hfZVNjVzB3TXQxSnBQQ3lVS2toa2VkcHpzSHF1ZEQ5YTFZR294RHR0YkYzM3gwckYtRE1nTQ?oc=5",
-          "publishedAtKST": "2026-12-31 20:57:31 KST",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IYzZhME4yc0F3SnJWRTJnam1iejNOaGpQanpxZEI5Tk5fWkJDcURYOS1nZTg4eE1ISEFvMURpeWpKNkVqbEN2UjhmNA?oc=5",
+          "publishedAtKST": "2027-01-01 07:52:00 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "블루밍비트",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjR3BQZmkwUmdZR3oxYnUzQmROeTMxcXhMaGx1MVVXUUhuSVJmeUNjSWJjcDhOazJtZmZkaUtrYm5FdzFwbC1JZHFVcHA1RFI1?oc=5",
+          "publishedAtKST": "2027-01-01 00:06:18 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -133,48 +140,34 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "가상자산",
-      "title": "비트코인, 양자컴 위협 ‘절충안’에 5% 급등…5만 달러선 회복",
-      "summary": "뉴스로드·M이코노미뉴스·연합인포맥스 등 9곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"비트코인 5% 넘게 급등...양자컴퓨터 대응 절충안에 5만달러선 회복\"",
+      "category": "미국 증시",
+      "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+      "summary": "매일경제·스페셜타임스·연합뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"산타 없이 끝난 올해 뉴욕증시…3대 지수 나흘째 하락\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2026-12-31 19:59:45 KST",
+      "publishedAtKST": "2027-01-01 09:57:22 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "뉴스로드",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSkEtYXBsT3EzbzRRcnU0MlZZM3kxSEtRTTVJNnlIZ3g4OGFaTFkzZDBmblpRTFktZjltbVk0cDRoVW5uVkJ5UUtWX0RXNXJnTl9sTFJLWWZNZ1p5R1E0ZHNHS3NuQXdZTGVR0gFvQVVfeXFMUG9nT2ZrUWN2S1djTW5HM25OcWpjNjVoLWRhRmFDdXc1cVBMb0JSbjNWZ1htc0NkUlRVUDJpRVJEcEdQQ0pNeVN6SnQ3LUZHWkhlT1J6dmk3b0hNazR4bG9tR3NFcnNUVy1yV29wd3Jr?oc=5",
-          "publishedAtKST": "2026-12-31 12:37:41 KST",
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSNFVjdGUxZmxJR1VYRUtzd2xtbDh5d01RMldxRzZ2NjZTQ2ZpV0JsanJJdVVMNWhVUUY2NjB3YmJMNl9GYVE?oc=5",
+          "publishedAtKST": "2027-01-01 09:57:22 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "M이코노미뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Z3lBcWFMLVU4RnBoUVlwbjJENWV6UVNkZ2hpWThyanUzRUo0dzVxQnJoZ0tMcHIyOS0ySVBlOE54aGtNaTRacXRoQW5RT1N2QUhhWHp5eENLOG44LVdZbm8zUU9fRkk?oc=5",
-          "publishedAtKST": "2026-12-31 11:55:20 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOT29SSjJoQ1FlWXpGc3JNeUpYYU1WWndnejNRa0p0UkxaRkVBM1JSUlZwUUw1dXJZMmVYRTk4RkhVZUZkN3IxOTg4OU1fZmFHLUxBY2VhWEQ4UVgxQkNsbFFaSUo3S1dnVUpmMEZrTVU?oc=5",
-          "publishedAtKST": "2026-12-31 12:33:49 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44V1hob2xNc2JOU0dmc0JVbnJhbWVOTGtvY3JXX1NTTDJJRzBxTUVyU2hQMFpwR1VRWldsVkRxeTVLek1BT3g2NnNLMTU1WVhham5lSl91bGJzdTFNSzM5QVlZVndrTzFQMmNrZWQ2QnnSAXRBVV95cUxPWS1hNnhsOVQwM1Noa3hFd0JYR2J6SG81eEZkTF9kWUFPX3hfRUhuMVlXVnJ3Smp0ZUt3WE5MeHJ5MXRLZjlfZDRpQzhrVTVLbkZ3ZXVFakZoMmNKNWxlVkg3ZzlSa3FxOGIzczN5dHBsVm1uZA?oc=5",
-          "publishedAtKST": "2026-12-31 12:22:25 KST",
+          "name": "스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCUzhSZXFoQnlkNVJWRWtMenlwLUx6UjRJenpwU3lwNjIzTnhzTmpXYUxYMUtGeWlSRHJ1VEZCakdCRVpYcUV0YllKcUFQTG04clNfWGFWaUNYeklZMzBNenA1OFh6TkFTek84dk5yY2hQWVE?oc=5",
+          "publishedAtKST": "2027-01-01 07:32:23 KST",
           "originalTime": "",
           "type": "media"
         },
         {
           "name": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TbUNtNTlyWGVoU3JVXzJTWjVneVJyMmxvYWdaMEdyUllHLW5DT1JYZDRBSjVwcXVBdHR5Ql9DRV9yNEdiMFRZeElzYm0xdF96NnRmN09pbEFiWTDSAWBBVV95cUxPV3ppTWluQXdpNllYU293OXBrN0g2RHdyeDdPeGdQYjhObWtsd0VncjYwSjl0eXdyaGpFMGZuSS12Z0t4a3dIRXI4X2RoU0lMNEFaLXN2WVN2OGVvZ2V2cE0?oc=5",
-          "publishedAtKST": "2026-12-31 11:32:50 KST",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzY3dYTkM3S1Uxd1JObmUzSXdHdTdQNGREcHpjTW00M3Q0RnFRQ2NETk5DVHhBakxQN0h1S1hlNGNILWFUbTI1bG9kVXdZQ1FuWGszOWxrRDVETUXSAWBBVV95cUxOd1R0SmlOYTdLT05lelM2Q2tMcjBNd2ItNi1wSUpPOWJiQmZoWUF6SWJUNFJfQk81Mno2b1NsbUxGY3hzRC16VUp1d1loRWhCNU9Pcy01X1VNTnN5TW9PbzU?oc=5",
+          "publishedAtKST": "2027-01-01 07:29:47 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -185,41 +178,27 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "금리·통화정책",
-      "title": "美 연준, 내년 추가 금리 인상 시사···일부선 '빅스텝' 거론",
-      "summary": "뉴스웨이·YTN·베이비타임즈 등 4곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와\"",
+      "category": "한국 증시",
+      "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위",
+      "summary": "이뉴스코리아·FETV에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2026-12-31 19:50:00 KST",
+      "publishedAtKST": "2027-01-01 09:47:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "뉴스웨이",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fdWtNR1Vsc3FaWlhwamRNY2YxSWlBTU56cWNuQTlUQjRPc0p4bDMyb2hNaU9OZ0FXNGVpdzFFUWhob1p1dVJ3WGxtV2tSLVZNczlmYVFWRzZpQVRYWkFIaEhONGdVZHRJR1E?oc=5",
-          "publishedAtKST": "2026-12-31 19:50:00 KST",
+          "name": "이뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QjRKS2Z0UUpiZGExbGJhZ0pUQ1NzVy0xaEpfRGRmR3JvSHpvNlVwR2wxdEtUdGRkOHFsbjJHYWJVRzRSZ0hsTjBoOUMxbjg?oc=5",
+          "publishedAtKST": "2027-01-01 09:47:00 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5",
-          "publishedAtKST": "2026-12-31 12:13:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "베이비타임즈",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TXV6cElWS0gzdC1nYzNhZDRjX3dETUdya2RIaWRRQ3VQcXNseUdoZk54VU5sR3I3Q09nUzVwS2FmT0Y0QVp6aEY3R1FiN3poaERjTWYwZXlxNF8xaGp2dzRRTXZPQXFHUW1ndENB?oc=5",
-          "publishedAtKST": "2026-12-31 10:27:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "한국일보",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5",
-          "publishedAtKST": "2026-12-31 15:35:00 KST",
+          "name": "FETV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5",
+          "publishedAtKST": "2027-01-01 08:00:00 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -232,12 +211,12 @@
       "status": "confirmed",
       "category": "환율",
       "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-      "summary": "연합뉴스·서울경제·SBS Biz 등 7곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"외환당국, 3분기 180억달러 매수 ‘역대 최대’\"",
+      "summary": "연합뉴스·서울경제·뉴시스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"외환당국, 3분기 180억달러 매수 ‘역대 최대’\"",
       "marketImpact": "",
       "whyImportant": "",
       "publishedAtKST": "2026-12-31 18:46:03 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
+      "confirmedAtKST": "2027-01-01 17:53:20 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -255,54 +234,9 @@
           "type": "media"
         },
         {
-          "name": "SBS Biz",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRSU0yM1BXNG50NU1iMlhHSU1YM3o5X0lWdGpOblZmcmQ5Q2JkZ1haOWJ0MjJlVk1fbHJHenlQZlB6NHV2ZnZsWVdjb0lqeXc1M21ReVdiTXfSAVhBVV95cUxQUUlNMjNQVzRudDVNYjJYR0lNWDN6OV9JVnRqTm5WZnJkOUNiZGdYWjlidDIyZVZNX2xyR3p5UGZQejR1dmZ2bFlXY29Janl3NTNtUXlXYk13?oc=5",
-          "publishedAtKST": "2026-12-31 17:04:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjZjM3BCN24xWjR6TFdmOWZFeVVkUGQwamxaS0M3VEV2aTFfUkY5dEk0eldndWozV05yeEVJLWZiWC14eUt5c0tpSkxmS1hIYU1iNzdWTlBpbEFPYTdxQXFrRl9pUkd4aTNQTnZ6LUpFWXlPNUdOSnI1b3I4NUxqOQ?oc=5",
-          "publishedAtKST": "2026-12-31 16:48:42 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2d4SUNSUC0yX1R6SjdmYTg4M2Mybkw2bm1OYlB1eFpJck12UGlSNVh5QWFxWWFvYVo0Y1lJVldZdWhjbGhURXY1eU5LZGUwWW80c2FwOEE5VVNhQ3V5NVExQmI0eDUwbExXcnpfdU0ySlNEYXlKd1g1d1RFbmlHcmtSWS1JQQ?oc=5",
-          "publishedAtKST": "2026-12-31 16:45:00 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-7",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "한국 증시",
-      "title": "2026년 증시 폐장…코스피 5,177.80 하락·코스닥 779.11 상승 마감",
-      "summary": "뉴스21 통신·기독일보에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"코스피, 반도체 부진 속 5177선 마감…코스닥은 상승\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2026-12-31 12:51:47 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-01 10:21:39 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "뉴스21 통신",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fbXMyUHNFXzZkTWZpZHFyUFZoX2tjVDdnNHk5QnNFbGdVUHA0dFR5d2lUcHFVLThrZ2NkcTdmSFRPSjB6c3hYR0t3dUNDUVo0TkRaeWl3?oc=5",
-          "publishedAtKST": "2026-12-31 12:51:47 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "기독일보",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4WFdHazBEMlNMd2FEQlplRUV2YnJVbmRwWUgtT0dPWk9QQkJHLUFtN0JhcF83ZlNld1JRWXJsbUtLZmtGX09VNGNSVGFFckFOaDhTZFRuNNIBXEFVX3lxTE9ZeTRiVWRsRHFVeTY4NWtXNXowR0Y3dXp1TlRacE9SZER2dzJWYjZqYi1FaU5ObElNUUp6d2dWQUQtcFNYREtXUUctUnBsZHd5MUo3S251Yzg1b2tJ?oc=5",
-          "publishedAtKST": "2026-12-31 10:29:12 KST",
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lcHZ6U0tPUVQyaU9XVUJET1JmQXdvOG42ZjdwNWZSNFBMdWVqcUg0YVRubjZDX0szbkE1NURZLWpJTnNZNU5oQ09aYVM1cmdJY3Z3OExqa0stNHdUZ0dxZtIBeEFVX3lxTE1QcnRnMUxXb25RRXJybERYNVd2ajBocEFleFVnLVkySG1iZ2tRM3hNcEZEMEJGeW5kcjhnNUNja3FSQVgyZDdtd2ZTNXVCcDZWcDI1N2htbUR2RkNXVHlRRmJNekZJTGY0dEFjN25UNW1teVFCS0hkRQ?oc=5",
+          "publishedAtKST": "2026-12-31 18:16:12 KST",
           "originalTime": "",
           "type": "media"
         }
