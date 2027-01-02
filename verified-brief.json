@@ -1,9 +1,9 @@
 {
-  "confirmedAtKST": "2027-01-02 07:52:16 KST",
+  "confirmedAtKST": "2027-01-02 12:21:13 KST",
   "generatedBy": "verified-brief-v2",
   "counts": {
-    "articles": 232,
-    "droppedSingleSource": 77,
+    "articles": 198,
+    "droppedSingleSource": 63,
     "droppedNumeric": 0
   },
   "items": [
@@ -12,27 +12,27 @@
       "urgent": false,
       "verified": true,
       "status": "confirmed",
-      "category": "가상자산",
-      "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
-      "summary": "블루밍비트·토큰포스트에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"비트코인 채굴 난이도, 첫 연간 14.6% 하락\"",
+      "category": "환율",
+      "title": "원/달러 환율 2027년에도 1,300원대…변수는 금리·해외투자",
+      "summary": "재경일보·Dosya Haber에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"기업 달러예금 1218억달러 사상 최대, 2027년 원·달러 환율 변수는\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-02 01:41:22 KST",
+      "publishedAtKST": "2027-01-02 09:36:05 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
+      "confirmedAtKST": "2027-01-02 12:21:13 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "블루밍비트",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
-          "publishedAtKST": "2027-01-02 01:41:22 KST",
+          "name": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5td0c3Q1JTckdIc3haNktFdnVuUGgyMnlUcm1HWHhmMGF2WHItdTlZbUFvclN1ZWctZU54VWN5aXlmOWw5dEJQZ0s5WQ?oc=5",
+          "publishedAtKST": "2027-01-02 09:36:05 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "토큰포스트",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QY2lGT215WlhfV2w3R1JtUFNOVDcwbDZsYl9yeW9kRE15TFoyb04tT20zXzNtdnpUQlVyZmdMQjVuMWhOcGNRM056bFBxaURnUksyaGhzWkZYaU5Ka0JsZ9IBZkFVX3lxTE5TOVF0bWdTTFM4Smh1eHVhVWZaUXRxbWNWRlZVbm5pUF9xZVZnWGEtX1ZlTWlEUHBnLWdBV3k1MGVHc2ZmS3hlUHRMVUpwQ3RNQ3NnaHdYb2k0VWY2ZThPOERNUV9pUQ?oc=5",
-          "publishedAtKST": "2027-01-02 01:38:14 KST",
+          "name": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGaVN5NzdfcENobE94SUcxSGQwT0JyaWRoN2VUU3VMZTZMMWZvNFNENGhRS01wTVhrTkFHWlVTalVobk1RQ2o4QklPZmluMy1Hd0s1WTJsZ2V6cFlhdl8xYUNHVzFFMlFwUEg1UmNB?oc=5",
+          "publishedAtKST": "2027-01-02 08:02:00 KST",
           "originalTime": "",
           "type": "media"
         }
@@ -50,7 +50,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-02 01:27:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
+      "confirmedAtKST": "2027-01-02 12:21:13 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -75,140 +75,26 @@
       "verified": true,
       "status": "confirmed",
       "category": "환율",
-      "title": "달러, 2026년 11년 만에 최대 강세, 유로·엔 약세 속 원화는 반등 💵",
-      "summary": "뉴닉·전자신문·뉴스1 등 5곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등\"",
+      "title": "11년 만에 가장 센 달러",
+      "summary": "조선일보·한스경제에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"11년 만에 가장 센 달러…반도체 호황에 원화 8.5% ‘껑충’\"",
       "marketImpact": "",
       "whyImportant": "",
-      "publishedAtKST": "2027-01-01 19:25:54 KST",
+      "publishedAtKST": "2027-01-02 00:44:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
+      "confirmedAtKST": "2027-01-02 12:21:13 KST",
       "imageUrl": "",
       "sources": [
         {
-          "name": "뉴닉",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TbHlqQlpoT0RwMFZBa19sTDR1cGxsR1dQeWNMc0JlU21JOW9VZzlZV2dTajlVbDZqLWJrWFZEYTd4bVQtQjI1V2FIYVhWVTJiVC1F?oc=5",
-          "publishedAtKST": "2027-01-01 19:25:54 KST",
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0dRTlVFTUo2YVZJRkJSQVJ5cVNmeFR0emNRSUNWQzd1UzliNTR0ODRIM0V5aVZLNmJPa3NwLUlNd1ZfclM2eHV4V2VVaXpTT05udmhrbHptdmxjNXo0RWNOd1NpNXFYanNIU2dhSXdGMXJGSC1mLW0xQm9zVU5tMA?oc=5",
+          "publishedAtKST": "2027-01-02 00:44:00 KST",
           "originalTime": "",
           "type": "media"
         },
         {
-          "name": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWEZHQkptUldiLTEyZHZOd2NveWJtaEJaMzdFY1FDakc0OUlqbkdfS0hrTElQWjVRUFRZRDlFeG16VlZfckJGNW5xWGFKdw?oc=5",
-          "publishedAtKST": "2027-01-01 10:16:19 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVYnRLN1lzdkhBWUdVTHlTYzNfeHhKT2hNZ080eGFJY21QLU9KSFJVVlVGdVNPbVBhMEhMd3E1azFnWVEyZU5DUnZiMA?oc=5",
-          "publishedAtKST": "2027-01-01 14:49:53 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "뉴스투데이",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOUdydHVJaE8tVWxOMVVBSnFvcEtWSjV4RGVLX1d5RkNhVEQyNURsNi1QVVRlY3Z4SC03cUkzb05zeV9OWHZRVm1VdWtJRWZiSXJxTV95N2s?oc=5",
-          "publishedAtKST": "2027-01-01 10:49:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "채널A",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16a1F5Q2tqbVRJZU0wOW9VeDI0d3Y1MFJ2ZXQ5MXZOZDhRMzhCUjI2bmNMN1RVMlBnejRpWnJKMlBuMkxfSHF3eHRoVEs0eEJlVEFpbGdBRWNFLW9heWfSAWNBVV95cUxOOGg5dm4xU09oa0Y2X1dvcWcySVVGODMxRlhzTmxPaEdsaEVHRy1FXzUzME5QMjlHbTFtaDF3YmhWb0RwUWZwR3Z5ZVRsLWZnVDRQYUM4VmllZ1lNaHBpR0liMXM?oc=5",
-          "publishedAtKST": "2027-01-01 11:22:00 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-4",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "미국 증시",
-      "title": "뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐",
-      "summary": "제민일보·OBC 뉴스에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"뉴욕｜뉴욕증시 4일째 하락 마감…S&P 연간 6.1% 그쳐\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 11:57:47 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
-          "publishedAtKST": "2027-01-01 11:57:47 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "OBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZmRHMzZIdnJyNU1zbmkzb3o3OVBLMUdIQjNMTGlEWUw1X3ltb2gtNUlnQ0VwZ0lDUzNvYWNSSWt3NGp3NDhnZUkzNl9LWWJBVlVwNXNxeE5NMS1yVFlLem1la2tVNVVKa2c?oc=5",
-          "publishedAtKST": "2027-01-01 09:53:53 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-5",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "원자재",
-      "title": "Fed 매파 선회·강달러에 꺾인 금값…2026년 17% 하락, 13년 만에 최대",
-      "summary": "CNews·제민일보에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 11:31:53 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "CNews",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93bzY5VE9PUFlVZjNNaXVTQ3BiaDhxMEhrQjNEVVhHcjBjWkpRSkkzREpBR1A5bDBwVlE2NkJ0V1NybWdCQ1g5TXJMTWFaS0xFNlpOUlc4c0dicGVwdTM5OUFNMWJSLWdlaXBmMUZlVXpHbnc5X0Rz?oc=5",
-          "publishedAtKST": "2027-01-01 11:31:53 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50a2dKdHdwSlZTYzI2V08tNDlYMmhZd0JnTDJDLXJBNmhURWpUcEc0Y1pZTy1PNWpKZTI4WGo1Znl1dUZLRklIWDVvRHl2eTNZSHF5cFVLdHE1ZzBXV2FtXzl0Y0poQQ?oc=5",
-          "publishedAtKST": "2027-01-01 09:34:21 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-6",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "한국 증시",
-      "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위",
-      "summary": "이뉴스코리아·FETV에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-01 09:47:00 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 07:52:16 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "이뉴스코리아",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QjRKS2Z0UUpiZGExbGJhZ0pUQ1NzVy0xaEpfRGRmR3JvSHpvNlVwR2wxdEtUdGRkOHFsbjJHYWJVRzRSZ0hsTjBoOUMxbjg?oc=5",
-          "publishedAtKST": "2027-01-01 09:47:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "FETV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5",
-          "publishedAtKST": "2027-01-01 08:00:00 KST",
+          "name": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMNIBb0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMA?oc=5",
+          "publishedAtKST": "2027-01-01 14:32:54 KST",
           "originalTime": "",
           "type": "media"
         }
