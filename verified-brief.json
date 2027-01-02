@@ -1,14 +1,97 @@
 {
-  "confirmedAtKST": "2027-01-02 12:21:13 KST",
+  "confirmedAtKST": "2027-01-02 19:45:50 KST",
   "generatedBy": "verified-brief-v2",
   "counts": {
-    "articles": 198,
-    "droppedSingleSource": 63,
+    "articles": 203,
+    "droppedSingleSource": 64,
     "droppedNumeric": 0
   },
   "items": [
     {
       "id": "auto-1",
+      "urgent": true,
+      "verified": true,
+      "status": "confirmed",
+      "category": "가상자산",
+      "title": "美·이스라엘 이란 공습에 비트코인 4% 급락…4만7000달러대",
+      "summary": "이투데이·경북도민일보·뉴시스 등 5곳에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"美, 이란 공습 여파…비트코인 4%대 급락 4만7000달러대로\"",
+      "marketImpact": "",
+      "whyImportant": "",
+      "publishedAtKST": "2027-01-02 17:11:13 KST",
+      "originalTime": "",
+      "confirmedAtKST": "2027-01-02 19:45:50 KST",
+      "imageUrl": "",
+      "sources": [
+        {
+          "name": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3UnhLUjJNcTBnRjF0dkhDOGV2M0l2Ti1vNU1NSmNhZ0FYclp1eVdwZlNBSmUteTc0ZXlibVdMVFBud0xXakJvaS1vbVBzQjY3OTMtaQ?oc=5",
+          "publishedAtKST": "2027-01-02 13:25:00 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "경북도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMDY1aFBIM1NISGdjYl96S1ZQNUM5RnE2cmNSZUNZVlZVSzdWbkpDUDBjNFd3amJQMzRaVjliZ0Z4RnhPVUdWWjNFdVpJYmQ2bkE3UzRBTk5HMjBMeTFDa2U0U0xIenoyR3c?oc=5",
+          "publishedAtKST": "2027-01-02 13:45:07 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZC10MW9sbzBsaHl2Wk9ONWZUb1NoclFVRWNlaVpPQUs0VlQ4RHF2Mk5mOGdLZ2d1eTZzLWd2Rm83NFdaSkFRV053Z1RtT1lXVGE0UWNoSGVfRy1pVUJlSdIBeEFVX3lxTE9JUzUxYXlsb0lfVkxrVXBvQ2F0TVFOUDRxVWlxdEtVcTFYSmRUX25BMGhoRGVIMlJEemV5ZHhhVXhrTmxkbDNLTFBwSHVMWHdlVkprNzNoOENWVENqbGVVdk9FTXRWaHR4Y0dJYUdYVlQ0ZUkwM3JYeQ?oc=5",
+          "publishedAtKST": "2027-01-02 15:18:37 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BOXFzcnF0YjgwbF9aVUpmbmJrdnBIVDVIWDR1ejNuSXJTc3ZacTZRSE83N2lGRVZFVFBQZzlxTkFDd25YMmN6S0daVUw0cFR4WXfSAVNBVV95cUxNcTg4WWNrS3FUR3RJaFIwX0dhUU5uWWRTSU1SQm9MVWhwRUV6djBJakh5ay1VVnA4ZVJHbjFPZGhGTEpUOUNWTHBXMzdBUFkwYnVmNA?oc=5",
+          "publishedAtKST": "2027-01-02 15:31:59 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4R3BoUWpkMVZBMTFiN3ozUWx3ZEdEaUJ2ZlpieWJ5eGNGMUtQdTBnRS0xZjZZMlVDTXBxcFlHWGpQSFpSOVBaRUdmdXp1NVNuMGtiR0hOblF6YmUwZ2Fva2t2SDk1anRz?oc=5",
+          "publishedAtKST": "2027-01-02 17:11:13 KST",
+          "originalTime": "",
+          "type": "media"
+        }
+      ]
+    },
+    {
+      "id": "auto-2",
+      "urgent": false,
+      "verified": true,
+      "status": "confirmed",
+      "category": "가상자산",
+      "title": "코인 한파에 거래 판도 급변…비트코인·이더리움 희비",
+      "summary": "경북매일·SBS Biz에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"코인 한파 속 거래 판도 변화…비트코인·이더리움 희비\"",
+      "marketImpact": "",
+      "whyImportant": "",
+      "publishedAtKST": "2027-01-02 14:10:00 KST",
+      "originalTime": "",
+      "confirmedAtKST": "2027-01-02 19:45:50 KST",
+      "imageUrl": "",
+      "sources": [
+        {
+          "name": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHQyS2JnN29odF96LUlMTEdMRk1LdUhmNjBBdWVjbHkwU3hiS0EzZ1FrNnoteVZUNV9JLWVCcjNfXzVHSTI3UExOWWNsRXo3SFdIVzl0dUQ5dw?oc=5",
+          "publishedAtKST": "2027-01-02 14:10:00 KST",
+          "originalTime": "",
+          "type": "media"
+        },
+        {
+          "name": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
+          "publishedAtKST": "2027-01-02 13:23:00 KST",
+          "originalTime": "",
+          "type": "media"
+        }
+      ]
+    },
+    {
+      "id": "auto-3",
       "urgent": false,
       "verified": true,
       "status": "confirmed",
@@ -19,7 +102,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-02 09:36:05 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 12:21:13 KST",
+      "confirmedAtKST": "2027-01-02 19:45:50 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -39,7 +122,7 @@
       ]
     },
     {
-      "id": "auto-2",
+      "id": "auto-4",
       "urgent": false,
       "verified": true,
       "status": "confirmed",
@@ -50,7 +133,7 @@
       "whyImportant": "",
       "publishedAtKST": "2027-01-02 01:27:00 KST",
       "originalTime": "",
-      "confirmedAtKST": "2027-01-02 12:21:13 KST",
+      "confirmedAtKST": "2027-01-02 19:45:50 KST",
       "imageUrl": "",
       "sources": [
         {
@@ -64,37 +147,6 @@
           "name": "CoinDesk",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmk0b2N5eGpoZmtycmh3eHJyYW1qYk42SVExVk5NNG11ckdPVUF1SGlHTUtxX3NVZ0w3Y2F2alBLSGtwTUVveHI0NUJPZE9rT3d2d0pPVEJNQlZNTzgtcGNxR3VoNUlsaXpBMXkza05jU0xnZjVXT08wQ0NBUUJBdjNqcTdLbmZ3ODVQVFN0U2pFclQ2OUZFRXdaSlNuMC1OOGdoR2JiQTluRVhudFNqUUV1bmpzQ0FUMEdYTEdvcnlzZHQyZkg3b1l6VkQxZw?oc=5",
           "publishedAtKST": "2027-01-02 01:13:16 KST",
-          "originalTime": "",
-          "type": "media"
-        }
-      ]
-    },
-    {
-      "id": "auto-3",
-      "urgent": false,
-      "verified": true,
-      "status": "confirmed",
-      "category": "환율",
-      "title": "11년 만에 가장 센 달러",
-      "summary": "조선일보·한스경제에서 같은 사건을 보도했습니다. 함께 확인한 보도: \"11년 만에 가장 센 달러…반도체 호황에 원화 8.5% ‘껑충’\"",
-      "marketImpact": "",
-      "whyImportant": "",
-      "publishedAtKST": "2027-01-02 00:44:00 KST",
-      "originalTime": "",
-      "confirmedAtKST": "2027-01-02 12:21:13 KST",
-      "imageUrl": "",
-      "sources": [
-        {
-          "name": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0dRTlVFTUo2YVZJRkJSQVJ5cVNmeFR0emNRSUNWQzd1UzliNTR0ODRIM0V5aVZLNmJPa3NwLUlNd1ZfclM2eHV4V2VVaXpTT05udmhrbHptdmxjNXo0RWNOd1NpNXFYanNIU2dhSXdGMXJGSC1mLW0xQm9zVU5tMA?oc=5",
-          "publishedAtKST": "2027-01-02 00:44:00 KST",
-          "originalTime": "",
-          "type": "media"
-        },
-        {
-          "name": "한스경제",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMNIBb0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMA?oc=5",
-          "publishedAtKST": "2027-01-01 14:32:54 KST",
           "originalTime": "",
           "type": "media"
         }
